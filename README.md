@@ -15,15 +15,8 @@ Design, verification and ASIC prototype implementation of a stereo audio process
 - **Design Verification:** SystemVerilog assertions (SVA), black-box and white-box verification, formal verification, UVM testbenches and coverage analysis.
 - **ASIC Implementation:** Logic synthesis, DFT, scan chains, ATPG, equivalence checking, place and route, static timing analysis and power analysis.
 
-## Key Implementation Results
-
-- ATPG test coverage: 99.61%.
-- Successful gate-level and post-layout equivalence checking.
-- Post-layout setup slack: +11.27 ns (system clock domain).
-- Estimated average post-layout power consumption: 3.26 mW.
-
 ## Tools and Technologies
 
 SystemVerilog · SystemC · UVM · SVA · QuestaSim · JasperGold · Catapult HLS · Synopsys Design Compiler · Formality · Cadence Innovus · PrimeTime · PrimePower
 
-**Project Status:** Prototype implementation completed.
+-Project report file upon request...
