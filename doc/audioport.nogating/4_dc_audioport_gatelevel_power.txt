@@ -1,0 +1,67 @@
+Information: Updating design information... (UID-85)
+Information: There are 165 clock pins driven by multiple clocks, and some of them are driven by up-to 2 clocks. (TIM-099)
+Warning: There are 1 switching activity information conflicts. (PWR-19)
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Invalid switching activity annotation on constant net(s) is being ignored. (PWR-421)
+Warning: The derived toggle rate value (0.114286) for the clock net 'clk' conflicts with the annotated value (0.117647). Using the annotated value. (PWR-12)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+Warning: Design has unannotated black box outputs. (PWR-428)
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : audioport
+Version: T-2022.03-SP5-1
+Date   : Mon May  4 05:21:50 2026
+****************************************
+
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /research/cas/public/DT3_2026/lib/logic_lib/NangateOpenCellLibrary_typical.db)
+
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+Design        Wire Load Model            Library
+------------------------------------------------
+audioport              5K_hvratio_1_1    NangateOpenCellLibrary
+
+
+Global Operating Voltage = 1.1  
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ns
+    Dynamic Power Units = 1uW    (derived from V,C,T units)
+    Leakage Power Units = 1nW
+
+
+Attributes
+----------
+i - Including register clock pin internal power
+
+
+  Cell Internal Power  =   1.7705 mW   (99%)
+  Net Switching Power  =  10.1798 uW    (1%)
+                         ---------
+Total Dynamic Power    =   1.7807 mW  (100%)
+
+Cell Leakage Power     = 715.4662 uW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.6655            0.0000            0.6655  (   0.03%)
+clock_network  1.6704e+03            7.2454        1.7725e+03        1.6794e+03  (  67.28%)  i
+register          99.4485            0.9735        4.3054e+05          530.9761  (  21.27%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational      0.7214            1.2954        2.8315e+05          285.1672  (  11.42%)
+--------------------------------------------------------------------------------------------------
+Total          1.7705e+03 uW        10.1798 uW     7.1547e+05 nW     2.4962e+03 uW
+1

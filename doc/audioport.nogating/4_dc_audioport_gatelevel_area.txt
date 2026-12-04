@@ -1,0 +1,64 @@
+ 
+****************************************
+Report : area
+Design : audioport
+Version: T-2022.03-SP5-1
+Date   : Mon May  4 05:21:50 2026
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /research/cas/public/DT3_2026/lib/logic_lib/NangateOpenCellLibrary_typical.db)
+
+Number of ports:                          413
+Number of nets:                         18067
+Number of cells:                        13587
+Number of combinational cells:           9478
+Number of sequential cells:              4094
+Number of macros/black boxes:               0
+Number of buf/inv:                       2162
+Number of references:                       6
+
+Combinational area:              10821.146273
+Buf/Inv area:                     1234.240004
+Noncombinational area:           27209.140391
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                 38030.286664
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area            Local cell area
+                                  -------------------  ------------------------------ 
+Hierarchical cell                 Absolute    Percent  Combi-      Noncombi-   Black-
+                                  Total       Total    national    national    boxes   Design
+--------------------------------  ----------  -------  ----------  ----------  ------  -------------------
+audioport                         38030.2867    100.0      9.0440      0.0000  0.0000  audioport
+cdc_unit_1                          919.5620      2.4    190.7220    728.8400  0.0000  cdc_unit_test_1
+control_unit_1                    36114.2886     95.0  10352.1883  25762.1004  0.0000  control_unit_test_1
+i2s_unit_1                          987.3920      2.6    269.1920    718.2000  0.0000  i2s_unit_test_1
+--------------------------------  ----------  -------  ----------  ----------  ------  -------------------
+Total                                                  10821.1463  27209.1404  0.0000
+
+
+Area of detected synthetic parts
+--------------------------------
+  No DW parts to report!
+
+Estimated area of ungrouped synthetic parts
+-------------------------------------------
+                           Estimated  Perc. of
+  Module   Implem.  Count       Area cell area
+  -------- -------  ----- ---------- ---------
+  DW01_dec apparch      4    57.7189      0.2%
+  DW01_inc apparch      1    19.5832      0.1%
+  DW_cmp   apparch      4    10.9060      0.0%
+  -------- -------  ----- ---------- ---------
+  Total:                9    88.2080      0.2%
+
+Total synthetic cell area:              88.2080  0.2%  (estimated)
+
+1

@@ -1,0 +1,274 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay min
+        -max_paths 1
+Design : audioport
+Version: T-2022.03-SP5-1
+Date   : Mon May  4 05:21:50 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: control_unit_1/ltail_r_reg[6]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: cdc_unit_1/handshake_ack_sync1_reg
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  audioport          5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  control_unit_1/ltail_r_reg[6]/CK (SDFFR_X1)             0.00 #     0.00 r
+  control_unit_1/ltail_r_reg[6]/Q (SDFFR_X1)              0.07       0.07 r
+  control_unit_1/test_so1 (control_unit_test_1)           0.00       0.07 r
+  cdc_unit_1/test_si2 (cdc_unit_test_1)                   0.00       0.07 r
+  cdc_unit_1/handshake_ack_sync1_reg/SI (SDFFR_X1)        0.01       0.08 r
+  data arrival time                                                  0.08
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  cdc_unit_1/handshake_ack_sync1_reg/CK (SDFFR_X1)        0.00       0.00 r
+  library hold time                                      -0.01      -0.01
+  data required time                                                -0.01
+  --------------------------------------------------------------------------
+  data required time                                                -0.01
+  data arrival time                                                 -0.08
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.09
+
+
+  Startpoint: PWDATA[6] (input port clocked by clk)
+  Endpoint: control_unit_1/rdata_r_reg[0][6]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk_in2reg
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  audioport          5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    5.00       5.00 r
+  PWDATA[6] (in)                                          0.00       5.00 r
+  control_unit_1/PWDATA[6] (control_unit_test_1)          0.00       5.00 r
+  control_unit_1/U3128/ZN (OAI22_X1)                      0.05       5.05 f
+  control_unit_1/U3129/ZN (INV_X1)                        0.02       5.07 r
+  control_unit_1/rdata_r_reg[0][6]/D (SDFFR_X1)           0.01       5.08 r
+  data arrival time                                                  5.08
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  control_unit_1/rdata_r_reg[0][6]/CK (SDFFR_X1)          0.00       0.00 r
+  library hold time                                      -0.01      -0.01
+  data required time                                                -0.01
+  --------------------------------------------------------------------------
+  data required time                                                -0.01
+  data arrival time                                                 -5.08
+  --------------------------------------------------------------------------
+  slack (MET)                                                        5.09
+
+
+  Startpoint: control_unit_1/irq_r_reg
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: irq_out (output port clocked by clk)
+  Path Group: clk_reg2out
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  audioport          5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  control_unit_1/irq_r_reg/CK (SDFFR_X1)                  0.00 #     0.00 r
+  control_unit_1/irq_r_reg/Q (SDFFR_X1)                   0.07       0.07 f
+  control_unit_1/irq_out (control_unit_test_1)            0.00       0.07 f
+  irq_out (out)                                           0.00       0.07 f
+  data arrival time                                                  0.07
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  output external delay                                  -5.00      -5.00
+  data required time                                                -5.00
+  --------------------------------------------------------------------------
+  data required time                                                -5.00
+  data arrival time                                                 -0.07
+  --------------------------------------------------------------------------
+  slack (MET)                                                        5.07
+
+
+  Startpoint: cdc_unit_1/handshake_ack_sync1_reg
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: cdc_unit_1/handshake_ack_sync2_reg
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk_reg2reg
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  audioport          5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  cdc_unit_1/handshake_ack_sync1_reg/CK (SDFFR_X1)        0.00 #     0.00 r
+  cdc_unit_1/handshake_ack_sync1_reg/Q (SDFFR_X1)         0.07       0.07 r
+  cdc_unit_1/handshake_ack_sync2_reg/D (DFFR_X1)          0.01       0.08 r
+  data arrival time                                                  0.08
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  cdc_unit_1/handshake_ack_sync2_reg/CK (DFFR_X1)         0.00       0.00 r
+  library hold time                                       0.01       0.01
+  data required time                                                 0.01
+  --------------------------------------------------------------------------
+  data required time                                                 0.01
+  data arrival time                                                 -0.08
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.07
+
+
+  Startpoint: i2s_unit_1/cnt_reg[2]
+              (rising edge-triggered flip-flop clocked by mclk)
+  Endpoint: i2s_unit_1/cnt_reg[3]
+            (rising edge-triggered flip-flop clocked by mclk)
+  Path Group: mclk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  audioport          5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock mclk (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  i2s_unit_1/cnt_reg[2]/CK (SDFFR_X1)      0.00       0.00 r
+  i2s_unit_1/cnt_reg[2]/Q (SDFFR_X1)       0.07       0.07 r
+  i2s_unit_1/cnt_reg[3]/SI (SDFFR_X1)      0.01       0.08 r
+  data arrival time                                   0.08
+
+  clock mclk (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  i2s_unit_1/cnt_reg[3]/CK (SDFFR_X1)      0.00       0.00 r
+  library hold time                       -0.01      -0.01
+  data required time                                 -0.01
+  -----------------------------------------------------------
+  data required time                                 -0.01
+  data arrival time                                  -0.08
+  -----------------------------------------------------------
+  slack (MET)                                         0.09
+
+
+  Startpoint: scan_en_in (input port clocked by clk)
+  Endpoint: PRDATA[0] (output port clocked by clk)
+  Path Group: mclk_in2out
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  audioport          5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     5.00       5.00 r
+  scan_en_in (in)                          0.00 #     5.00 r
+  U25/Z (MUX2_X1)                          0.07 #     5.07 r
+  PRDATA[0] (out)                          0.00       5.08 r
+  data arrival time                                   5.08
+
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  output external delay                   -5.00      -5.00
+  data required time                                 -5.00
+  -----------------------------------------------------------
+  data required time                                 -5.00
+  data arrival time                                  -5.08
+  -----------------------------------------------------------
+  slack (MET)                                        10.08
+
+
+  Startpoint: i2s_unit_1/ws_reg_reg
+              (rising edge-triggered flip-flop clocked by mclk)
+  Endpoint: ws_out (output port clocked by mclk)
+  Path Group: mclk_reg2out
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  audioport          5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock mclk (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  i2s_unit_1/ws_reg_reg/CK (SDFFR_X1)      0.00       0.00 r
+  i2s_unit_1/ws_reg_reg/Q (SDFFR_X1)       0.07       0.07 f
+  i2s_unit_1/U236/ZN (AND2_X1)             0.04       0.11 f
+  i2s_unit_1/ws_out (i2s_unit_test_1)      0.00       0.11 f
+  ws_out (out)                             0.00       0.11 f
+  data arrival time                                   0.11
+
+  clock mclk (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  output external delay                    0.00       0.00
+  data required time                                  0.00
+  -----------------------------------------------------------
+  data required time                                  0.00
+  data arrival time                                  -0.11
+  -----------------------------------------------------------
+  slack (MET)                                         0.11
+
+
+  Startpoint: cdc_unit_1/handshake_req_sync1_reg
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: cdc_unit_1/handshake_req_sync2_reg
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: mclk_reg2reg
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  audioport          5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  cdc_unit_1/handshake_req_sync1_reg/CK (SDFFR_X1)        0.00       0.00 r
+  cdc_unit_1/handshake_req_sync1_reg/Q (SDFFR_X1)         0.07       0.07 r
+  cdc_unit_1/handshake_req_sync2_reg/D (DFFR_X1)          0.01       0.08 r
+  data arrival time                                                  0.08
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  cdc_unit_1/handshake_req_sync2_reg/CK (DFFR_X1)         0.00       0.00 r
+  library hold time                                       0.01       0.01
+  data required time                                                 0.01
+  --------------------------------------------------------------------------
+  data required time                                                 0.01
+  data arrival time                                                 -0.08
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.07
+
+
+1
