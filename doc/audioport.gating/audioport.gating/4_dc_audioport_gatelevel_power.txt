@@ -1,0 +1,66 @@
+Information: Updating design information... (UID-85)
+Information: There are 175 clock pins driven by multiple clocks, and some of them are driven by up-to 2 clocks. (TIM-099)
+Warning: There are 1 switching activity information conflicts. (PWR-19)
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Invalid switching activity annotation on constant net(s) is being ignored. (PWR-421)
+Warning: The derived toggle rate value (0.114286) for the clock net 'clk' conflicts with the annotated value (0.117647). Using the annotated value. (PWR-12)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated black box outputs. (PWR-428)
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : audioport
+Version: T-2022.03-SP5-1
+Date   : Mon May  4 05:32:12 2026
+****************************************
+
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /research/cas/public/DT3_2026/lib/logic_lib/NangateOpenCellLibrary_typical.db)
+
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+Design        Wire Load Model            Library
+------------------------------------------------
+audioport              5K_hvratio_1_1    NangateOpenCellLibrary
+
+
+Global Operating Voltage = 1.1  
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ns
+    Dynamic Power Units = 1uW    (derived from V,C,T units)
+    Leakage Power Units = 1nW
+
+
+Attributes
+----------
+i - Including register clock pin internal power
+
+
+  Cell Internal Power  =   1.1672 mW   (84%)
+  Net Switching Power  = 214.1421 uW   (16%)
+                         ---------
+Total Dynamic Power    =   1.3813 mW  (100%)
+
+Cell Leakage Power     = 540.1357 uW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.2635            0.0000            0.2635  (   0.01%)
+clock_network  1.0483e+03          212.0218        1.9969e+04        1.2803e+03  (  66.63%)  i
+register         118.6650            0.5913        4.3643e+05          555.6816  (  28.92%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational      0.2036            1.2650        8.3740e+04           85.2088  (   4.43%)
+--------------------------------------------------------------------------------------------------
+Total          1.1672e+03 uW       214.1415 uW     5.4014e+05 nW     1.9214e+03 uW
+1
