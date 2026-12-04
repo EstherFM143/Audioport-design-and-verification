@@ -1,0 +1,359 @@
+# 
+# Questa Static Verification System
+# Version 2024.3_2 5905218 linux_x86_64 04-Dec-2024
+# 
+# This material contains trade secrets or otherwise
+# confidential information owned by
+# Siemens Industry Software Inc. or its affiliates
+# (collectively, "SISW"), or its licensors. Access
+# to and use of this information is strictly limited
+# as set forth in the customer's applicable
+# agreements with SISW.
+# 
+# Unpublished work. Copyright 2024 Siemens
+# 
+# do scripts/qformal.tcl
+# Command : vlib output/i2s_unit_qformal_work
+# Command : vmap work output/i2s_unit_qformal_work
+# QuestaSim-64 vmap 2024.3_2 Lib Mapping Utility 2024.11 Nov 25 2024
+# vmap work output/i2s_unit_qformal_work 
+# Modifying modelsim.ini
+# Command : configure output directory output/i2s_unit_qformal
+# Command : vcom -2008 -mixedsvvh -work work input/i2s_unit.vhd
+# QuestaSim-64 vcom 2024.3_2 Compiler 2024.11 Nov 25 2024
+# Start time: 13:33:11 on Mar 06,2026
+# vcom -2008 -mixedsvvh -work work input/i2s_unit.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity i2s_unit
+# -- Compiling architecture RTL of i2s_unit
+# End time: 13:33:11 on Mar 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Command : vlog -suppress 13314 +define+design_top_is_i2s_unit +define+RTL_VERIF +incdir+input -cuname i2s_unit_sva_bind_pkg -mfcu input/apb_pkg.sv input/audioport_pkg.sv input/audioport_util_pkg.sv input/i2s_unit_svamod.sv input/sva_bindings.svh
+# QuestaSim-64 vlog 2024.3_2 Compiler 2024.11 Nov 25 2024
+# Start time: 13:33:11 on Mar 06,2026
+# vlog -suppress 13314 "+define+design_top_is_i2s_unit" "+define+RTL_VERIF" "+incdir+input" -cuname i2s_unit_sva_bind_pkg -mfcu input/apb_pkg.sv input/audioport_pkg.sv input/audioport_util_pkg.sv input/i2s_unit_svamod.sv input/sva_bindings.svh 
+# -- Compiling package apb_pkg
+# -- Compiling package audioport_pkg
+# -- Importing package apb_pkg
+# -- Compiling package audioport_util_pkg
+# -- Importing package audioport_pkg
+# -- Compiling package i2s_unit_sva_bind_pkg
+# -- Importing package audioport_pkg
+# -- Importing package apb_pkg
+# -- Importing package audioport_util_pkg
+# -- Compiling module i2s_unit_svamod
+# 
+# Top level modules:
+# 	--none--
+# End time: 13:33:11 on Mar 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Command : formal compile -d i2s_unit -cuname i2s_unit_sva_bind_pkg
+# 
+# Questa Static Verification System
+# Version 2024.3_2 5905218 linux_x86_64 04-Dec-2024
+# log created Fri Mar  6 13:33:11 2026 by emtitu23 on lehmus-cn8.oulu.fi
+# 
+# Executing Command : formal compile -d i2s_unit -cuname i2s_unit_sva_bind_pkg
+# File: /homedir01/emtitu23/DT3_2026/project/workdir/scripts/qformal.tcl, Line: 166
+# 
+### Starting Step: netlist elaborate ### 
+# 
+## Elaborating Design...
+# Reading MTI mapping for library mapping
+# Writing all MTI mappings to vmap output ...
+# 
+# Top level modules:
+# 	i2s_unit
+# 	i2s_unit_sva_bind_pkg
+# 
+# Analyzing design...
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading entity i2s_unit
+# -- Loading architecture RTL of i2s_unit
+# -- Loading package z0in_work.i2s_unit_sva_bind_pkg
+# -- Importing package z0in_work.audioport_pkg
+# -- Importing package z0in_work.apb_pkg
+# -- Importing package z0in_work.audioport_util_pkg
+# -- Loading module z0in_work.i2s_unit_svamod
+# -- Loading package vl_types
+# Optimizing 8 design-units (inlining 0/3 module instances, 0/1 architecture instances):
+# -- Optimizing package z0in_work.apb_pkg(fast)
+# -- Optimizing package z0in_work.audioport_pkg(fast)
+# -- Optimizing package z0in_work.audioport_util_pkg(fast)
+# -- Optimizing package z0in_work.i2s_unit_sva_bind_pkg(fast)
+# -- Optimizing module z0in_work.i2s_unit_svamod(fast)
+# -- Optimizing architecture RTL of i2s_unit
+# Optimized design name is zi_opt_csl_1326692604_1
+# Identified prefix 'i2s_unit'.
+# 
+### Starting Step: netlist create ### 
+# 
+## Synthesizing netlist...
+# Processing module 'i2s_unit_svamod'
+# Elaborating module 'i2s_unit_svamod'.
+# Processing module 'i2s_unit(rtl)'
+# Elaborating module 'i2s_unit(rtl)'.
+# 
+##Time Taken (Synthesis) = 38456043.000000 ticks = 38.456043 secs
+# 
+### Starting Step: formal compile ### 
+# 
+## Processing Formal Logic...
+# Processing module 'i2s_unit_svamod'
+# Restoring module 'i2s_unit_svamod'.
+# Processing module 'i2s_unit(rtl)'
+# Restoring module 'i2s_unit(rtl)'.
+# Flattening design 'i2s_unit_svamod'.
+# Flattening design 'i2s_unit(rtl)'.
+# Info    : Detected clock.  Clock: clk.  [netlist-11]
+# Info    : Detected asynchronous reset.  Signal: rst_n, active low.  [netlist-106]
+# 
+# Clocks
+# ------------------------------------------------------------------------------
+# Port                                   Period         Waveform
+# ------------------------------------------------------------------------------
+# clk                                      54.2           0 27.1 
+# ------------------------------------------------------------------------------
+# 
+# Blackboxes
+# ------------------------------------------------------------------------------
+# Module name                                                Reason
+# ------------------------------------------------------------------------------
+# <no blackboxed modules>
+# ------------------------------------------------------------------------------
+# 
+# Inferred directives
+# ------------------------------------------------------------------------------
+# <no inferred directives>
+# ------------------------------------------------------------------------------
+# 
+# Formal model has been created.  Design 'i2s_unit'.
+# 
+# Property Summary
+# -------------------------------------------------------------------------------
+# Total  Directives :66
+# Assert Directives :52
+# Assume Directives :3
+# Cover  Directives :11
+# 
+# SVA Summary
+# -------------------------------------------------------------------------------
+# SVA Directive Type        Directives           Checkers
+# -------------------------------------------------------------------------------
+# Assert                        52                  52
+# Assume                         3                   3
+# Cover                         11                  11
+# -------------------------------------------------------------------------------
+# 
+# To see results in the GUI run:
+# qverify /homedir01/emtitu23/DT3_2026/project/workdir/output/i2s_unit_qformal/propcheck.db
+# 
+# 
+# Message Summary
+# ---------------------------------------------------------------------------
+# Count  Type     Message ID         Summary
+# ---------------------------------------------------------------------------
+#     1  Info     netlist-106        Detected asynchronous reset.
+#     1  Info     netlist-11         Detected clock.
+# 
+# Final Process Statistics: Max memory 838MB, CPU time 39s, Total time 41s
+# 
+# End of log Fri Mar  6 13:33:53 2026
+# 
+# Command : formal verify -timeout 120m
+# 
+# Questa Static Verification System
+# Version 2024.3_2 5905218 linux_x86_64 04-Dec-2024
+# log created Fri Mar  6 13:33:54 2026 by emtitu23 on lehmus-cn8.oulu.fi
+# 
+# Executing Command : formal verify -timeout 120m 
+# File: /homedir01/emtitu23/DT3_2026/project/workdir/scripts/qformal.tcl, Line: 178
+# 
+# Info    : Using initialization sequence file to initialize design state.  File '/homedir01/emtitu23/DT3_2026/project/workdir/input/rst.questa_init'.  [formal-205]
+# Info    : Automatically constraining reset signal to de-assert after initialization sequence (use -auto_constraint_off option to disable).  Signal 'rst_n', Value '1'.  [formal-285]
+# Info	: Warning(line 4): no $default_clock declared, using clk
+# Applying synthesis semantics to design: i2s_unit
+# [00:00:00] Target Status: Done 0/63, Update 0/63, Proof radius min=0, avg=0.00
+# [00:00:00] Check Status: Vacuity 0/52
+# [00:00:00] Engine Process Status: 0 running, 0 pending, 0 terminated, Mem=0GB
+# Info    : Established connection with engine process.  Hostname 'lehmus-cn8.oulu.fi', PID 33726, Id 1, Time [00:00:00].  [formal-385]
+# Info    : Established connection with engine process.  Hostname 'lehmus-cn8.oulu.fi', PID 33737, Id 6, Time [00:00:00].  [formal-385]
+# Info    : Established connection with engine process.  Hostname 'lehmus-cn8.oulu.fi', PID 33733, Id 3, Time [00:00:00].  [formal-385]
+# Info    : Established connection with engine process.  Hostname 'lehmus-cn8.oulu.fi', PID 33735, Id 2, Time [00:00:00].  [formal-385]
+# Info    : Established connection with engine process.  Hostname 'lehmus-cn8.oulu.fi', PID 33734, Id 4, Time [00:00:00].  [formal-385]
+# Info    : Established connection with engine process.  Hostname 'lehmus-cn8.oulu.fi', PID 33736, Id 5, Time [00:00:00].  [formal-385]
+# Info    : Established connection with engine process.  Hostname 'lehmus-cn8.oulu.fi', PID 33743, Id 7, Time [00:00:00].  [formal-385]
+# Info    : Established connection with engine process.  Hostname 'lehmus-cn8.oulu.fi', PID 33753, Id 8, Time [00:00:00].  [formal-385]
+# [00:00:00] Proven: CHECKER_MODULE.X_play_in (engine:7, vacuity check:inconclusive)
+# [00:00:00] Proven: CHECKER_MODULE.ar_ws_out_conn (engine:0, vacuity check:inconclusive)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.X_play_in (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.X_audio0_in (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.X_audio1_in (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.X_tick_in (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.X_req_out (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.X_sck_out (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.X_ws_out (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.X_sdo_out (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.X_play_mode (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.X_stop_pending (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.X_cnt (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.X_sck_phase (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.X_sck_index (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.X_sck_int (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.X_sck_fall (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.X_ws_reg (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.X_ws_toggle (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.X_in_reg (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.X_sh_reg (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.X_shift_pulse (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.X_load_pulse (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.X_end_frame (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.X_req_pulse (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.af_sck_start (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.ar_sck_phase_decode (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.ar_sck_index_decode (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.ar_sck_int_decode (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.ar_sck_fall_decode (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.ar_load_pulse_decode (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.ar_shift_pulse_decode (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.ar_end_frame_decode (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.ar_ws_toggle_decode (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.ar_req_pulse_decode (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.ar_sck_out_conn (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.ar_ws_out_conn (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.ar_req_out_conn (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.ar_sdo_out_conn (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.ar_cnt_hold_in_standby (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.ar_in_reg_clears_in_standby (engine:10, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.ar_sh_reg_clears_in_standby (engine:10, radius:1)
+# [00:00:00] Covered: CHECKER_MODULE.cf_tick_in_play_only (engine:7, radius:1)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.af_sck_wave (engine:7, radius:2)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.ar_cnt_increments_in_play (engine:7, radius:2)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.ar_sh_reg_loads_on_load_pulse (engine:7, radius:5)
+# [00:00:00] Vacuity Check Passed: CHECKER_MODULE.af_req_out_seen (engine:7, radius:6)
+# [00:00:00] Covered: CHECKER_MODULE.cf_sck_start (engine:7, radius:2)
+# [00:00:00] Fired: CHECKER_MODULE.af_req_out_seen (engine:7, radius:6)
+# [00:00:00] Proven: CHECKER_MODULE.X_audio0_in (engine:7, vacuity check:passed)
+# [00:00:00] Proven: CHECKER_MODULE.X_audio1_in (engine:7, vacuity check:passed)
+# [00:00:00] Proven: CHECKER_MODULE.X_tick_in (engine:7, vacuity check:passed)
+# [00:00:00] Proven: CHECKER_MODULE.X_req_out (engine:7, vacuity check:passed)
+# [00:00:00] Proven: CHECKER_MODULE.X_sck_out (engine:7, vacuity check:passed)
+# [00:00:00] Proven: CHECKER_MODULE.X_ws_out (engine:7, vacuity check:passed)
+# [00:00:00] Proven: CHECKER_MODULE.ar_req_out_conn (engine:0, vacuity check:passed)
+# [00:00:00] Proven: CHECKER_MODULE.X_sck_index (engine:0, vacuity check:passed)
+# [00:00:00] Proven: CHECKER_MODULE.ar_sdo_out_conn (engine:10, vacuity check:passed)
+# [00:00:00] Proven: CHECKER_MODULE.X_sck_int (engine:0, vacuity check:passed)
+# [00:00:00] Proven: CHECKER_MODULE.X_sck_fall (engine:0, vacuity check:passed)
+# [00:00:00] Proven: CHECKER_MODULE.X_sdo_out (engine:0, vacuity check:passed)
+# [00:00:00] Proven: CHECKER_MODULE.X_ws_reg (engine:0, vacuity check:passed)
+# [00:00:00] Proven: CHECKER_MODULE.X_play_mode (engine:0, vacuity check:passed)
+# [00:00:00] Proven: CHECKER_MODULE.X_ws_toggle (engine:0, vacuity check:passed)
+# [00:00:00] Proven: CHECKER_MODULE.X_stop_pending (engine:0, vacuity check:passed)
+# [00:00:00] Proven: CHECKER_MODULE.X_in_reg (engine:0, vacuity check:passed)
+# [00:00:00] Proven: CHECKER_MODULE.X_cnt (engine:0, vacuity check:passed)
+# [00:00:00] Proven: CHECKER_MODULE.X_sh_reg (engine:0, vacuity check:passed)
+# [00:00:00] Proven: CHECKER_MODULE.X_sck_phase (engine:0, vacuity check:passed)
+# [00:00:00] Proven: CHECKER_MODULE.X_shift_pulse (engine:0, vacuity check:passed)
+# [00:00:00] Proven: CHECKER_MODULE.X_load_pulse (engine:0, vacuity check:passed)
+# [00:00:00] Proven: CHECKER_MODULE.X_end_frame (engine:0, vacuity check:passed)
+# [00:00:00] Proven: CHECKER_MODULE.X_req_pulse (engine:0, vacuity check:passed)
+# [00:00:00] Covered: CHECKER_MODULE.cf_tick_in_pulse (engine:7, radius:2)
+# [00:00:00] Proven: CHECKER_MODULE.af_ws_change (engine:7, vacuity check:inconclusive)
+# [00:00:01] Covered: CHECKER_MODULE.cf_sck_wave (engine:7, radius:9)
+# [00:00:01] Proven: CHECKER_MODULE.af_req_out_pulse (engine:7, vacuity check:inconclusive)
+# [00:00:01] Proven: CHECKER_MODULE.ar_sck_index_decode (engine:0, vacuity check:passed)
+# [00:00:01] Proven: CHECKER_MODULE.ar_sck_int_decode (engine:0, vacuity check:passed)
+# [00:00:01] Proven: CHECKER_MODULE.ar_sck_fall_decode (engine:0, vacuity check:passed)
+# [00:00:01] Proven: CHECKER_MODULE.ar_load_pulse_decode (engine:0, vacuity check:passed)
+# [00:00:01] Proven: CHECKER_MODULE.ar_shift_pulse_decode (engine:0, vacuity check:passed)
+# [00:00:01] Proven: CHECKER_MODULE.af_sdo_change (engine:10, vacuity check:inconclusive)
+# [00:00:01] Proven: CHECKER_MODULE.ar_end_frame_decode (engine:0, vacuity check:passed)
+# [00:00:01] Proven: CHECKER_MODULE.ar_ws_toggle_decode (engine:0, vacuity check:passed)
+# [00:00:01] Proven: CHECKER_MODULE.ar_req_pulse_decode (engine:0, vacuity check:passed)
+# [00:00:01] Proven: CHECKER_MODULE.ar_sck_out_conn (engine:0, vacuity check:passed)
+# [00:00:01] Proven: CHECKER_MODULE.af_req_sck_align (engine:7, vacuity check:inconclusive)
+# [00:00:01] Vacuity Check Passed: CHECKER_MODULE.ar_in_reg_capture (engine:7, radius:4)
+# [00:00:01] Vacuity Check Passed: CHECKER_MODULE.af_sdo_change (engine:7, radius:6)
+# [00:00:01] Covered: CHECKER_MODULE.cf_sdo_change (engine:7, radius:6)
+# [00:00:01] Proven: CHECKER_MODULE.ar_sck_phase_decode (engine:7, vacuity check:passed)
+# [00:00:01] Proven: CHECKER_MODULE.ar_cnt_wraps_at_383 (engine:7, vacuity check:inconclusive)
+# [00:00:02] Proven: CHECKER_MODULE.ar_in_reg_clears_in_standby (engine:7, vacuity check:passed)
+# [00:00:02] Proven: CHECKER_MODULE.ar_sh_reg_loads_on_load_pulse (engine:10, vacuity check:passed)
+# [00:00:02] Vacuity Check Passed: CHECKER_MODULE.ar_sh_reg_shifts_on_shift_pulse (engine:7, radius:13)
+# [00:00:02] Proven: CHECKER_MODULE.ar_sh_reg_clears_in_standby (engine:7, vacuity check:passed)
+# Info    : Established connection with client process.  Hostname 'lehmus-cn8.oulu.fi', PID 33771, Time [00:00:12], Client Process GUI.  [formal-386]
+# [00:00:19] Vacuity Check Passed: CHECKER_MODULE.af_ws_wave (engine:7, radius:186)
+# [00:00:19] Vacuity Check Passed: CHECKER_MODULE.af_ws_change (engine:7, radius:190)
+# [00:00:19] Vacuity Check Passed: CHECKER_MODULE.af_req_out_pulse (engine:7, radius:381)
+# [00:00:19] Vacuity Check Passed: CHECKER_MODULE.af_req_sck_align (engine:7, radius:382)
+# [00:00:19] Vacuity Check Passed: CHECKER_MODULE.ar_cnt_wraps_at_383 (engine:7, radius:385)
+# [00:00:24] Covered: CHECKER_MODULE.cf_ws_change (engine:7, radius:190)
+# [00:00:24] Covered: CHECKER_MODULE.cf_req_sck_align (engine:7, radius:382)
+# [00:00:24] Covered: CHECKER_MODULE.cf_req_out_pulse (engine:7, radius:382)
+# [00:00:24] Covered: CHECKER_MODULE.cf_play_in_stable (engine:7, radius:385)
+# Info    : Signal handled.  Signal: '15' ('SIGTERM').  [formal-248]
+#         : Stopping analysis; process will terminate once results are written out.
+# [00:03:47] Target Status: Done 54/63, Update 63/63, Proof radius min=334, avg=431.3
+# [00:03:47] Check Status: Vacuity 52/52
+# [00:03:47] Engine Process Status: 0 running, 0 pending, 8 terminated, Mem=3GB
+# 
+# 
+# --------- Process Statistics ----------
+# Elapsed Time                     227 s
+# Total CPU Time                   436 s
+# Total Peak Memory                3.4 GB
+# ---------- Engine Processes -----------
+# Average CPU Time                  54 s
+# Minimum CPU Utilization           23 %
+# Average Peak Memory              0.4 GB
+# Maximum Peak Memory              0.7 GB
+# Peak Cores                         8
+# Distinct Machines                  1
+# Launch Failures                    0
+# Unexpected Process Terminations    0
+# Successful Re-connections          0
+# ---------------------------------------
+# 
+# 
+# ========================================
+# Property Summary                   Count
+# ========================================
+# Assumes                                3
+# ========================================
+# Asserts                               52
+# ----------------------------------------
+# Proven                                44
+# Fired                                  1
+# Inconclusive                           7
+# ========================================
+# Covers                                11
+# ----------------------------------------
+# Covered                                9
+# Inconclusive                           2
+# ========================================
+# 
+# Message Summary
+# ---------------------------------------------------------------------------
+# Count  Type     Message ID         Summary
+# ---------------------------------------------------------------------------
+#     1  Info     formal-205         Using initialization sequence file to initialize design state.
+#     1  Info     formal-248         Signal handled.
+#     1  Info     formal-285         Automatically constraining reset signal to de-assert after initialization sequence (use -auto_constraint_off option to disable).
+#     8  Info     formal-385         Established connection with engine process.
+#     1  Info     formal-386         Established connection with client process.
+# 
+# Final Process Statistics: Peak Memory 0.67GB, Cumulative CPU Time 436s, Elapsed Time 227s
+# 
+# To see results in the GUI run:
+# qverify /homedir01/emtitu23/DT3_2026/project/workdir/output/i2s_unit_qformal/propcheck.db
+# 
+# Error   : Error encountered executing Tcl command.  Command: formal verify, File: /homedir01/emtitu23/DT3_2026/project/workdir/scripts/qformal.tcl, Line: 178.  [cli-7]
+# Command : formal load db output/i2s_unit_qformal/propcheck.db/formal_verify.db
+# Command : formal generate ucdb formal_coverage.ucdb
+# Fatal   : Issues exist in previous Tcl shell commands.  Exiting before running command: 'formal generate ucdb', Number of issues: 1, refer to 'output/i2s_unit_qformal/qverify.log' for more information.  [cli-11]

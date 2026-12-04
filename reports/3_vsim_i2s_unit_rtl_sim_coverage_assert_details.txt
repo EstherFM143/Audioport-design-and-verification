@@ -1,0 +1,47 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /i2s_unit_tb/TEST
+=== Design Unit: work.i2s_unit_test
+=================================================================================
+
+Assertion Coverage:
+    Assertions                       4         4         0   100.00%
+--------------------------------------------------------------------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass     Vacuous    Disable    Attempt     Active Peak Active ATV
+                                                  Count        Count    Count      Count      Count       Count  Count          
+--------------------------------------------------------------------------------------------------------------------------------
+/i2s_unit_tb/TEST/data_generator/#ublk#203407508#108/immed__137
+                     input/i2s_unit_test.sv(137)
+                                                        0       1913          0          0       1913          0           0 off
+/i2s_unit_tb/TEST/data_generator/#ublk#203407508#181/immed__220
+                     input/i2s_unit_test.sv(220)
+                                                        0       1721          0          0       1721          0           0 off
+/i2s_unit_tb/TEST/data_generator/#ublk#203407508#263/immed__278
+                     input/i2s_unit_test.sv(278)
+                                                        0       1913          0          0       1913          0           0 off
+/i2s_unit_tb/TEST/data_checker/ia_i2s_txrx_check
+                     input/i2s_unit_test.sv(335)
+                                                        0         15          0          0         15          0           0 off
+
+
+ASSERTION RESULTS:
+--------------------------------------------------------------------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass     Vacuous    Disable    Attempt     Active Peak Active ATV
+                                                  Count        Count    Count      Count      Count       Count  Count          
+--------------------------------------------------------------------------------------------------------------------------------
+/i2s_unit_tb/TEST/data_generator/#ublk#203407508#108/immed__137
+                     input/i2s_unit_test.sv(137)
+                                                        0       1913          0          0       1913          0           0 off
+/i2s_unit_tb/TEST/data_generator/#ublk#203407508#181/immed__220
+                     input/i2s_unit_test.sv(220)
+                                                        0       1721          0          0       1721          0           0 off
+/i2s_unit_tb/TEST/data_generator/#ublk#203407508#263/immed__278
+                     input/i2s_unit_test.sv(278)
+                                                        0       1913          0          0       1913          0           0 off
+/i2s_unit_tb/TEST/data_checker/ia_i2s_txrx_check
+                     input/i2s_unit_test.sv(335)
+                                                        0         15          0          0         15          0           0 off
+
+Total Coverage By Instance (filtered view): 100.00%
+

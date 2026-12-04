@@ -1,0 +1,39 @@
+ 
+****************************************
+Report : clock timing
+        -type summary
+Design : i2s_unit
+Version: T-2022.03-SP5-1
+Date   : Fri Mar  6 13:44:21 2026
+****************************************
+
+  Clock: clk
+----------------------------------------------------------------------------
+  Maximum setup launch latency:
+      cnt_reg[1]/CK                                          0.00      wr-+
+
+  Minimum setup capture latency:
+      cnt_reg[1]/CK                                          0.00      wr-+
+
+  Minimum hold launch latency:
+      cnt_reg[1]/CK                                          0.00      br-+
+
+  Maximum hold capture latency:
+      cnt_reg[1]/CK                                          0.00      br-+
+
+  Maximum active transition:
+      cnt_reg[1]/CK                                          0.00      wr-+
+
+  Minimum active transition:
+      cnt_reg[1]/CK                                          0.00      wr-+
+
+  Maximum setup skew:
+      cnt_reg[0]/CK                                                    wr-+
+      cnt_reg[0]/CK                                          0.00      wr-+
+
+  Maximum hold skew:
+      cnt_reg[0]/CK                                                    br-+
+      cnt_reg[0]/CK                                          0.00      br-+
+----------------------------------------------------------------------------
+
+1

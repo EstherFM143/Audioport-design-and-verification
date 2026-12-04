@@ -1,0 +1,135 @@
+ 
+****************************************
+Report : qor
+Design : cdc_unit
+Version: T-2022.03-SP5-1
+Date   : Fri Mar 20 15:02:51 2026
+****************************************
+
+
+  Timing Path Group 'clk_in2reg'
+  -----------------------------------
+  Levels of Logic:               3.00
+  Critical Path Length:          0.40
+  Critical Path Slack:          14.43
+  Critical Path Clk Period:     17.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+  Timing Path Group 'clk_reg2out'
+  -----------------------------------
+  Levels of Logic:               1.00
+  Critical Path Length:          0.12
+  Critical Path Slack:          14.75
+  Critical Path Clk Period:     17.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+  Timing Path Group 'clk_reg2reg'
+  -----------------------------------
+  Levels of Logic:               3.00
+  Critical Path Length:          0.47
+  Critical Path Slack:          16.49
+  Critical Path Clk Period:     17.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+  Timing Path Group 'mclk_reg2out'
+  -----------------------------------
+  Levels of Logic:               2.00
+  Critical Path Length:          0.36
+  Critical Path Slack:          47.06
+  Critical Path Clk Period:     54.20
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+  Timing Path Group 'mclk_reg2reg'
+  -----------------------------------
+  Levels of Logic:               2.00
+  Critical Path Length:          0.42
+  Critical Path Slack:          53.73
+  Critical Path Clk Period:     54.20
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+
+  Cell Count
+  -----------------------------------
+  Hierarchical Cell Count:          0
+  Hierarchical Port Count:          0
+  Leaf Cell Count:                224
+  Buf/Inv Cell Count:               8
+  Buf Cell Count:                   5
+  Inv Cell Count:                   3
+  CT Buf/Inv Cell Count:            1
+  Combinational Cell Count:       114
+  Sequential Cell Count:          110
+  Macro Count:                      0
+  -----------------------------------
+
+
+  Area
+  -----------------------------------
+  Combinational Area:      196.573999
+  Noncombinational Area:   585.200019
+  Buf/Inv Area:              5.586000
+  Total Buffer Area:             3.99
+  Total Inverter Area:           1.60
+  Macro/Black Box Area:      0.000000
+  Net Area:                  0.000000
+  -----------------------------------
+  Cell Area:               781.774018
+  Design Area:             781.774018
+
+
+  Design Rules
+  -----------------------------------
+  Total Number of Nets:           285
+  Nets With Violations:             0
+  Max Trans Violations:             0
+  Max Cap Violations:               0
+  -----------------------------------
+
+
+  Hostname: lehmus-cn7.oulu.fi
+
+  Compile CPU Statistics
+  -----------------------------------------
+  Resource Sharing:                    0.00
+  Logic Optimization:                  0.00
+  Mapping Optimization:                0.00
+  -----------------------------------------
+  Overall Compile Time:                0.99
+  Overall Compile Wall Clock Time:     1.22
+
+  --------------------------------------------------------------------
+
+  Design  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+
+  Design (Hold)  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+  --------------------------------------------------------------------
+
+
+1

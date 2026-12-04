@@ -1,0 +1,181 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : cdc_unit
+Version: T-2022.03-SP5-1
+Date   : Fri Mar 20 15:02:51 2026
+****************************************
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: tick_in (input port clocked by clk)
+  Endpoint: tx_r1_reg[13]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk_in2reg
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  cdc_unit           5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     2.12       2.12 f
+  tick_in (in)                             0.00       2.12 f
+  U125/ZN (NAND2_X2)                       0.14       2.27 r
+  U126/Z (CLKBUF_X1)                       0.16       2.43 r
+  U201/Z (MUX2_X1)                         0.09       2.52 f
+  tx_r1_reg[13]/D (DFFR_X1)                0.01       2.53 f
+  data arrival time                                   2.53
+
+  clock clk (rise edge)                   17.00      17.00
+  clock network delay (ideal)              0.00      17.00
+  tx_r1_reg[13]/CK (DFFR_X1)               0.00      17.00 r
+  library setup time                      -0.04      16.96
+  data required time                                 16.96
+  -----------------------------------------------------------
+  data required time                                 16.96
+  data arrival time                                  -2.53
+  -----------------------------------------------------------
+  slack (MET)                                        14.43
+
+
+  Startpoint: req_sff3_reg
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: req_out (output port clocked by clk)
+  Path Group: clk_reg2out
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  cdc_unit           5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  req_sff3_reg/CK (DFFR_X1)                0.00       0.00 r
+  req_sff3_reg/Q (DFFR_X1)                 0.10       0.10 r
+  U132/ZN (NOR2_X1)                        0.02       0.12 f
+  req_out (out)                            0.00       0.12 f
+  data arrival time                                   0.12
+
+  clock clk (rise edge)                   17.00      17.00
+  clock network delay (ideal)              0.00      17.00
+  output external delay                   -2.12      14.88
+  data required time                                 14.88
+  -----------------------------------------------------------
+  data required time                                 14.88
+  data arrival time                                  -0.12
+  -----------------------------------------------------------
+  slack (MET)                                        14.75
+
+
+  Startpoint: ack_c_sff2_reg
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: tx_r1_reg[13]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk_reg2reg
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  cdc_unit           5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  ack_c_sff2_reg/CK (DFFR_X1)              0.00       0.00 r
+  ack_c_sff2_reg/QN (DFFR_X1)              0.07       0.07 f
+  U125/ZN (NAND2_X2)                       0.14       0.21 r
+  U126/Z (CLKBUF_X1)                       0.16       0.37 r
+  U201/Z (MUX2_X1)                         0.09       0.46 f
+  tx_r1_reg[13]/D (DFFR_X1)                0.01       0.47 f
+  data arrival time                                   0.47
+
+  clock clk (rise edge)                   17.00      17.00
+  clock network delay (ideal)              0.00      17.00
+  tx_r1_reg[13]/CK (DFFR_X1)               0.00      17.00 r
+  library setup time                      -0.04      16.96
+  data required time                                 16.96
+  -----------------------------------------------------------
+  data required time                                 16.96
+  data arrival time                                  -0.47
+  -----------------------------------------------------------
+  slack (MET)                                        16.49
+
+
+  Startpoint: req_m_sff2_reg
+              (rising edge-triggered flip-flop clocked by mclk)
+  Endpoint: tick_out (output port clocked by mclk)
+  Path Group: mclk_reg2out
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  cdc_unit           5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock mclk (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  req_m_sff2_reg/CK (DFFR_X1)              0.00       0.00 r
+  req_m_sff2_reg/Q (DFFR_X1)               0.10       0.10 f
+  U130/Z (CLKBUF_X1)                       0.19       0.29 f
+  U134/ZN (NOR2_X1)                        0.08       0.36 r
+  tick_out (out)                           0.00       0.36 r
+  data arrival time                                   0.36
+
+  clock mclk (rise edge)                  54.20      54.20
+  clock network delay (ideal)              0.00      54.20
+  output external delay                   -6.78      47.42
+  data required time                                 47.42
+  -----------------------------------------------------------
+  data required time                                 47.42
+  data arrival time                                  -0.36
+  -----------------------------------------------------------
+  slack (MET)                                        47.06
+
+
+  Startpoint: req_m_sff2_reg
+              (rising edge-triggered flip-flop clocked by mclk)
+  Endpoint: rx_r1_reg[13]
+            (rising edge-triggered flip-flop clocked by mclk)
+  Path Group: mclk_reg2reg
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  cdc_unit           5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock mclk (rise edge)                   0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  req_m_sff2_reg/CK (DFFR_X1)              0.00       0.00 r
+  req_m_sff2_reg/Q (DFFR_X1)               0.10       0.10 f
+  U149/Z (CLKBUF_X1)                       0.19       0.29 f
+  U150/Z (MUX2_X1)                         0.13       0.42 f
+  rx_r1_reg[13]/D (DFFR_X1)                0.01       0.42 f
+  data arrival time                                   0.42
+
+  clock mclk (rise edge)                  54.20      54.20
+  clock network delay (ideal)              0.00      54.20
+  rx_r1_reg[13]/CK (DFFR_X1)               0.00      54.20 r
+  library setup time                      -0.04      54.16
+  data required time                                 54.16
+  -----------------------------------------------------------
+  data required time                                 54.16
+  data arrival time                                  -0.42
+  -----------------------------------------------------------
+  slack (MET)                                        53.73
+
+
+1

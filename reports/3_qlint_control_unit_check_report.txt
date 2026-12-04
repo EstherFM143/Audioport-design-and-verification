@@ -1,0 +1,290 @@
+====================================================================================================
+Lint Check Report
+Questa Lint  Version 2024.3_2 5905218 linux_x86_64 04-Dec-2024
+
+Timestamp            : Fri Feb  6 13:29:17 2026
+Description          : Report for referring checks count, check violations details, and  design information
+Design               : control_unit
+Database             : /homedir01/emtitu23/DT3_2026/project/workdir/output/control_unit_qlint_run_log/lint.db
+Design Quality Score : 97.2%
+
+Sections:
+   Section 1 : Check Summary
+   Section 2 : Check Details
+   Section 3 : Design Information
+====================================================================================================
+
+
+====================================================================================================
+Section 1 : Check Summary
+====================================================================================================
+--------------
+| Error (24) |
+--------------
+  assign_width_overflow                   : 1
+  assign_width_underflow                  : 2
+  signal_sync_async                       : 1
+  assigns_mixed_in_always_block           : 2
+  blocking_assign_in_seq_block            : 18
+
+----------------
+| Warning (21) |
+----------------
+  always_has_inconsistent_async_control   : 6
+  concurrent_block_with_duplicate_assign  : 1
+  div_mod_lhs_too_wide                    : 2
+  div_mod_rem_operand_complex_expr        : 1
+  if_stmt_with_arith_expr                 : 1
+  seq_block_has_complex_cond              : 10
+
+-------------
+| Info (18) |
+-------------
+  combo_path_input_to_output              : 4
+  const_output                            : 2
+  line_char_large                         : 4
+  module_output_not_registered            : 6
+  always_signal_assign_large              : 2
+
+----------------
+| Resolved (0) |
+----------------
+
+
+====================================================================================================
+Section 2 : Check Details
+====================================================================================================
+--------------
+| Error (24) |
+--------------
+
+Check: assign_width_overflow [Category: Rtl Design Style] (1)
+       [Message: Width of assignment RHS is greater than width of LHS.  LHS Expression '<lhs_expression>', LHS Width '<lhs_width>', RHS Width '<rhs_width>', Module '<module>', File '<file>', Line '<line>'.]
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+assign_width_overflow: [uninspected] Width of assignment RHS is greater than width of LHS.  LHS Expression 'rindex', LHS Width '7', RHS Width '30', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '316'. [RTL ID:d705b66f_00300] [Example Hierarchy:control_unit]
+
+
+Check: assign_width_underflow [Category: Rtl Design Style] (2)
+       [Message: Width of assignment RHS is less than width of LHS.  LHS Expression '<lhs_expression>', LHS Width '<lhs_width>', RHS Width '<rhs_width>', Module '<module>', File '<file>', Line '<line>'.]
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+assign_width_underflow: [uninspected] Width of assignment RHS is less than width of LHS.  LHS Expression 'PRDATA', LHS Width '32', RHS Width '24', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '74'. [RTL ID:2a43ec88_00300] [Example Hierarchy:control_unit]
+
+assign_width_underflow: [uninspected] Width of assignment RHS is less than width of LHS.  LHS Expression 'PRDATA', LHS Width '32', RHS Width '24', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '76'. [RTL ID:6f8f28e3_00300] [Example Hierarchy:control_unit]
+
+
+Check: signal_sync_async [Category: Reset] (1)
+       [Message: Signal is used in both synchronous and asynchronous mode. Signal '<signal>', Synchronously used for: Flop '<flop1>', File '<file1>', Line '<line1>', Asynchronously used for: Flop '<flop2>', File '<file2>', Line '<line2>', Declaration at: Module '<module>', File '<file>', Line '<line>'.]
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+signal_sync_async: [uninspected] Signal is used in both synchronous and asynchronous mode. Signal 'rst_n', Synchronously used for: Flop 'left_fifo.lhead_n', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '110', Asynchronously used for: Flop 'irq_r', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '86', Declaration at: Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '8'. [Example Hierarchy:control_unit]
+
+
+Check: assigns_mixed_in_always_block [Category: Simulation] (2)
+       [Message: Always block has blocking and non-blocking assignments. Module '<module>', File '<file>', Line '<line1>', Line '<line2>'.]
+--------------------------------------------------------------------------------------------------------------------------------------------
+assigns_mixed_in_always_block: [uninspected] Always block has blocking and non-blocking assignments. Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '106', Line '110'. [RTL ID:5c26e9de_00300] [Example Hierarchy:control_unit]
+
+assigns_mixed_in_always_block: [uninspected] Always block has blocking and non-blocking assignments. Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '211', Line '214'. [RTL ID:4299c452_00300] [Example Hierarchy:control_unit]
+
+
+Check: blocking_assign_in_seq_block [Category: Simulation] (18)
+       [Message: Sequential always block has a blocking assignment. Module '<module>', File '<file>', Line '<line>'.]
+----------------------------------------------------------------------------------------------------------------------
+blocking_assign_in_seq_block: [uninspected] Sequential always block has a blocking assignment. Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '110'. [RTL ID:fae8ddd_00300] [Example Hierarchy:control_unit]
+
+blocking_assign_in_seq_block: [uninspected] Sequential always block has a blocking assignment. Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '111'. [RTL ID:658fec24_00300] [Example Hierarchy:control_unit]
+
+blocking_assign_in_seq_block: [uninspected] Sequential always block has a blocking assignment. Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '112'. [RTL ID:2fd1107d_00300] [Example Hierarchy:control_unit]
+
+blocking_assign_in_seq_block: [uninspected] Sequential always block has a blocking assignment. Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '122'. [RTL ID:6efbfdda_00300] [Example Hierarchy:control_unit]
+
+blocking_assign_in_seq_block: [uninspected] Sequential always block has a blocking assignment. Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '124'. [RTL ID:8bf75d5e_00300] [Example Hierarchy:control_unit]
+    1 more occurrence at: line 127.
+
+blocking_assign_in_seq_block: [uninspected] Sequential always block has a blocking assignment. Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '132'. [RTL ID:76ff4386_00300] [Example Hierarchy:control_unit]
+    1 more occurrence at: line 139.
+
+blocking_assign_in_seq_block: [uninspected] Sequential always block has a blocking assignment. Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '134'. [RTL ID:4b9cbfb_00300] [Example Hierarchy:control_unit]
+    2 more occurrences at: line 141 and line 144.
+
+blocking_assign_in_seq_block: [uninspected] Sequential always block has a blocking assignment. Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '148'. [RTL ID:7fd10009_00300] [Example Hierarchy:control_unit]
+    2 more occurrences at: line 150 and line 152.
+
+blocking_assign_in_seq_block: [uninspected] Sequential always block has a blocking assignment. Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '154'. [RTL ID:6a1d9a62_00300] [Example Hierarchy:control_unit]
+
+blocking_assign_in_seq_block: [uninspected] Sequential always block has a blocking assignment. Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '214'. [RTL ID:921530e3_00300] [Example Hierarchy:control_unit]
+
+blocking_assign_in_seq_block: [uninspected] Sequential always block has a blocking assignment. Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '215'. [RTL ID:1f1b205c_00300] [Example Hierarchy:control_unit]
+
+blocking_assign_in_seq_block: [uninspected] Sequential always block has a blocking assignment. Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '216'. [RTL ID:434239f5_00300] [Example Hierarchy:control_unit]
+
+blocking_assign_in_seq_block: [uninspected] Sequential always block has a blocking assignment. Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '226'. [RTL ID:b51174e6_00300] [Example Hierarchy:control_unit]
+
+blocking_assign_in_seq_block: [uninspected] Sequential always block has a blocking assignment. Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '228'. [RTL ID:7402ee0e_00300] [Example Hierarchy:control_unit]
+    1 more occurrence at: line 231.
+
+blocking_assign_in_seq_block: [uninspected] Sequential always block has a blocking assignment. Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '236'. [RTL ID:9a677f23_00300] [Example Hierarchy:control_unit]
+    1 more occurrence at: line 242.
+
+blocking_assign_in_seq_block: [uninspected] Sequential always block has a blocking assignment. Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '238'. [RTL ID:80280c59_00300] [Example Hierarchy:control_unit]
+    2 more occurrences at: line 244 and line 247.
+
+blocking_assign_in_seq_block: [uninspected] Sequential always block has a blocking assignment. Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '251'. [RTL ID:41799bb3_00300] [Example Hierarchy:control_unit]
+    2 more occurrences at: line 253 and line 255.
+
+blocking_assign_in_seq_block: [uninspected] Sequential always block has a blocking assignment. Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '257'. [RTL ID:5862aaf2_00300] [Example Hierarchy:control_unit]
+
+
+
+----------------
+| Warning (21) |
+----------------
+
+Check: always_has_inconsistent_async_control [Category: Reset] (6)
+       [Message: Always block has assignment(s) with missing asynchronous control signal. Asynchronous control signal '<reset>', Module '<module>', File '<file>', Line '<line>', Uncontrolled flop '<flop>', Line '<line2>'.]
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+always_has_inconsistent_async_control: [uninspected] Always block has assignment(s) with missing asynchronous control signal. Asynchronous control signal 'rst_n', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '102', Uncontrolled flop 'lhead_n', Line '110'. [Example Hierarchy:control_unit]
+
+always_has_inconsistent_async_control: [uninspected] Always block has assignment(s) with missing asynchronous control signal. Asynchronous control signal 'rst_n', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '102', Uncontrolled flop 'llooped_n', Line '112'. [Example Hierarchy:control_unit]
+
+always_has_inconsistent_async_control: [uninspected] Always block has assignment(s) with missing asynchronous control signal. Asynchronous control signal 'rst_n', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '102', Uncontrolled flop 'ltail_n', Line '111'. [Example Hierarchy:control_unit]
+
+always_has_inconsistent_async_control: [uninspected] Always block has assignment(s) with missing asynchronous control signal. Asynchronous control signal 'rst_n', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '207', Uncontrolled flop 'rhead_n', Line '214'. [Example Hierarchy:control_unit]
+
+always_has_inconsistent_async_control: [uninspected] Always block has assignment(s) with missing asynchronous control signal. Asynchronous control signal 'rst_n', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '207', Uncontrolled flop 'rlooped_n', Line '216'. [Example Hierarchy:control_unit]
+
+always_has_inconsistent_async_control: [uninspected] Always block has assignment(s) with missing asynchronous control signal. Asynchronous control signal 'rst_n', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '207', Uncontrolled flop 'rtail_n', Line '215'. [Example Hierarchy:control_unit]
+
+
+Check: concurrent_block_with_duplicate_assign [Category: Rtl Design Style] (1)
+       [Message: Signal is assigned in multiple concurrent statements. Signal '<signal>', Module '<module>', File '<file>', Total Assigns Count '<count>', First Assign at Line '<line1>', Second Assign at Line '<line2>'.]
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+concurrent_block_with_duplicate_assign: [uninspected] Signal is assigned in multiple concurrent statements. Signal 'rbank_ns[1][0]', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Total Assigns Count '2', First Assign at Line '180', Second Assign at Line '183'. [Example Hierarchy:control_unit]
+
+
+Check: div_mod_lhs_too_wide [Category: Rtl Design Style] (2)
+       [Message: Width of division or modulus LHS operand is greater than 12. Operand '<operand>', Width '<width>', Module '<module>', File '<file>', Line '<line>'.]
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+div_mod_lhs_too_wide: [uninspected] Width of division or modulus LHS operand is greater than 12. Operand 'PADDR', Width '32', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '315'. [Example Hierarchy:control_unit]
+
+div_mod_lhs_too_wide: [uninspected] Width of division or modulus LHS operand is greater than 12. Operand '(PADDR - AUDIOPORT_START_ADDRESS)', Width '33', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '316'. [Example Hierarchy:control_unit]
+
+
+Check: div_mod_rem_operand_complex_expr [Category: Rtl Design Style] (1)
+       [Message: Operand of division, mod or rem operator has arithmetic or logical expressions. Expression '<expression>', Module '<module>', File '<file>', Line '<line>'.]
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+div_mod_rem_operand_complex_expr: [uninspected] Operand of division, mod or rem operator has arithmetic or logical expressions. Expression '(PADDR-2348810240)/4', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '316'. [Example Hierarchy:control_unit]
+
+
+Check: if_stmt_with_arith_expr [Category: Rtl Design Style] (1)
+       [Message: Arithmetic operation is used in conditional expression of if statement. Expression '<expression>', Module '<module>', File '<file>', Line '<line>'.]
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+if_stmt_with_arith_expr: [uninspected] Arithmetic operation is used in conditional expression of if statement. Expression 'PADDR % 4', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '315'. [Example Hierarchy:control_unit]
+
+
+Check: seq_block_has_complex_cond [Category: Reset] (10)
+       [Message: Sequential block has complex condition. Condition '<condition>', Module '<module>', File '<file>', Condition at line '<line>', Block at line '<line1>'.]
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+seq_block_has_complex_cond: [uninspected] Sequential block has complex condition. Condition 'play_r && (stop || irqack)', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Condition at line '87', Block at line '81'. [Example Hierarchy:control_unit]
+
+seq_block_has_complex_cond: [uninspected] Sequential block has complex condition. Condition 'play_r && lempty && rempty', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Condition at line '89', Block at line '81'. [Example Hierarchy:control_unit]
+
+seq_block_has_complex_cond: [uninspected] Sequential block has complex condition. Condition 'play_r && req_r && !lempty', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Condition at line '136', Block at line '97'. [Example Hierarchy:control_unit]
+
+seq_block_has_complex_cond: [uninspected] Sequential block has complex condition. Condition 'apbread && (rindex == LEFT_FIFO_INDEX) && !lempty && (ltail_r == (AUDIO_FIFO_SIZE - 1))', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Condition at line '149', Block at line '97'. [Example Hierarchy:control_unit]
+
+seq_block_has_complex_cond: [uninspected] Sequential block has complex condition. Condition 'play_r && req_r && !lempty && (ltail_r == (AUDIO_FIFO_SIZE - 1))', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Condition at line '151', Block at line '97'. [Example Hierarchy:control_unit]
+
+seq_block_has_complex_cond: [uninspected] Sequential block has complex condition. Condition 'apbwrite && (rindex == LEFT_FIFO_INDEX) && !lfull && (lhead_r == (AUDIO_FIFO_SIZE - 1))', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Condition at line '153', Block at line '97'. [Example Hierarchy:control_unit]
+
+seq_block_has_complex_cond: [uninspected] Sequential block has complex condition. Condition 'play_r && req_r && !rempty', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Condition at line '240', Block at line '202'. [Example Hierarchy:control_unit]
+
+seq_block_has_complex_cond: [uninspected] Sequential block has complex condition. Condition 'apbread && (rindex == RIGHT_FIFO_INDEX) && !rempty && (rtail_r == (AUDIO_FIFO_SIZE - 1))', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Condition at line '252', Block at line '202'. [Example Hierarchy:control_unit]
+
+seq_block_has_complex_cond: [uninspected] Sequential block has complex condition. Condition 'play_r && req_r && !rempty && (rtail_r == (AUDIO_FIFO_SIZE - 1))', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Condition at line '254', Block at line '202'. [Example Hierarchy:control_unit]
+
+seq_block_has_complex_cond: [uninspected] Sequential block has complex condition. Condition 'apbwrite && (rindex == RIGHT_FIFO_INDEX) && !rfull && (rhead_r == (AUDIO_FIFO_SIZE - 1))', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Condition at line '256', Block at line '202'. [Example Hierarchy:control_unit]
+
+
+
+-------------
+| Info (18) |
+-------------
+
+Check: combo_path_input_to_output [Category: Connectivity] (4)
+       [Message: Top level input to output has pure combinational path. Input port(s) '<input>', Output port '<output>', Module '<module>', File '<file>', Line '<line>']
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+combo_path_input_to_output: [uninspected] Top level input to output has pure combinational path. Input port(s) 'PADDR and PSEL', Output port 'PRDATA', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '15' [Example Hierarchy:control_unit]
+
+combo_path_input_to_output: [uninspected] Top level input to output has pure combinational path. Input port(s) 'PADDR, PENABLE, PSEL, PWDATA and PWRITE', Output port 'cfg_out', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '22' [Example Hierarchy:control_unit]
+
+combo_path_input_to_output: [uninspected] Top level input to output has pure combinational path. Input port(s) 'PADDR, PENABLE, PSEL, PWDATA and PWRITE', Output port 'clr_out', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '23' [Example Hierarchy:control_unit]
+
+combo_path_input_to_output: [uninspected] Top level input to output has pure combinational path. Input port(s) 'PADDR, PENABLE, PSEL, PWDATA and PWRITE', Output port 'level_out', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '24' [Example Hierarchy:control_unit]
+
+
+Check: const_output [Category: Connectivity] (2)
+       [Message: Constant value drives output port. Output '<output>', Module '<module>', File '<file>', Line '<line>' .]
+--------------------------------------------------------------------------------------------------------------------------
+const_output: [uninspected] Constant value drives output port. Output 'PREADY', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '353' . [Example Hierarchy:control_unit]
+
+const_output: [uninspected] Constant value drives output port. Output 'PSLVERR', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '354' . [Example Hierarchy:control_unit]
+
+
+Check: line_char_large [Category: Rtl Design Style] (4)
+       [Message: Line has more characters than the specified limit. Current count '<count>', Specified Limit '<limit>', Tab equivalent spacing '<tab_size>', File '<file>', Line '<line>'.]
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+line_char_large: [uninspected] Line has more characters than the specified limit. Current count '111', Specified Limit '110', Tab equivalent spacing '2', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv', Line '112'. [RTL ID:388d64bb_00300]
+
+line_char_large: [uninspected] Line has more characters than the specified limit. Current count '112', Specified Limit '110', Tab equivalent spacing '2', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv', Line '113'. [RTL ID:ee9147a2_00300]
+
+line_char_large: [uninspected] Line has more characters than the specified limit. Current count '111', Specified Limit '110', Tab equivalent spacing '2', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv', Line '114'. [RTL ID:7c4727f6_00300]
+
+line_char_large: [uninspected] Line has more characters than the specified limit. Current count '111', Specified Limit '110', Tab equivalent spacing '2', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv', Line '117'. [RTL ID:fec5e4ae_00300]
+
+
+Check: module_output_not_registered [Category: Connectivity] (6)
+       [Message: Module output port is not registered. Port '<port>', Module '<module>', File '<file>', Line '<line>'.]
+------------------------------------------------------------------------------------------------------------------------
+module_output_not_registered: [uninspected] Module output port is not registered. Port 'PRDATA', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '15'. [Example Hierarchy:control_unit]
+
+module_output_not_registered: [uninspected] Module output port is not registered. Port 'cfg_out', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '22'. [Example Hierarchy:control_unit]
+
+module_output_not_registered: [uninspected] Module output port is not registered. Port 'clr_out', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '23'. [Example Hierarchy:control_unit]
+
+module_output_not_registered: [uninspected] Module output port is not registered. Port 'level_out', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '24'. [Example Hierarchy:control_unit]
+
+module_output_not_registered: [uninspected] Module output port is not registered. Port 'audio0_out', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '26'. [Example Hierarchy:control_unit]
+
+module_output_not_registered: [uninspected] Module output port is not registered. Port 'audio1_out', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '27'. [Example Hierarchy:control_unit]
+
+
+Check: always_signal_assign_large [Category: Rtl Design Style] (2)
+       [Message: Always block has more signal assignments than the specified limit. Total count '<count>', Specified limit '<limit>', Module '<module>', File '<file>', Line '<line>'.]
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+always_signal_assign_large: [uninspected] Always block has more signal assignments than the specified limit. Total count '7', Specified limit '5', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '97'. [Example Hierarchy:control_unit]
+    1 more occurrence at: line 202.
+
+always_signal_assign_large: [uninspected] Always block has more signal assignments than the specified limit. Total count '6', Specified limit '5', Module 'control_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv', Line '287'. [Example Hierarchy:control_unit]
+
+
+
+----------------
+| Resolved (0) |
+----------------
+
+
+
+====================================================================================================
+Section 3 : Design Information
+====================================================================================================
+-----------
+| Summary |
+-----------
+  Register Bits                           : 7679
+  Latch Bits                              : 0
+  User-specified Blackboxes               : 0
+  Inferred Blackboxes                     : 0
+  Empty Modules                           : 0
+  Unresolved Modules                      : 0
+  Hierarchical IPs                        : 0
+

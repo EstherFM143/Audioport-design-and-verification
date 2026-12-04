@@ -1,0 +1,130 @@
+-------------------------------------------------------------------------------
+Questa CDC Version 2024.3_2 5905218 linux_x86_64 04-Dec-2024
+CDC Protocol report
+Design : cdc_unit
+
+Created Fri Mar 20 12:24:03 2026
+-------------------------------------------------------------------------------
+
+=================================================================
+Section 1  : CDC SVA Protocol Summary
+Section 2  : CDC SVA Protocol List
+Section 3  : CDC SVA Protocol Details
+Section 4  : CDC SVA Protocol Setup
+=================================================================
+
+=================================================================
+Section 1  : CDC SVA Protocol Summary
+=================================================================
+
+Protocols Recognized   :   5
+-------------------------------------------------------------------------------
+Protocol Type                             Protocols               Checks
+-------------------------------------------------------------------------------
+cdc_handshake                                     2                    8
+cdc_sync                                          3                    3
+-------------------------------------------------------------------------------
+All                                               5                   11
+-------------------------------------------------------------------------------
+
+=================================================================
+Section 2  : CDC SVA Protocol List
+=================================================================
+
+cdc_handshake  cdc_protocol.handshake_4062
+cdc_handshake  cdc_protocol.handshake_80830
+cdc_sync  cdc_protocol.async_reset_84974
+cdc_sync  cdc_protocol.two_dff_9678
+cdc_sync  cdc_protocol.two_dff_96891
+
+=================================================================
+Section 3  : CDC SVA Protocol Details
+=================================================================
+
+Type/Scheme   :  cdc_handshake  cdc_protocol.handshake_4062
+----------------------------------------------------
+  Check tx_data_stable   : Off <Default Off>
+  Check rx_data_stable   : On <Default On>
+  Check req_stable       : On <Default On>
+  Check ack_stable       : Proven <Default On>
+  Check req_assert_until_ack_assert    : On <Default On>
+  Check req_deassert_until_ack_deassert: Off <Default Off>
+  Check ack_assert_until_req_deassert  : On <Default On>
+  Check ack_deassert_until_req_assert  : Off <Default Off>
+  TX SIGNAL              : tx_r1
+  TX CLOCK               : clk
+  RX SIGNAL              : rx_r1
+  RX CLOCK               : mclk
+  REQ                    : tx_state[0]
+  REQ_CLOCK              : clk
+  REQ_MIN                : 4
+  ACK_TX                 : rx_state
+  ACK_RX                 : ack_c_sff2
+  ACK_TX_CLOCK           : mclk
+  ACK_RX_CLOCK           : clk
+  ACK_MIN                : 1
+
+Type/Scheme   :  cdc_handshake  cdc_protocol.handshake_80830
+----------------------------------------------------
+  Check tx_data_stable   : Off <Default Off>
+  Check rx_data_stable   : On <Default On>
+  Check req_stable       : On <Default On>
+  Check ack_stable       : Proven <Default On>
+  Check req_assert_until_ack_assert    : On <Default On>
+  Check req_deassert_until_ack_deassert: Off <Default Off>
+  Check ack_assert_until_req_deassert  : On <Default On>
+  Check ack_deassert_until_req_assert  : Off <Default Off>
+  TX SIGNAL              : tx_r2
+  TX CLOCK               : clk
+  RX SIGNAL              : rx_r2
+  RX CLOCK               : mclk
+  REQ                    : tx_state[0]
+  REQ_CLOCK              : clk
+  REQ_MIN                : 4
+  ACK_TX                 : rx_state
+  ACK_RX                 : ack_c_sff2
+  ACK_TX_CLOCK           : mclk
+  ACK_RX_CLOCK           : clk
+  ACK_MIN                : 1
+
+Type/Scheme   :  cdc_sync  cdc_protocol.async_reset_84974
+----------------------------------------------------
+  Check tx_stable        : On <Default On>
+  TX SIGNAL              : rst_n
+  TX CLOCK               : clk
+  TX_MIN                 : 4
+
+Type/Scheme   :  cdc_sync  cdc_protocol.two_dff_9678
+----------------------------------------------------
+  Check tx_stable        : On <Default On>
+  TX SIGNAL              : play_in
+  TX CLOCK               : clk
+  TX_MIN                 : 4
+
+Type/Scheme   :  cdc_sync  cdc_protocol.two_dff_96891
+----------------------------------------------------
+  Check tx_stable        : On <Default On>
+  TX SIGNAL              : tx_state[0]
+  TX CLOCK               : clk
+  TX_MIN                 : 4
+
+
+=================================================================
+Section 4  : CDC SVA Protocol Setup
+=================================================================
+
+Questa Propcheck Makefile
+----------------------------------------------------
+   Makefile  : /homedir01/emtitu23/DT3_2026/project/workdir/output/cdc_unit_qcdc_run_log/cdc_protocol/formal/Makefile
+
+Questa Sim argument files (2-step flow)
+----------------------------------------------------
+  vlog  : /homedir01/emtitu23/DT3_2026/project/workdir/output/cdc_unit_qcdc_run_log/cdc_protocol/simulation/cdc_protocol_vlog.arg
+  vsim  : /homedir01/emtitu23/DT3_2026/project/workdir/output/cdc_unit_qcdc_run_log/cdc_protocol/simulation/cdc_protocol_vsim_2step.arg
+
+Questa Sim vopt flow argument files (3-step flow)
+----------------------------------------------------
+  vlog  : /homedir01/emtitu23/DT3_2026/project/workdir/output/cdc_unit_qcdc_run_log/cdc_protocol/simulation/cdc_protocol_vlog.arg
+  vopt  : /homedir01/emtitu23/DT3_2026/project/workdir/output/cdc_unit_qcdc_run_log/cdc_protocol/simulation/cdc_protocol_vopt.arg
+  vsim  : /homedir01/emtitu23/DT3_2026/project/workdir/output/cdc_unit_qcdc_run_log/cdc_protocol/simulation/cdc_protocol_vsim_3step.arg
+

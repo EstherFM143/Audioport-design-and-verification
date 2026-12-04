@@ -1,0 +1,1669 @@
+-------------------------------------------------------------------------------
+Questa AutoCheck Version 2024.3_2 5905218 linux_x86_64 04-Dec-2024
+-------------------------------------------------------------------------------
+Report Generated               : Fri Feb  6 14:49:14 2026
+-------------------------------------------------------------------------------
+
+Executing Command : autocheck verify -timeout 2m -jobs 4 
+-------------------------------------------------------------------------------
+
+Clock Relationships
+-------------------------------------------------------------------------------
+clk (default)            : P
+\$global_clock           : T
+
+
+Using user-specified initialization sequence:
+
+---------------- BEGIN RESET SEQUENCE --------------
+$default_input_value 0
+rst_n = 0
+##
+## 2
+rst_n = 1
+
+---------------- END RESET SEQUENCE ----------------
+
+
+Port Constraints
+---------------------------------------------------------------------------------
+Category            Value                      Directive               Port      
+---------------------------------------------------------------------------------
+Clock               period 100(PE@0,NE@50)     <inferred>              clk       
+---------------------------------------------------------------------------------
+Reset               active_low(init_seq,1'b1)  <inferred>,formal init  rst_n     
+---------------------------------------------------------------------------------
+
+
+-------------------------------------------------------------------------------
+Assumptions (0)
+-------------------------------------------------------------------------------
+<no assumptions>
+-------------------------------------------------------------------------------
+
+
+-------------------------------------------------------------------------------
+X Registers at Completion of Initialization Sequence
+-------------------------------------------------------------------------------
+  6 registers (3.4% of 176 in DUT)
+-------------------------------------------------------------------------------
+  left_fifo.lhead_n (File /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv, Line 98) 7'bxxxxxxx
+  left_fifo.llooped_n (File /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv, Line 100) 1'bx
+  left_fifo.ltail_n (File /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv, Line 99) 7'bxxxxxxx
+  right_fifo.rhead_n (File /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv, Line 200) 7'bxxxxxxx
+  right_fifo.rlooped_n (File /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv, Line 202) 1'bx
+  right_fifo.rtail_n (File /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv, Line 201) 7'bxxxxxxx
+-------------------------------------------------------------------------------
+
+
+-------------------------------------------------------------------------------
+Z Registers at Completion of Initialization Sequence
+-------------------------------------------------------------------------------
+  0 registers (0.0% of 176 in DUT)
+-------------------------------------------------------------------------------
+
+
+---------------------------------------
+Formal Netlist Statistics         Count
+---------------------------------------
+Control Point Bits                   69
+  DUT Input Bits                     69
+  Cut Point Bits                      0
+  Black Box Output Bits               0
+  Undriven Wire Bits                  0
+  Modeling Bits                       0
+State Bits                         7679
+  Counter State Bits                 28
+  RAM State Bits                      0
+  Register State Bits              7651
+  Property State Bits                 0
+Logic Gates                       21094
+  Design Gates                    12583
+  Property Gates                   8511
+---------------------------------------
+
+
+AutoCheck Compile Summary
+-------------------------------------------------------------------------------
+Check                     Evaluations         Found        Waived
+-------------------------------------------------------------------------------
+ASSIGN_IMPLICIT_CONSTANT           29             0             0
+CASE_DUPLICATE                      0             0             0
+CLK_DELAY                          18             0             0
+CLK_IN_DATA                       698             0             0
+COMBO_LOOP                         51             0             0
+DECLARATION_UNDRIVEN               12             0             0
+DECLARATION_UNUSED                 12             0             0
+DECLARATION_UNUSED_UNDRIVEN         0             0             0
+FUNCTION_INCOMPLETE_ASSIGN          0             0             0
+INDEX_UNREACHABLE                3840             0             0
+LATCH_INFERRED                     25             0             0
+LOGIC_UNDRIVEN                     12             0             0
+LOGIC_UNUSED                      160             0             0
+PORT_UNDRIVEN                      22             0             0
+PORT_UNUSED                        22             0             0
+REG_MIXED_ASSIGNS                 201             0             0
+REG_NO_RESET                      176             6             0
+REG_RACE                            0             0             0
+REG_VARIABLE_ARESET               346             0             0
+RESET_HIGH_LOW                      1             0             0
+RESET_SYNC_ASYNC                    1             0             0
+SLIST_INCOMPLETE                   25             0             0
+X_ASSIGN_REACHABLE                  0             0             0
+-------------------------------------------------------------------------------
+AC Total                         5651             6             0
+-------------------------------------------------------------------------------
+
+
+AutoCheck Verify Summary
+-------------------------------------------------------------------------------
+Check                     Evaluations         Found        Waived
+-------------------------------------------------------------------------------
+ARITH_OVERFLOW_SUB                  0             0             0
+ARITH_OVERFLOW_VAL                  7             7             0
+ARITH_ZERO_DIV                      1             0             0
+ARITH_ZERO_MOD                      1             0             0
+BLOCK_UNREACHABLE                  88             0             0
+BUS_MULTIPLY_DRIVEN                 0             0             0
+BUS_UNDRIVEN                        0             0             0
+BUS_VALUE_CONFLICT                  0             0             0
+CASE_DEFAULT                      OFF           OFF           OFF
+CASE_FULL                           0             0             0
+CASE_PARALLEL                       0             0             0
+FSM_DEADLOCK_STATE                  0             0             0
+FSM_LOCKOUT_STATE                   0             0             0
+FSM_STUCK_BIT                       0             0             0
+FSM_UNREACHABLE_STATE               0             0             0
+FSM_UNREACHABLE_TRANS               0             0             0
+INDEX_ILLEGAL                       4             4             0
+INIT_X_PESSIMISM                    6             0             0
+INIT_X_UNRESOLVED                   6             6             0
+INIT_X_UNRESOLVED_MEM               0             0             0
+ONE_COLD                            0             0             0
+ONE_HOT                             0             0             0
+REG_MULTIPLY_DRIVEN                 0             0             0
+REG_STUCK_AT                      176           157             0
+REG_TOGGLE_VIOLATION                7             0             0
+-------------------------------------------------------------------------------
+AC Total                          296           174             0
+-------------------------------------------------------------------------------
+
+
+-----------------------------------------------------------
+AutoCheck Details
+-----------------------------------------------------------
+
+Type      : ARITH_OVERFLOW_VAL
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Name      : left_fifo.lhead_n
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:122
+Assignment Width: 7
+Waveform Distance: 2
+
+Type      : ARITH_OVERFLOW_VAL
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Name      : left_fifo.ltail_n
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:132
+Assignment Width: 7
+Waveform Distance: 4
+
+Type      : ARITH_OVERFLOW_VAL
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Name      : left_fifo.ltail_n
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:139
+Assignment Width: 7
+Waveform Distance: 4
+
+Type      : ARITH_OVERFLOW_VAL
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Name      : right_fifo.rhead_n
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:223
+Assignment Width: 7
+Waveform Distance: 2
+
+Type      : ARITH_OVERFLOW_VAL
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Name      : right_fifo.rtail_n
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:233
+Assignment Width: 7
+Waveform Distance: 4
+
+Type      : ARITH_OVERFLOW_VAL
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Name      : right_fifo.rtail_n
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:239
+Assignment Width: 7
+Waveform Distance: 4
+
+Type      : ARITH_OVERFLOW_VAL
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Name      : rindex
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:313
+Assignment Width: 7
+Waveform Distance: 1
+
+Type      : INDEX_ILLEGAL
+Severity  : Violation
+Status    : Uninspected
+Module    : control_unit
+Name      : ldata_r
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:115
+Waveform Distance: 2
+
+Type      : INDEX_ILLEGAL
+Severity  : Violation
+Status    : Uninspected
+Module    : control_unit
+Name      : ldata_r
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:194
+Waveform Distance: 4
+
+Type      : INDEX_ILLEGAL
+Severity  : Violation
+Status    : Uninspected
+Module    : control_unit
+Name      : rdata_r
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:216
+Waveform Distance: 2
+
+Type      : INDEX_ILLEGAL
+Severity  : Violation
+Status    : Uninspected
+Module    : control_unit
+Name      : rdata_r
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:273
+Waveform Distance: 4
+
+Type      : INIT_X_UNRESOLVED
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : left_fifo.lhead_n
+Value     : 7'bxxxxxxx
+
+Type      : INIT_X_UNRESOLVED
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : left_fifo.llooped_n
+Value     : 1'bx
+
+Type      : INIT_X_UNRESOLVED
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : left_fifo.ltail_n
+Value     : 7'bxxxxxxx
+
+Type      : INIT_X_UNRESOLVED
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : right_fifo.rhead_n
+Value     : 7'bxxxxxxx
+
+Type      : INIT_X_UNRESOLVED
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : right_fifo.rlooped_n
+Value     : 1'bx
+
+Type      : INIT_X_UNRESOLVED
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : right_fifo.rtail_n
+Value     : 7'bxxxxxxx
+
+Type      : REG_NO_RESET
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Name      : left_fifo.lhead_n
+
+Type      : REG_NO_RESET
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Name      : left_fifo.llooped_n
+
+Type      : REG_NO_RESET
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Name      : left_fifo.ltail_n
+
+Type      : REG_NO_RESET
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Name      : right_fifo.rhead_n
+
+Type      : REG_NO_RESET
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Name      : right_fifo.rlooped_n
+
+Type      : REG_NO_RESET
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Name      : right_fifo.rtail_n
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[10]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[11]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[12]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[13]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[14]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[15]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[16]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[17]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[18]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[19]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[1]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[20]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[21]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[22]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[23]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[24]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[25]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[26]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[27]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[28]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[29]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[2]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[30]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[31]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[32]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[33]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[34]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[35]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[36]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[37]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[38]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[39]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[3]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[40]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[41]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[42]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[43]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[44]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[45]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[46]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[47]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[48]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[49]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[4]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[50]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[51]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[52]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[53]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[54]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[55]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[56]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[57]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[58]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[59]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[5]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[60]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[61]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[62]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[63]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[64]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[65]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[66]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[67]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[68]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[69]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[6]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[70]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[71]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[72]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[73]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[74]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[75]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[76]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[77]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[78]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[7]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[8]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : ldata_r[9]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:37
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rbank_r
+Value     : 3776'b00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000-00000000000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:34
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[10]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[11]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[12]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[13]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[14]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[15]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[16]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[17]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[18]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[19]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[1]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[20]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[21]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[22]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[23]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[24]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[25]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[26]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[27]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[28]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[29]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[2]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[30]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[31]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[32]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[33]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[34]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[35]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[36]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[37]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[38]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[39]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[3]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[40]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[41]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[42]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[43]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[44]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[45]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[46]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[47]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[48]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[49]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[4]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[50]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[51]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[52]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[53]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[54]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[55]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[56]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[57]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[58]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[59]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[5]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[60]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[61]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[62]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[63]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[64]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[65]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[66]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[67]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[68]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[69]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[6]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[70]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[71]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[72]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[73]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[74]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[75]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[76]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[77]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[78]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[7]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[8]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+Type      : REG_STUCK_AT
+Severity  : Caution
+Status    : Uninspected
+Module    : control_unit
+Signal    : rdata_r[9]
+Value     : 24'b000000000000000000000000
+Location  : /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:44
+
+-----------------------------------------------------------
+
+-------------------------------------------------------------------------------
+CPU Time per Check Type
+-------------------------------------------------------------------------------
+ %   Seconds    Check
+-------------------------------------------------------------------------------
+ 0.0%      0    ARITH_OVERFLOW_SUB
+ 0.0%      0    ARITH_OVERFLOW_VAL
+ 0.0%      0    ARITH_ZERO_DIV
+ 0.0%      0    ARITH_ZERO_MOD
+ 1.5%      0    BLOCK_UNREACHABLE
+ 0.0%      0    BUS_MULTIPLY_DRIVEN
+ 0.0%      0    BUS_UNDRIVEN
+ 0.0%      0    BUS_VALUE_CONFLICT
+ 0.0%      0    CASE_DEFAULT
+ 0.0%      0    CASE_FULL
+ 0.0%      0    CASE_PARALLEL
+ 0.0%      0    FSM_DEADLOCK_STATE
+ 0.0%      0    FSM_LOCKOUT_STATE
+ 0.0%      0    FSM_STUCK_BIT
+ 0.0%      0    FSM_UNREACHABLE_STATE
+ 0.0%      0    FSM_UNREACHABLE_TRANS
+ 0.0%      0    INDEX_ILLEGAL
+ 0.0%      0    INIT_X_PESSIMISM
+ 0.0%      0    INIT_X_UNRESOLVED
+ 0.0%      0    INIT_X_UNRESOLVED_MEM
+ 0.0%      0    ONE_COLD
+ 0.0%      0    ONE_HOT
+ 0.0%      0    REG_MULTIPLY_DRIVEN
+97.7%     42    REG_STUCK_AT
+ 0.8%      0    REG_TOGGLE_VIOLATION
+-------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------
+Unused autocheck_report Directives
+-------------------------------------------------------------------------------
+<none>
+-------------------------------------------------------------------------------
+
+
+
+--------- Process Statistics ----------
+Elapsed Time                      22 s
+Total CPU Time                    43 s
+Total Peak Memory                1.8 GB
+---------- Engine Processes -----------
+Average CPU Time                  10 s
+Minimum CPU Utilization           45 %
+Average Peak Memory              0.3 GB
+Maximum Peak Memory              0.5 GB
+Peak Cores                         4
+Distinct Machines                  1
+Launch Failures                    0
+Unexpected Process Terminations    0
+Successful Re-connections          0
+---------------------------------------
+
+
+
+----- Detailed Process Statistics -----
+Elapsed Time                      22 s 
+-------- Orchestration Process --------
+----- lehmus-cn3.oulu.fi:3279462 ------
+CPU Time                           3 s 
+Peak Memory                      0.4 GB
+---------- Engine Processes -----------
+----- lehmus-cn3.oulu.fi:3279500 ------
+CPU Time                          10 s 
+Peak Memory                      0.4 GB
+CPU Utilization                   45 % 
+----- lehmus-cn3.oulu.fi:3279498 ------
+CPU Time                          10 s 
+Peak Memory                      0.3 GB
+CPU Utilization                   45 % 
+----- lehmus-cn3.oulu.fi:3279499 ------
+CPU Time                          10 s 
+Peak Memory                      0.5 GB
+CPU Utilization                   45 % 
+----- lehmus-cn3.oulu.fi:3279489 ------
+CPU Time                          10 s 
+Peak Memory                      0.2 GB
+CPU Utilization                   45 % 
+---------------------------------------
+

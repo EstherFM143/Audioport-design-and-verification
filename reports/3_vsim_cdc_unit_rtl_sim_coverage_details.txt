@@ -1,0 +1,487 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE
+=== Design Unit: work.cdc_unit_svamod
+=================================================================================
+
+Assertion Coverage:
+    Assertions                      21        21         0   100.00%
+--------------------------------------------------------------------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass     Vacuous    Disable    Attempt     Active Peak Active ATV
+                                                  Count        Count    Count      Count      Count       Count  Count          
+--------------------------------------------------------------------------------------------------------------------------------
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_test_mode_in
+                     input/cdc_unit_svamod.sv(47)
+                                                        0       2114          0         89       2203          0           1 off
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_audio0_in
+                     input/cdc_unit_svamod.sv(48)
+                                                        0       2114          0         89       2203          0           1 off
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_audio1_in
+                     input/cdc_unit_svamod.sv(49)
+                                                        0       2114          0         89       2203          0           1 off
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_tick_in
+                     input/cdc_unit_svamod.sv(50)
+                                                        0       2114          0         89       2203          0           1 off
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_play_in
+                     input/cdc_unit_svamod.sv(51)
+                                                        0       2114          0         89       2203          0           1 off
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_req_in
+                     input/cdc_unit_svamod.sv(52)
+                                                        0       2114          0         89       2203          0           1 off
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_audio0_out
+                     input/cdc_unit_svamod.sv(53)
+                                                        0       2114          0         89       2203          0           1 off
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_audio1_out
+                     input/cdc_unit_svamod.sv(54)
+                                                        0       2114          0         89       2203          0           1 off
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_tick_out
+                     input/cdc_unit_svamod.sv(55)
+                                                        0       2114          0         89       2203          0           1 off
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_play_out
+                     input/cdc_unit_svamod.sv(56)
+                                                        0       2114          0         89       2203          0           1 off
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_req_out
+                     input/cdc_unit_svamod.sv(57)
+                                                        0       2114          0         89       2203          0           1 off
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/mf_tick_pulse
+                     input/cdc_unit_svamod.sv(70)
+                                                        0         50       2064         89       2203          0           1 off
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/mf_tick_interval
+                     input/cdc_unit_svamod.sv(80)
+                                                        0         50       2064         89       2203          0           1 off
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/mf_play_length
+                     input/cdc_unit_svamod.sv(90)
+                                                        0         13       2101         89       2203          0           1 off
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/mf_req_pulse
+                     input/cdc_unit_svamod.sv(99)
+                                                        0         50        607         44        701          0           1 off
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_reset_sync_01
+                     input/cdc_unit_svamod.sv(111)
+                                                        0         12        689          0        701          0           1 off
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_reset_sync_10
+                     input/cdc_unit_svamod.sv(121)
+                                                        0         12       2191          0       2203          0           1 off
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_play_sync
+                     input/cdc_unit_svamod.sv(132)
+                                                        0       2058          0        142       2200          0           9 off
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_req_sync
+                     input/cdc_unit_svamod.sv(142)
+                                                        0         50       2064         89       2203          0           1 off
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_req_out_pulse
+                     input/cdc_unit_svamod.sv(153)
+                                                        0         50       2064         89       2203          0           1 off
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_audio_sync
+                     input/cdc_unit_svamod.sv(165)
+                                                        0         50       2016        137       2203          0           1 off
+
+Directive Coverage:
+    Directives                       6         6         0   100.00%
+
+DIRECTIVE COVERAGE:
+--------------------------------------------------------------------------------------------
+Name                                     Design Design   Lang File(Line)      Hits Status    
+                                         Unit   UnitType                                     
+--------------------------------------------------------------------------------------------
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/cf_reset_sync_01 
+                                         cdc_unit_svamod Verilog  SVA  input/cdc_unit_svamod.sv(112)
+                                                                                12 Covered   
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/cf_reset_sync_10 
+                                         cdc_unit_svamod Verilog  SVA  input/cdc_unit_svamod.sv(122)
+                                                                                12 Covered   
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/cf_play_sync 
+                                         cdc_unit_svamod Verilog  SVA  input/cdc_unit_svamod.sv(133)
+                                                                              2058 Covered   
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/cf_req_sync 
+                                         cdc_unit_svamod Verilog  SVA  input/cdc_unit_svamod.sv(143)
+                                                                                50 Covered   
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/cf_req_out_pulse 
+                                         cdc_unit_svamod Verilog  SVA  input/cdc_unit_svamod.sv(154)
+                                                                                50 Covered   
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/cf_audio_sync 
+                                         cdc_unit_svamod Verilog  SVA  input/cdc_unit_svamod.sv(166)
+                                                                                50 Covered   
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        218       218         0   100.00%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE --
+
+                                              Node      1H->0L      0L->1H       0L->Z       Z->0L       1H->Z       Z->H1     ExtMode  "Coverage"
+                                              ---------------------------------------------------------------------------------------------------
+
+========
+(n*) - Number was not used in coverage calculations performed by extended toggle algorithms.
+
+Extended Toggle Coverage Calculation Criteria:
+-----------------------------------------------
+	ExtMode 1: 0L->1H & 1H->0L & any one 'Z' transition (to/from 'Z').
+	ExtMode 2: 0L->1H & 1H->0L & one transition to 'Z' & one transition from 'Z'.
+	ExtMode 3: 0L->1H & 1H->0L & all 'Z' transitions.
+========
+
+Total Node Count     =        109 
+Toggled Node Count   =        109 
+Untoggled Node Count =          0 
+
+Toggle Coverage      =     100.00% (218 of 218 bins)
+
+=================================================================================
+=== Instance: /cdc_unit_tb/DUT_INSTANCE
+=== Design Unit: work.cdc_unit
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        37        37         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /cdc_unit_tb/DUT_INSTANCE
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File input/cdc_unit.sv
+------------------------------------IF Branch------------------------------------
+    67                                      5840     Count coming in to IF
+    67              1                         44     
+    73              1                       5796     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    89                                        65     Count coming in to IF
+    89              1                         25     
+    91              1                         40     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    101                                       61     Count coming in to IF
+    101             1                         26     
+    103             1                         35     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    113                                      359     Count coming in to IF
+    113             1                         26     
+    115             1                        333     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    128                                      353     Count coming in to CASE
+    130             1                        101     
+    134             1                        150     
+    138             1                        100     
+                                               2     All False Count
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    131                                      101     Count coming in to IF
+    131             1                         50     
+                                              51     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    135                                      150     Count coming in to IF
+    135             1                         50     
+                                             100     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    139                                      100     Count coming in to IF
+    139             1                         50     
+                                              50     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    149                                      339     Count coming in to IF
+    149             1                         26     
+    155             1                        313     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    159                                      313     Count coming in to IF
+    159             1                         50     
+                                             263     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    171                                      339     Count coming in to IF
+    171             1                         26     
+    173             1                        313     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    187                                      202     Count coming in to CASE
+    189             1                        101     
+    193             1                        100     
+                                               1     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    190                                      101     Count coming in to IF
+    190             1                         50     
+                                              51     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    194                                      100     Count coming in to IF
+    194             1                         50     
+                                              50     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    209                                      289     Count coming in to IF
+    209             1                         26     
+    215             1                        263     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    219                                      263     Count coming in to IF
+    219             1                        100     
+                                             163     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    235                                      339     Count coming in to IF
+    235             1                         26     
+    237             1                        313     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       4         2         2    50.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /cdc_unit_tb/DUT_INSTANCE --
+
+  File input/cdc_unit.sv
+----------------Focused Condition View-------------------
+Line       131 Item    1  (tick_in && ~sack)
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+     tick_in         Y
+        sack         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  tick_in_0             -                             
+  Row   2:          1  tick_in_1             ~sack                         
+  Row   3:          1  sack_0                tick_in                       
+  Row   4:    ***0***  sack_1                tick_in                       
+
+----------------Focused Condition View-------------------
+Line       159 Item    1  (tick_in && ~sack)
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+     tick_in         Y
+        sack         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  tick_in_0             -                             
+  Row   2:          1  tick_in_1             ~sack                         
+  Row   3:          1  sack_0                tick_in                       
+  Row   4:    ***0***  sack_1                tick_in                       
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      2         2         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /cdc_unit_tb/DUT_INSTANCE --
+
+  File input/cdc_unit.sv
+----------------Focused Expression View-----------------
+Line       119 Item    1  (req_sff2 & ~req_sff3)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+
+FSM Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    FSM States                       3         3         0   100.00%
+    FSM Transitions                 12         3         9    25.00%
+
+================================FSM Details================================
+
+FSM Coverage for instance /cdc_unit_tb/DUT_INSTANCE --
+
+FSM_ID: tx_state
+    Current State Object : tx_state
+    ----------------------
+    State Value MapInfo :
+    ---------------------
+Line          State Name               Value
+----          ----------               -----
+ 130             TX_IDLE                   0
+ 134              TX_REQ                   1
+ 138              TX_ACK                   2
+    Covered States :
+    ----------------
+                   State           Hit_count
+                   -----           ---------
+                 TX_IDLE                 139          
+                  TX_REQ                 100          
+                  TX_ACK                 100          
+    Covered Transitions :
+    ---------------------
+Line            Trans_ID           Hit_count          Transition          
+----            --------           ---------          ----------          
+ 132                   0                  50          TX_IDLE -> TX_REQ             
+ 136                   1                  50          TX_REQ -> TX_ACK              
+ 140                   3                  50          TX_ACK -> TX_IDLE             
+    Uncovered Transitions :
+    -----------------------
+Line            Trans_ID          Transition          
+----            --------          ----------          
+ 151                   2          TX_REQ -> TX_IDLE   
+ 136                   4          TX_IDLE -> TX_REQ -> TX_ACK
+ 151                   5          TX_IDLE -> TX_REQ -> TX_IDLE
+ 140                   6          TX_REQ -> TX_ACK -> TX_IDLE
+ 132                   7          TX_REQ -> TX_IDLE -> TX_REQ
+ 132                   8          TX_ACK -> TX_IDLE -> TX_REQ
+ 140                   9          TX_IDLE -> TX_REQ -> TX_ACK -> TX_IDLE
+ 132                  10          TX_REQ -> TX_ACK -> TX_IDLE -> TX_REQ
+ 136                  11          TX_ACK -> TX_IDLE -> TX_REQ -> TX_ACK
+
+
+    Summary                       Bins      Hits    Misses  Coverage
+    -------                       ----      ----    ------  --------
+        FSM States                   3         3         0   100.00%
+        FSM Transitions             12         3         9    25.00%
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      48        48         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /cdc_unit_tb/DUT_INSTANCE --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File input/cdc_unit.sv
+    65              1                       5840     
+    69              1                         44     
+    70              1                         44     
+    71              1                         44     
+    75              1                       5796     
+    76              1                       5796     
+    77              1                       5796     
+    87              1                         65     
+    90              1                         25     
+    92              1                         40     
+    99              1                         61     
+    102             1                         26     
+    104             1                         35     
+    111             1                        359     
+    114             1                         26     
+    116             1                        333     
+    119             1                        202     
+    124             1                        353     
+    126             1                        353     
+    132             1                         50     
+    136             1                         50     
+    140             1                         50     
+    147             1                        339     
+    151             1                         26     
+    152             1                         26     
+    153             1                         26     
+    157             1                        313     
+    161             1                         50     
+    162             1                         50     
+    169             1                        339     
+    172             1                         26     
+    174             1                        313     
+    182             1                        202     
+    184             1                        202     
+    185             1                        202     
+    191             1                         50     
+    196             1                         50     
+    197             1                         50     
+    207             1                        289     
+    211             1                         26     
+    212             1                         26     
+    213             1                         26     
+    217             1                        263     
+    221             1                        100     
+    222             1                        100     
+    233             1                        339     
+    236             1                         26     
+    238             1                        313     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        452       452         0   100.00%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /cdc_unit_tb/DUT_INSTANCE --
+
+                                              Node      1H->0L      0L->1H       0L->Z       Z->0L       1H->Z       Z->H1     ExtMode  "Coverage"
+                                              ---------------------------------------------------------------------------------------------------
+                                     rx_next_state               ENUM type       Value       Count 
+                                          rx_state               ENUM type       Value       Count 
+                                     tx_next_state               ENUM type       Value       Count 
+                                          tx_state               ENUM type       Value       Count 
+
+========
+(n*) - Number was not used in coverage calculations performed by extended toggle algorithms.
+
+Extended Toggle Coverage Calculation Criteria:
+-----------------------------------------------
+	ExtMode 1: 0L->1H & 1H->0L & any one 'Z' transition (to/from 'Z').
+	ExtMode 2: 0L->1H & 1H->0L & one transition to 'Z' & one transition from 'Z'.
+	ExtMode 3: 0L->1H & 1H->0L & all 'Z' transitions.
+========
+
+Total Node Count     =        231 
+Toggled Node Count   =        231 
+Untoggled Node Count =          0 
+
+Toggle Coverage      =     100.00% (452 of 452 bins)
+
+
+DIRECTIVE COVERAGE:
+--------------------------------------------------------------------------------------------
+Name                                     Design Design   Lang File(Line)      Hits Status    
+                                         Unit   UnitType                                     
+--------------------------------------------------------------------------------------------
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/cf_reset_sync_01 
+                                         cdc_unit_svamod Verilog  SVA  input/cdc_unit_svamod.sv(112)
+                                                                                12 Covered   
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/cf_reset_sync_10 
+                                         cdc_unit_svamod Verilog  SVA  input/cdc_unit_svamod.sv(122)
+                                                                                12 Covered   
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/cf_play_sync 
+                                         cdc_unit_svamod Verilog  SVA  input/cdc_unit_svamod.sv(133)
+                                                                              2058 Covered   
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/cf_req_sync 
+                                         cdc_unit_svamod Verilog  SVA  input/cdc_unit_svamod.sv(143)
+                                                                                50 Covered   
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/cf_req_out_pulse 
+                                         cdc_unit_svamod Verilog  SVA  input/cdc_unit_svamod.sv(154)
+                                                                                50 Covered   
+/cdc_unit_tb/DUT_INSTANCE/CHECKER_MODULE/cf_audio_sync 
+                                         cdc_unit_svamod Verilog  SVA  input/cdc_unit_svamod.sv(166)
+                                                                                50 Covered   
+
+TOTAL DIRECTIVE COVERAGE: 100.00%  COVERS: 6
+
+TOTAL ASSERTION COVERAGE: 100.00%  ASSERTIONS: 21
+
+Total Coverage By Instance (filtered view): 86.11%
+

@@ -1,0 +1,274 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /i2s_unit_tb/DUT_INSTANCE
+=== Design Unit: work.i2s_unit(rtl)
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        39        39         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /i2s_unit_tb/DUT_INSTANCE
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File input/i2s_unit.vhd
+------------------------------------IF Branch------------------------------------
+    58                                      6524     Count coming in to IF
+    58              1                       3267     
+    58              2                       3257     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    60                                      6530     Count coming in to IF
+    60              1                        816     
+    60              2                       5714     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    63                                      8157     Count coming in to IF
+    63              1                         17     
+    63              2                       8140     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    66                                      1668     Count coming in to IF
+    66              1                        833     
+    66              2                        835     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    69                                      8157     Count coming in to IF
+    69              1                         34     
+    71              1                       8123     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    74                                      8157     Count coming in to IF
+    74              1                         17     
+    74              2                       8140     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    77                                      8164     Count coming in to IF
+    77              1                         15     
+    79              1                       8149     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    84                                      1637     Count coming in to IF
+    84              1                       1631     
+    84              2                          6     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    85                                        39     Count coming in to IF
+    85              1                         35     
+    85              2                          4     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    86                                       172     Count coming in to IF
+    86              1                        168     
+    86              2                          4     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    94                                      6530     Count coming in to IF
+    94              1                          2     
+    102             1                       6528     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    104                                     6528     Count coming in to IF
+    104             1                          6     
+    119             1                       6522     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    111                                        6     Count coming in to IF
+    111             1                          3     
+    115             1                          3     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    120                                     6522     Count coming in to IF
+    120             1                        759     
+    122             1                       5763     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    126                                     6522     Count coming in to IF
+    126             1                         14     
+                                            6508     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    130                                     6522     Count coming in to IF
+    130             1                         17     
+    132             1                        799     
+                                            5706     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    136                                     6522     Count coming in to IF
+    136             1                         34     
+                                            6488     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    140                                     6522     Count coming in to IF
+    140             1                         15     
+    142             1                       6507     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    146                                     6522     Count coming in to IF
+    146             1                          2     
+                                            6520     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      18        17         1    94.44%
+
+================================Condition Details================================
+
+Condition Coverage for instance /i2s_unit_tb/DUT_INSTANCE --
+
+  File input/i2s_unit.vhd
+----------------Focused Condition View-------------------
+Line       60 Item    1  ((play_mode = '1') and (sck_phase = TO_UNSIGNED(3, sck_phase'LENGTH)))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       63 Item    1  ((sck_fall = '1') and (cnt = TO_UNSIGNED(3, cnt'LENGTH)))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       66 Item    1  ((sck_fall = '1') and (load_pulse = '0'))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       69 Item    1  ((sck_fall = '1') and ((cnt = TO_UNSIGNED(187, cnt'LENGTH)) or (cnt = TO_UNSIGNED(379, cnt'LENGTH))))
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       74 Item    1  ((sck_fall = '1') and (cnt = TO_UNSIGNED(379, cnt'LENGTH)))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       77 Item    1  (((sck_fall = '1') and (cnt = TO_UNSIGNED(379, cnt'LENGTH))) and (play_in = '1'))
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       126 Item    1  ((tick_in = '1') and (play_in = '1'))
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+       Input Term   Covered  Reason for no coverage   Hint
+      -----------  --------  -----------------------  --------------
+  (tick_in = '1')         Y
+  (play_in = '1')         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (tick_in = '1')_0     -                             
+  Row   2:          1  (tick_in = '1')_1     (play_in = '1')               
+  Row   3:    ***0***  (play_in = '1')_0     (tick_in = '1')               
+  Row   4:          1  (play_in = '1')_1     (tick_in = '1')               
+
+----------------Focused Condition View-------------------
+Line       146 Item    1  ((end_frame = '1') and (stop_pending = '1'))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      41        41         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /i2s_unit_tb/DUT_INSTANCE --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File input/i2s_unit.vhd
+    56              1                       6524     
+    58              1                       6524     
+    60              1                       6530     
+    63              1                       8157     
+    66              1                       1668     
+    71              1                       8157     
+    74              1                       8157     
+    79              1                       8164     
+    84              1                       1637     
+    85              1                         39     
+    86              1                        172     
+    87              1                         32     
+    95              1                          2     
+    96              1                          2     
+    97              1                          2     
+    98              1                          2     
+    99              1                          2     
+    100             1                          2     
+    105             1                          6     
+    106             1                          6     
+    107             1                          6     
+    108             1                          6     
+    109             1                          6     
+    112             1                          3     
+    113             1                          3     
+    114             1                          3     
+    116             1                          3     
+    121             1                        759     
+    123             1                       5763     
+    127             1                         14     
+    131             1                         17     
+    133             1                        799     
+    137             1                         34     
+    141             1                         15     
+    143             1                       6507     
+    147             1                          2     
+    148             1                          2     
+    149             1                          2     
+    150             1                          2     
+    151             1                          2     
+    152             1                          2     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        352       347         5    98.57%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /i2s_unit_tb/DUT_INSTANCE --
+
+                                              Node      1H->0L      0L->1H       0L->Z       Z->0L       1H->Z       Z->H1     ExtMode  "Coverage"
+                                              ---------------------------------------------------------------------------------------------------
+                                             rst_n           0           1           0           0           0           0           3       16.66 
+
+========
+(n*) - Number was not used in coverage calculations performed by extended toggle algorithms.
+
+Extended Toggle Coverage Calculation Criteria:
+-----------------------------------------------
+	ExtMode 1: 0L->1H & 1H->0L & any one 'Z' transition (to/from 'Z').
+	ExtMode 2: 0L->1H & 1H->0L & one transition to 'Z' & one transition from 'Z'.
+	ExtMode 3: 0L->1H & 1H->0L & all 'Z' transitions.
+========
+
+Total Node Count     =        174 
+Toggled Node Count   =        173 
+Untoggled Node Count =          1 
+
+Toggle Coverage      =      98.57% (347 of 352 bins)
+
+
+Total Coverage By Instance (filtered view): 98.25%
+

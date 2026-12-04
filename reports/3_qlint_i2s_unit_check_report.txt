@@ -1,0 +1,117 @@
+====================================================================================================
+Lint Check Report
+Questa Lint  Version 2024.3_2 5905218 linux_x86_64 04-Dec-2024
+
+Timestamp            : Fri Mar  6 12:05:04 2026
+Description          : Report for referring checks count, check violations details, and  design information
+Design               : i2s_unit
+Database             : /homedir01/emtitu23/DT3_2026/project/workdir/output/i2s_unit_qlint_run_log/lint.db
+Design Quality Score : 99.9%
+
+Sections:
+   Section 1 : Check Summary
+   Section 2 : Check Details
+   Section 3 : Design Information
+====================================================================================================
+
+
+====================================================================================================
+Section 1 : Check Summary
+====================================================================================================
+-------------
+| Error (0) |
+-------------
+
+---------------
+| Warning (5) |
+---------------
+  seq_block_has_duplicate_assign          : 5
+
+------------
+| Info (6) |
+------------
+  combo_path_input_to_output              : 1
+  module_output_not_registered            : 4
+  process_signal_assign_large             : 1
+
+----------------
+| Resolved (0) |
+----------------
+
+
+====================================================================================================
+Section 2 : Check Details
+====================================================================================================
+-------------
+| Error (0) |
+-------------
+
+
+---------------
+| Warning (5) |
+---------------
+
+Check: seq_block_has_duplicate_assign [Category: Rtl Design Style] (5)
+       [Message: Signal is assigned more than once in a sequential block. Signal '<signal>', Module '<module>', File '<file>', Total Assigns Count '<count>', First Assign at Line '<line1>', Second Assign at Line '<line2>'.]
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+seq_block_has_duplicate_assign: [uninspected] Signal is assigned more than once in a sequential block. Signal 'stop_pending', Module 'i2s_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/i2s_unit.vhd', Total Assigns Count '2', First Assign at Line '121', Second Assign at Line '148'. [Example Hierarchy:i2s_unit]
+
+seq_block_has_duplicate_assign: [uninspected] Signal is assigned more than once in a sequential block. Signal 'in_reg', Module 'i2s_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/i2s_unit.vhd', Total Assigns Count '2', First Assign at Line '127', Second Assign at Line '151'. [Example Hierarchy:i2s_unit]
+
+seq_block_has_duplicate_assign: [uninspected] Signal is assigned more than once in a sequential block. Signal 'sh_reg', Module 'i2s_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/i2s_unit.vhd', Total Assigns Count '2', First Assign at Line '131', Second Assign at Line '152'. [Example Hierarchy:i2s_unit]
+
+seq_block_has_duplicate_assign: [uninspected] Signal is assigned more than once in a sequential block. Signal 'ws_reg', Module 'i2s_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/i2s_unit.vhd', Total Assigns Count '2', First Assign at Line '137', Second Assign at Line '150'. [Example Hierarchy:i2s_unit]
+
+seq_block_has_duplicate_assign: [uninspected] Signal is assigned more than once in a sequential block. Signal 'cnt', Module 'i2s_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/i2s_unit.vhd', Total Assigns Count '2', First Assign at Line '141', Second Assign at Line '149'. [Example Hierarchy:i2s_unit]
+
+
+
+------------
+| Info (6) |
+------------
+
+Check: combo_path_input_to_output [Category: Connectivity] (1)
+       [Message: Top level input to output has pure combinational path. Input port(s) '<input>', Output port '<output>', Module '<module>', File '<file>', Line '<line>']
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+combo_path_input_to_output: [uninspected] Top level input to output has pure combinational path. Input port(s) 'play_in', Output port 'req_out', Module 'i2s_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/i2s_unit.vhd', Line '17' [Example Hierarchy:i2s_unit]
+
+
+Check: module_output_not_registered [Category: Connectivity] (4)
+       [Message: Module output port is not registered. Port '<port>', Module '<module>', File '<file>', Line '<line>'.]
+------------------------------------------------------------------------------------------------------------------------
+module_output_not_registered: [uninspected] Module output port is not registered. Port 'req_out', Module 'i2s_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/i2s_unit.vhd', Line '17'. [Example Hierarchy:i2s_unit]
+
+module_output_not_registered: [uninspected] Module output port is not registered. Port 'ws_out', Module 'i2s_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/i2s_unit.vhd', Line '18'. [Example Hierarchy:i2s_unit]
+
+module_output_not_registered: [uninspected] Module output port is not registered. Port 'sck_out', Module 'i2s_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/i2s_unit.vhd', Line '19'. [Example Hierarchy:i2s_unit]
+
+module_output_not_registered: [uninspected] Module output port is not registered. Port 'sdo_out', Module 'i2s_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/i2s_unit.vhd', Line '20'. [Example Hierarchy:i2s_unit]
+
+
+Check: process_signal_assign_large [Category: Rtl Design Style] (1)
+       [Message: Process block has more signal assignments than the specified limit. Total count '<count>', Specified limit '<limit>', Module '<module>', File '<file>', Line '<line>'.]
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+process_signal_assign_large: [uninspected] Process block has more signal assignments than the specified limit. Total count '6', Specified limit '5', Module 'i2s_unit', File '/homedir01/emtitu23/DT3_2026/project/workdir/input/i2s_unit.vhd', Line '92'. [Example Hierarchy:i2s_unit]
+
+
+
+----------------
+| Resolved (0) |
+----------------
+
+
+
+====================================================================================================
+Section 3 : Design Information
+====================================================================================================
+-----------
+| Summary |
+-----------
+  Register Bits                           : 108
+  Latch Bits                              : 0
+  User-specified Blackboxes               : 0
+  Inferred Blackboxes                     : 0
+  Empty Modules                           : 0
+  Unresolved Modules                      : 0
+  Hierarchical IPs                        : 0
+

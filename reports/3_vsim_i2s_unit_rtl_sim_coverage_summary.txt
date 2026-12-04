@@ -1,0 +1,16 @@
+Coverage Report Summary Data by instance
+
+=================================================================================
+=== Instance: /i2s_unit_tb/DUT_INSTANCE
+=== Design Unit: work.i2s_unit(rtl)
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        39        39         0   100.00%
+    Conditions                      18        17         1    94.44%
+    Statements                      41        41         0   100.00%
+    Toggles                        352       347         5    98.57%
+
+
+Total Coverage By Instance (filtered view): 98.25%
+

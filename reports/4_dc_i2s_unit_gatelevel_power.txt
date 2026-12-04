@@ -1,0 +1,60 @@
+Information: Updating design information... (UID-85)
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : i2s_unit
+Version: T-2022.03-SP5-1
+Date   : Fri Mar  6 13:44:21 2026
+****************************************
+
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /research/cas/public/DT3_2026/lib/logic_lib/NangateOpenCellLibrary_typical.db)
+
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+Design        Wire Load Model            Library
+------------------------------------------------
+i2s_unit               5K_hvratio_1_1    NangateOpenCellLibrary
+
+
+Global Operating Voltage = 1.1  
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ns
+    Dynamic Power Units = 1uW    (derived from V,C,T units)
+    Leakage Power Units = 1nW
+
+
+Attributes
+----------
+i - Including register clock pin internal power
+
+
+  Cell Internal Power  =  10.4535 uW   (92%)
+  Net Switching Power  = 868.0106 nW    (8%)
+                         ---------
+Total Dynamic Power    =  11.3215 uW  (100%)
+
+Cell Leakage Power     =  13.9398 uW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network      9.6267            0.0000            0.0000            9.6267  (  38.11%)  i
+register           0.4810            0.1284        9.3913e+03           10.0007  (  39.59%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational      0.3458            0.7396        4.5484e+03            5.6338  (  22.30%)
+--------------------------------------------------------------------------------------------------
+Total             10.4535 uW         0.8680 uW     1.3940e+04 nW        25.2613 uW
+1
