@@ -1,0 +1,60 @@
+ 
+****************************************
+Report : area
+Design : control_unit
+Version: T-2022.03-SP5-1
+Date   : Mon May  4 04:08:34 2026
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /research/cas/public/DT3_2026/lib/logic_lib/NangateOpenCellLibrary_typical.db)
+
+Number of ports:                         3870
+Number of nets:                         22947
+Number of cells:                        20332
+Number of combinational cells:          12736
+Number of sequential cells:              3874
+Number of macros/black boxes:               0
+Number of buf/inv:                       5576
+Number of references:                      28
+
+Combinational area:              12301.436290
+Buf/Inv area:                     3036.390023
+Noncombinational area:           20609.680665
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                 32911.116955
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area            Local cell area
+                                  -------------------  ------------------------------ 
+Hierarchical cell                 Absolute    Percent  Combi-      Noncombi-   Black-
+                                  Total       Total    national    national    boxes   Design
+--------------------------------  ----------  -------  ----------  ----------  ------  ---------
+control_unit                      32911.1170    100.0  12301.4363  20609.6807  0.0000  control_unit
+--------------------------------  ----------  -------  ----------  ----------  ------  ---------
+Total                                                  12301.4363  20609.6807  0.0000
+
+
+Area of detected synthetic parts
+--------------------------------
+  No DW parts to report!
+
+Estimated area of ungrouped synthetic parts
+-------------------------------------------
+                           Estimated  Perc. of
+  Module   Implem.  Count       Area cell area
+  -------- -------  ----- ---------- ---------
+  DW01_dec apparch      4    59.5840      0.2%
+  DW_cmp   apparch      3     6.7032      0.0%
+  -------- -------  ----- ---------- ---------
+  Total:                7    66.2872      0.2%
+
+Total synthetic cell area:              66.2872  0.2%  (estimated)
+
+1

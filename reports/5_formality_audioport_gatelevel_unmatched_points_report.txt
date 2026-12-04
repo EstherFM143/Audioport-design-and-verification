@@ -1,0 +1,714 @@
+**************************************************
+Report         : unmatched_points
+
+Reference      : r:/WORK/audioport
+Implementation : i:/WORK/audioport
+Version        : U-2022.12
+Date           : Mon May  4 05:37:44 2026
+**************************************************
+
+337 Unmatched points (0 reference, 337 implementation):
+
+  Impl LATCG      i:/WORK/audioport/cdc_unit_1/clk_gate_audio0_out_reg/latch
+
+  Impl LATCG      i:/WORK/audioport/cdc_unit_1/clk_gate_audio0_out_reg_0/latch
+
+  Impl LATCG      i:/WORK/audioport/cdc_unit_1/clk_gate_audio0_reg_reg/latch
+
+  Impl LATCG      i:/WORK/audioport/cdc_unit_1/clk_gate_audio0_reg_reg_0/latch
+
+  Impl LATCG      i:/WORK/audioport/cdc_unit_1/clk_gate_audio1_out_reg/latch
+
+  Impl LATCG      i:/WORK/audioport/cdc_unit_1/clk_gate_audio1_reg_reg/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_0_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_0__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_10_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_10__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_11_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_11__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_12_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_12__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_13_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_13__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_14_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_14__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_15_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_15__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_16_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_16__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_17_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_17__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_18_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_18__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_19_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_19__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_1_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_1__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_20_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_20__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_21_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_21__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_22_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_22__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_23_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_23__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_24_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_24__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_25_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_25__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_26_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_26__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_27_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_27__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_28_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_28__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_29_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_29__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_2_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_2__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_30_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_30__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_31_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_31__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_32_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_32__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_33_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_33__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_34_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_34__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_35_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_35__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_36_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_36__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_37_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_37__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_38_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_38__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_39_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_39__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_3_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_3__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_40_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_40__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_41_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_41__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_42_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_42__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_43_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_43__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_44_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_44__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_45_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_45__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_46_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_46__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_47_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_47__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_48_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_48__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_49_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_49__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_4_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_4__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_50_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_50__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_51_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_51__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_52_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_52__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_53_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_53__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_54_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_54__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_55_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_55__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_56_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_56__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_57_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_57__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_58_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_58__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_59_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_59__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_5_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_5__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_60_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_60__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_61_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_61__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_62_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_62__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_63_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_63__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_64_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_64__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_65_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_65__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_66_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_66__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_67_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_67__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_68_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_68__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_69_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_69__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_6_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_6__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_70_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_70__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_71_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_71__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_72_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_72__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_73_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_73__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_74_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_74__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_75_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_75__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_76_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_76__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_77_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_77__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_78_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_78__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_79_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_79__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_7_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_7__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_8_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_8__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_9_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ldata_r_reg_9__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_lhead_r_reg/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_ltail_r_reg/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_0_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_0__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_10_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_10__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_11_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_11__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_12_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_12__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_13_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_13__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_14_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_14__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_15_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_15__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_16_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_16__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_17_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_17__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_18_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_18__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_19_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_19__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_1_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_1__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_20_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_20__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_21_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_21__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_22_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_22__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_23_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_23__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_24_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_24__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_25_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_25__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_26_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_26__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_27_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_27__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_28_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_28__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_29_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_29__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_2_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_2__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_30_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_30__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_31_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_31__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_32_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_32__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_33_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_33__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_34_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_34__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_35_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_35__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_36_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_36__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_37_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_37__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_38_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_38__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_39_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_39__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_3_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_3__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_40_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_40__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_41_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_41__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_42_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_42__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_43_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_43__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_44_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_44__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_45_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_45__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_46_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_46__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_47_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_47__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_48_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_48__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_49_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_49__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_4_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_4__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_50_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_50__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_51_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_51__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_52_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_52__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_53_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_53__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_54_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_54__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_55_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_55__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_56_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_56__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_57_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_57__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_58_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_58__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_59_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_59__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_5_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_5__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_60_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_60__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_61_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_61__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_62_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_62__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_63_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_63__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_64_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_64__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_65_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_65__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_66_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_66__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_67_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_67__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_68_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_68__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_69_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_69__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_6_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_6__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_70_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_70__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_71_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_71__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_72_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_72__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_73_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_73__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_74_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_74__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_75_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_75__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_76_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_76__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_77_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_77__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_78_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_78__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_79_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_79__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_7_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_7__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_8_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_8__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_9_/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rdata_r_reg_9__0/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rhead_r_reg/latch
+
+  Impl LATCG      i:/WORK/audioport/control_unit_1/clk_gate_rtail_r_reg/latch
+
+  Impl LATCG      i:/WORK/audioport/i2s_unit_1/clk_gate_in_reg_reg/latch
+
+  Impl LATCG      i:/WORK/audioport/i2s_unit_1/clk_gate_in_reg_reg_0/latch
+
+  Impl LATCG      i:/WORK/audioport/i2s_unit_1/clk_gate_in_reg_reg_1/latch
+
+  Impl LATCG      i:/WORK/audioport/i2s_unit_1/clk_gate_sh_reg_reg/latch
+
+  Impl LATCG      i:/WORK/audioport/i2s_unit_1/clk_gate_sh_reg_reg_0/latch
+
+  Impl LATCG      i:/WORK/audioport/i2s_unit_1/clk_gate_sh_reg_reg_1/latch
+
+  Impl LATCG      i:/WORK/audioport/i2s_unit_1/clk_gate_sh_reg_reg_2/latch
+
+ [BBNet: multiply-driven net
+  BBox:  black-box
+  BBPin: black-box pin
+  Block: hierarchical block
+  BlPin: hierarchical block pin
+  Cut:   cut-point
+  DFF:   non-constant DFF register
+  DFF0:  constant 0 DFF register
+  DFF1:  constant 1 DFF register
+  DFFX:  constant X DFF register
+  DFF0X: constrained 0X DFF register
+  DFF1X: constrained 1X DFF register
+  LAT:   non-constant latch register
+  LAT0:  constant 0 latch register
+  LAT1:  constant 1 latch register
+  LATX:  constant X latch register
+  LAT0X: constrained 0X latch register
+  LAT1X: constrained 1X latch register
+  LATCG: clock-gating latch register
+  TLA:   transparent latch register
+  TLA0X: transparent constrained 0X latch register
+  TLA1X: transparent constrained 1X latch register
+  Loop:  cycle break point
+  Net:   matchable net
+  Port:  primary (top-level) port
+  Und:   undriven signal cut-point
+  Unk:   unknown signal cut-point]
+
+1

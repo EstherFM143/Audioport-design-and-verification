@@ -1,0 +1,343 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : audioport
+Version: T-2022.03-SP5-1
+Date   : Mon May  4 05:32:12 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: PSEL (input port clocked by clk)
+  Endpoint: control_unit_1/clk_gate_ldata_r_reg[48]/latch
+            (gating element for clock clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  audioport          5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    5.00       5.00 f
+  PSEL (in)                                               0.00       5.00 f
+  control_unit_1/PSEL (control_unit_test_1)               0.00       5.00 f
+  control_unit_1/U32/ZN (INV_X1)                          0.02       5.02 r
+  control_unit_1/U7/ZN (NOR3_X1)                          0.04       5.06 f
+  control_unit_1/U37/ZN (NAND2_X1)                        0.04       5.10 r
+  control_unit_1/U306/ZN (INV_X1)                         0.03       5.13 f
+  control_unit_1/U309/ZN (NOR4_X1)                        0.08       5.20 r
+  control_unit_1/U312/ZN (NAND3_X1)                       0.04       5.24 f
+  control_unit_1/U313/ZN (NOR3_X1)                        0.08       5.33 r
+  control_unit_1/U314/ZN (NAND2_X1)                       0.04       5.36 f
+  control_unit_1/U324/ZN (NOR3_X1)                        0.08       5.44 r
+  control_unit_1/U14/ZN (NAND4_X1)                        0.23       5.68 f
+  control_unit_1/U16/ZN (INV_X1)                          0.16       5.83 r
+  control_unit_1/U3468/ZN (INV_X1)                        0.12       5.95 f
+  control_unit_1/U3578/ZN (OAI21_X1)                      0.07       6.03 r
+  control_unit_1/clk_gate_ldata_r_reg[48]/EN (SNPS_CLOCK_GATE_HIGH_control_unit_262)
+                                                          0.00       6.03 r
+  control_unit_1/clk_gate_ldata_r_reg[48]/latch/E (CLKGATETST_X1)
+                                                          0.01       6.04 r
+  data arrival time                                                  6.04
+
+  clock clk (rise edge)                                  17.50      17.50
+  clock network delay (ideal)                             0.00      17.50
+  control_unit_1/clk_gate_ldata_r_reg[48]/latch/CK (CLKGATETST_X1)
+                                                          0.00      17.50 r
+  clock gating setup time                                -0.09      17.41
+  data required time                                                17.41
+  --------------------------------------------------------------------------
+  data required time                                                17.41
+  data arrival time                                                 -6.04
+  --------------------------------------------------------------------------
+  slack (MET)                                                       11.37
+
+
+  Startpoint: PSEL (input port clocked by clk)
+  Endpoint: control_unit_1/ldata_r_reg[10][5]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk_in2reg
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  audioport          5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    5.00       5.00 r
+  PSEL (in)                                               0.00       5.00 r
+  control_unit_1/PSEL (control_unit_test_1)               0.00       5.00 r
+  control_unit_1/U32/ZN (INV_X1)                          0.02       5.02 f
+  control_unit_1/U7/ZN (NOR3_X1)                          0.15       5.16 r
+  control_unit_1/U33/ZN (NAND2_X1)                        0.05       5.21 f
+  control_unit_1/U5/ZN (INV_X1)                           0.04       5.25 r
+  control_unit_1/U34/ZN (AND3_X1)                         0.05       5.30 r
+  control_unit_1/U36/ZN (NAND4_X1)                        0.04       5.34 f
+  control_unit_1/U63/ZN (OR2_X1)                          0.07       5.41 f
+  control_unit_1/U136/ZN (NOR2_X1)                        0.05       5.46 r
+  control_unit_1/U137/ZN (OAI21_X1)                       0.09       5.54 f
+  control_unit_1/U249/ZN (INV_X1)                         0.07       5.61 r
+  control_unit_1/U250/ZN (INV_X1)                         0.08       5.69 f
+  control_unit_1/U254/ZN (NOR2_X1)                        0.19       5.87 r
+  control_unit_1/U255/Z (CLKBUF_X1)                       0.21       6.09 r
+  control_unit_1/U267/Z (CLKBUF_X1)                       0.15       6.24 r
+  control_unit_1/ldata_r_reg[10][5]/D (SDFFR_X1)          0.02       6.26 r
+  data arrival time                                                  6.26
+
+  clock clk (rise edge)                                  17.50      17.50
+  clock network delay (ideal)                             0.00      17.50
+  control_unit_1/ldata_r_reg[10][5]/CK (SDFFR_X1)         0.00      17.50 r
+  library setup time                                     -0.08      17.42
+  data required time                                                17.42
+  --------------------------------------------------------------------------
+  data required time                                                17.42
+  data arrival time                                                 -6.26
+  --------------------------------------------------------------------------
+  slack (MET)                                                       11.16
+
+
+  Startpoint: control_unit_1/rtail_r_reg[6]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: PRDATA[1] (output port clocked by clk)
+  Path Group: clk_reg2out
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  audioport          5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  control_unit_1/rtail_r_reg[6]/CK (SDFFR_X1)             0.00       0.00 r
+  control_unit_1/rtail_r_reg[6]/QN (SDFFR_X1)             0.14       0.14 f
+  control_unit_1/U24/ZN (NAND2_X1)                        0.15       0.29 r
+  control_unit_1/U684/ZN (NOR2_X1)                        0.09       0.37 f
+  control_unit_1/U685/Z (CLKBUF_X1)                       0.13       0.50 f
+  control_unit_1/U1222/ZN (AOI22_X1)                      0.09       0.59 r
+  control_unit_1/U1224/ZN (NAND4_X1)                      0.04       0.63 f
+  control_unit_1/U1225/ZN (OR4_X1)                        0.13       0.76 f
+  control_unit_1/U1226/ZN (NOR3_X1)                       0.07       0.82 r
+  control_unit_1/U1227/ZN (AOI21_X1)                      0.03       0.85 f
+  control_unit_1/U1228/ZN (AOI22_X1)                      0.07       0.92 r
+  control_unit_1/U1229/ZN (INV_X1)                        0.02       0.94 f
+  control_unit_1/PRDATA[1] (control_unit_test_1)          0.00       0.94 f
+  U24/Z (MUX2_X1)                                         0.06       1.00 f
+  PRDATA[1] (out)                                         0.00       1.00 f
+  data arrival time                                                  1.00
+
+  clock clk (rise edge)                                  17.50      17.50
+  clock network delay (ideal)                             0.00      17.50
+  output external delay                                  -5.00      12.50
+  data required time                                                12.50
+  --------------------------------------------------------------------------
+  data required time                                                12.50
+  data arrival time                                                 -1.00
+  --------------------------------------------------------------------------
+  slack (MET)                                                       11.50
+
+
+  Startpoint: control_unit_1/ltail_r_reg[6]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: control_unit_1/ldata_r_reg[10][5]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk_reg2reg
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  audioport          5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  control_unit_1/ltail_r_reg[6]/CK (SDFFR_X1)             0.00       0.00 r
+  control_unit_1/ltail_r_reg[6]/QN (SDFFR_X1)             0.14       0.14 f
+  control_unit_1/U65/ZN (AOI22_X1)                        0.07       0.22 r
+  control_unit_1/U66/ZN (OAI221_X1)                       0.05       0.27 f
+  control_unit_1/U71/ZN (NOR3_X1)                         0.05       0.32 r
+  control_unit_1/U72/ZN (OAI221_X1)                       0.06       0.37 f
+  control_unit_1/U137/ZN (OAI21_X1)                       0.17       0.54 r
+  control_unit_1/U249/ZN (INV_X1)                         0.05       0.60 f
+  control_unit_1/U250/ZN (INV_X1)                         0.13       0.72 r
+  control_unit_1/U254/ZN (NOR2_X1)                        0.09       0.82 f
+  control_unit_1/U255/Z (CLKBUF_X1)                       0.21       1.02 f
+  control_unit_1/U267/Z (CLKBUF_X1)                       0.16       1.19 f
+  control_unit_1/ldata_r_reg[10][5]/D (SDFFR_X1)          0.02       1.21 f
+  data arrival time                                                  1.21
+
+  clock clk (rise edge)                                  17.50      17.50
+  clock network delay (ideal)                             0.00      17.50
+  control_unit_1/ldata_r_reg[10][5]/CK (SDFFR_X1)         0.00      17.50 r
+  library setup time                                     -0.10      17.40
+  data required time                                                17.40
+  --------------------------------------------------------------------------
+  data required time                                                17.40
+  data arrival time                                                 -1.21
+  --------------------------------------------------------------------------
+  slack (MET)                                                       16.19
+
+
+  Startpoint: cdc_unit_1/tick_prev_reg
+              (rising edge-triggered flip-flop clocked by mclk)
+  Endpoint: cdc_unit_1/mrst_n_sync1_reg
+            (rising edge-triggered flip-flop clocked by mclk')
+  Path Group: mclk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  audioport          5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock mclk (rise edge)                                  0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  cdc_unit_1/tick_prev_reg/CK (DFFR_X1)                   0.00       0.00 r
+  cdc_unit_1/tick_prev_reg/Q (DFFR_X1)                    0.10       0.10 r
+  cdc_unit_1/mrst_n_sync1_reg/SI (SDFFR_X1)               0.01       0.11 r
+  data arrival time                                                  0.11
+
+  clock mclk' (rise edge)                                27.12      27.12
+  clock network delay (ideal)                             0.00      27.12
+  cdc_unit_1/mrst_n_sync1_reg/CK (SDFFR_X1)               0.00      27.12 r
+  library setup time                                     -0.07      27.05
+  data required time                                                27.05
+  --------------------------------------------------------------------------
+  data required time                                                27.05
+  data arrival time                                                 -0.11
+  --------------------------------------------------------------------------
+  slack (MET)                                                       26.94
+
+
+  Startpoint: PSEL (input port clocked by clk)
+  Endpoint: PRDATA[0] (output port clocked by clk)
+  Path Group: mclk_in2out
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  audioport          5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    5.00       5.00 r
+  PSEL (in)                                               0.00       5.00 r
+  control_unit_1/PSEL (control_unit_test_1)               0.00       5.00 r
+  control_unit_1/U32/ZN (INV_X1)                          0.02       5.02 f
+  control_unit_1/U7/ZN (NOR3_X1)                          0.15       5.16 r
+  control_unit_1/U33/ZN (NAND2_X1)                        0.05       5.21 f
+  control_unit_1/U5/ZN (INV_X1)                           0.04       5.25 r
+  control_unit_1/U34/ZN (AND3_X1)                         0.05       5.30 r
+  control_unit_1/U36/ZN (NAND4_X1)                        0.04       5.34 f
+  control_unit_1/U38/ZN (OR2_X1)                          0.06       5.40 f
+  control_unit_1/U39/ZN (INV_X1)                          0.16       5.56 r
+  control_unit_1/U3400/ZN (AOI22_X1)                      0.07       5.63 f
+  control_unit_1/U3408/ZN (NAND2_X1)                      0.03       5.67 r
+  control_unit_1/PRDATA[0] (control_unit_test_1)          0.00       5.67 r
+  U25/Z (MUX2_X1)                                         0.04       5.71 r
+  PRDATA[0] (out)                                         0.00       5.71 r
+  data arrival time                                                  5.71
+
+  clock clk (rise edge)                                  17.50      17.50
+  clock network delay (ideal)                             0.00      17.50
+  output external delay                                  -5.00      12.50
+  data required time                                                12.50
+  --------------------------------------------------------------------------
+  data required time                                                12.50
+  data arrival time                                                 -5.71
+  --------------------------------------------------------------------------
+  slack (MET)                                                        6.79
+
+
+  Startpoint: i2s_unit_1/ws_reg_reg
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: PRDATA[1] (output port clocked by clk)
+  Path Group: mclk_reg2out
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  audioport          5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  i2s_unit_1/ws_reg_reg/CK (SDFFR_X1)                     0.00       0.00 r
+  i2s_unit_1/ws_reg_reg/Q (SDFFR_X1)                      0.07       0.07 f
+  i2s_unit_1/test_so (i2s_unit_test_1)                    0.00       0.07 f
+  U24/Z (MUX2_X1)                                         0.06       0.13 f
+  PRDATA[1] (out)                                         0.00       0.13 f
+  data arrival time                                                  0.13
+
+  clock clk (rise edge)                                  17.50      17.50
+  clock network delay (ideal)                             0.00      17.50
+  output external delay                                  -5.00      12.50
+  data required time                                                12.50
+  --------------------------------------------------------------------------
+  data required time                                                12.50
+  data arrival time                                                 -0.13
+  --------------------------------------------------------------------------
+  slack (MET)                                                       12.37
+
+
+  Startpoint: i2s_unit_1/cnt_reg[0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: i2s_unit_1/sh_reg_reg[25]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: mclk_reg2reg
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  audioport          5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  i2s_unit_1/cnt_reg[0]/CK (SDFFR_X1)                     0.00       0.00 r
+  i2s_unit_1/cnt_reg[0]/Q (SDFFR_X1)                      0.08       0.08 r
+  i2s_unit_1/U8/ZN (NAND2_X1)                             0.05       0.14 f
+  i2s_unit_1/U11/ZN (NOR4_X1)                             0.13       0.26 r
+  i2s_unit_1/U12/ZN (NAND3_X1)                            0.04       0.30 f
+  i2s_unit_1/U13/ZN (NOR4_X1)                             0.09       0.39 r
+  i2s_unit_1/U14/Z (CLKBUF_X1)                            0.19       0.58 r
+  i2s_unit_1/U21/ZN (NOR2_X2)                             0.13       0.71 f
+  i2s_unit_1/U55/Z (CLKBUF_X1)                            0.21       0.92 f
+  i2s_unit_1/U74/ZN (AOI22_X1)                            0.11       1.03 r
+  i2s_unit_1/U75/ZN (INV_X1)                              0.02       1.05 f
+  i2s_unit_1/sh_reg_reg[25]/D (SDFFR_X1)                  0.01       1.06 f
+  data arrival time                                                  1.06
+
+  clock clk (rise edge)                                  17.50      17.50
+  clock network delay (ideal)                             0.00      17.50
+  i2s_unit_1/sh_reg_reg[25]/CK (SDFFR_X1)                 0.00      17.50 r
+  library setup time                                     -0.08      17.42
+  data required time                                                17.42
+  --------------------------------------------------------------------------
+  data required time                                                17.42
+  data arrival time                                                 -1.06
+  --------------------------------------------------------------------------
+  slack (MET)                                                       16.36
+
+
+1

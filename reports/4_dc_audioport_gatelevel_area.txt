@@ -1,0 +1,401 @@
+ 
+****************************************
+Report : area
+Design : audioport
+Version: T-2022.03-SP5-1
+Date   : Mon May  4 05:32:12 2026
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /research/cas/public/DT3_2026/lib/logic_lib/NangateOpenCellLibrary_typical.db)
+
+Number of ports:                         1761
+Number of nets:                         14124
+Number of cells:                         8633
+Number of combinational cells:           3850
+Number of sequential cells:              4431
+Number of macros/black boxes:               0
+Number of buf/inv:                        472
+Number of references:                       6
+
+Combinational area:               4558.442096
+Buf/Inv area:                      335.957994
+Noncombinational area:           28553.770394
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                 33112.212490
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area            Local cell area
+                                  -------------------  ----------------------------- 
+Hierarchical cell                 Absolute    Percent  Combi-     Noncombi-   Black-
+                                  Total       Total    national   national    boxes   Design
+--------------------------------  ----------  -------  ---------  ----------  ------  -------------------------------------
+audioport                         33112.2125    100.0     9.0440      0.0000  0.0000  audioport
+cdc_unit_1                          763.9520      2.3    11.1720    728.8400  0.0000  cdc_unit_test_1
+cdc_unit_1/clk_gate_audio0_out_reg     3.9900     0.0     0.0000      3.9900  0.0000  SNPS_CLOCK_GATE_HIGH_cdc_unit_3
+cdc_unit_1/clk_gate_audio0_out_reg_0     3.9900     0.0    0.0000     3.9900  0.0000  SNPS_CLOCK_GATE_HIGH_cdc_unit_2
+cdc_unit_1/clk_gate_audio0_reg_reg     3.9900     0.0     0.0000      3.9900  0.0000  SNPS_CLOCK_GATE_HIGH_cdc_unit_0
+cdc_unit_1/clk_gate_audio0_reg_reg_0     3.9900     0.0    0.0000     3.9900  0.0000  SNPS_CLOCK_GATE_HIGH_cdc_unit_5
+cdc_unit_1/clk_gate_audio1_out_reg     3.9900     0.0     0.0000      3.9900  0.0000  SNPS_CLOCK_GATE_HIGH_cdc_unit_1
+cdc_unit_1/clk_gate_audio1_reg_reg     3.9900     0.0     0.0000      3.9900  0.0000  SNPS_CLOCK_GATE_HIGH_cdc_unit_4
+control_unit_1                    31401.3005     94.8  4346.4401  25762.1004  0.0000  control_unit_test_1
+control_unit_1/clk_gate_ldata_r_reg[0]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_166
+control_unit_1/clk_gate_ldata_r_reg[0]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_165
+control_unit_1/clk_gate_ldata_r_reg[10]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_186
+control_unit_1/clk_gate_ldata_r_reg[10]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_185
+control_unit_1/clk_gate_ldata_r_reg[11]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_188
+control_unit_1/clk_gate_ldata_r_reg[11]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_187
+control_unit_1/clk_gate_ldata_r_reg[12]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_190
+control_unit_1/clk_gate_ldata_r_reg[12]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_189
+control_unit_1/clk_gate_ldata_r_reg[13]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_192
+control_unit_1/clk_gate_ldata_r_reg[13]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_191
+control_unit_1/clk_gate_ldata_r_reg[14]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_194
+control_unit_1/clk_gate_ldata_r_reg[14]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_193
+control_unit_1/clk_gate_ldata_r_reg[15]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_196
+control_unit_1/clk_gate_ldata_r_reg[15]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_195
+control_unit_1/clk_gate_ldata_r_reg[16]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_198
+control_unit_1/clk_gate_ldata_r_reg[16]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_197
+control_unit_1/clk_gate_ldata_r_reg[17]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_200
+control_unit_1/clk_gate_ldata_r_reg[17]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_199
+control_unit_1/clk_gate_ldata_r_reg[18]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_202
+control_unit_1/clk_gate_ldata_r_reg[18]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_201
+control_unit_1/clk_gate_ldata_r_reg[19]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_204
+control_unit_1/clk_gate_ldata_r_reg[19]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_203
+control_unit_1/clk_gate_ldata_r_reg[1]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_168
+control_unit_1/clk_gate_ldata_r_reg[1]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_167
+control_unit_1/clk_gate_ldata_r_reg[20]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_206
+control_unit_1/clk_gate_ldata_r_reg[20]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_205
+control_unit_1/clk_gate_ldata_r_reg[21]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_208
+control_unit_1/clk_gate_ldata_r_reg[21]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_207
+control_unit_1/clk_gate_ldata_r_reg[22]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_210
+control_unit_1/clk_gate_ldata_r_reg[22]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_209
+control_unit_1/clk_gate_ldata_r_reg[23]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_212
+control_unit_1/clk_gate_ldata_r_reg[23]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_211
+control_unit_1/clk_gate_ldata_r_reg[24]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_214
+control_unit_1/clk_gate_ldata_r_reg[24]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_213
+control_unit_1/clk_gate_ldata_r_reg[25]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_216
+control_unit_1/clk_gate_ldata_r_reg[25]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_215
+control_unit_1/clk_gate_ldata_r_reg[26]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_218
+control_unit_1/clk_gate_ldata_r_reg[26]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_217
+control_unit_1/clk_gate_ldata_r_reg[27]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_220
+control_unit_1/clk_gate_ldata_r_reg[27]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_219
+control_unit_1/clk_gate_ldata_r_reg[28]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_222
+control_unit_1/clk_gate_ldata_r_reg[28]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_221
+control_unit_1/clk_gate_ldata_r_reg[29]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_224
+control_unit_1/clk_gate_ldata_r_reg[29]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_223
+control_unit_1/clk_gate_ldata_r_reg[2]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_170
+control_unit_1/clk_gate_ldata_r_reg[2]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_169
+control_unit_1/clk_gate_ldata_r_reg[30]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_226
+control_unit_1/clk_gate_ldata_r_reg[30]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_225
+control_unit_1/clk_gate_ldata_r_reg[31]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_228
+control_unit_1/clk_gate_ldata_r_reg[31]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_227
+control_unit_1/clk_gate_ldata_r_reg[32]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_230
+control_unit_1/clk_gate_ldata_r_reg[32]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_229
+control_unit_1/clk_gate_ldata_r_reg[33]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_232
+control_unit_1/clk_gate_ldata_r_reg[33]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_231
+control_unit_1/clk_gate_ldata_r_reg[34]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_234
+control_unit_1/clk_gate_ldata_r_reg[34]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_233
+control_unit_1/clk_gate_ldata_r_reg[35]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_236
+control_unit_1/clk_gate_ldata_r_reg[35]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_235
+control_unit_1/clk_gate_ldata_r_reg[36]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_238
+control_unit_1/clk_gate_ldata_r_reg[36]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_237
+control_unit_1/clk_gate_ldata_r_reg[37]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_240
+control_unit_1/clk_gate_ldata_r_reg[37]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_239
+control_unit_1/clk_gate_ldata_r_reg[38]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_242
+control_unit_1/clk_gate_ldata_r_reg[38]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_241
+control_unit_1/clk_gate_ldata_r_reg[39]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_244
+control_unit_1/clk_gate_ldata_r_reg[39]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_243
+control_unit_1/clk_gate_ldata_r_reg[3]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_172
+control_unit_1/clk_gate_ldata_r_reg[3]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_171
+control_unit_1/clk_gate_ldata_r_reg[40]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_246
+control_unit_1/clk_gate_ldata_r_reg[40]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_245
+control_unit_1/clk_gate_ldata_r_reg[41]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_248
+control_unit_1/clk_gate_ldata_r_reg[41]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_247
+control_unit_1/clk_gate_ldata_r_reg[42]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_250
+control_unit_1/clk_gate_ldata_r_reg[42]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_249
+control_unit_1/clk_gate_ldata_r_reg[43]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_252
+control_unit_1/clk_gate_ldata_r_reg[43]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_251
+control_unit_1/clk_gate_ldata_r_reg[44]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_254
+control_unit_1/clk_gate_ldata_r_reg[44]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_253
+control_unit_1/clk_gate_ldata_r_reg[45]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_256
+control_unit_1/clk_gate_ldata_r_reg[45]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_255
+control_unit_1/clk_gate_ldata_r_reg[46]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_258
+control_unit_1/clk_gate_ldata_r_reg[46]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_257
+control_unit_1/clk_gate_ldata_r_reg[47]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_260
+control_unit_1/clk_gate_ldata_r_reg[47]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_259
+control_unit_1/clk_gate_ldata_r_reg[48]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_262
+control_unit_1/clk_gate_ldata_r_reg[48]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_261
+control_unit_1/clk_gate_ldata_r_reg[49]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_264
+control_unit_1/clk_gate_ldata_r_reg[49]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_263
+control_unit_1/clk_gate_ldata_r_reg[4]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_174
+control_unit_1/clk_gate_ldata_r_reg[4]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_173
+control_unit_1/clk_gate_ldata_r_reg[50]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_266
+control_unit_1/clk_gate_ldata_r_reg[50]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_265
+control_unit_1/clk_gate_ldata_r_reg[51]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_268
+control_unit_1/clk_gate_ldata_r_reg[51]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_267
+control_unit_1/clk_gate_ldata_r_reg[52]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_270
+control_unit_1/clk_gate_ldata_r_reg[52]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_269
+control_unit_1/clk_gate_ldata_r_reg[53]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_272
+control_unit_1/clk_gate_ldata_r_reg[53]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_271
+control_unit_1/clk_gate_ldata_r_reg[54]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_274
+control_unit_1/clk_gate_ldata_r_reg[54]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_273
+control_unit_1/clk_gate_ldata_r_reg[55]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_276
+control_unit_1/clk_gate_ldata_r_reg[55]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_275
+control_unit_1/clk_gate_ldata_r_reg[56]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_278
+control_unit_1/clk_gate_ldata_r_reg[56]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_277
+control_unit_1/clk_gate_ldata_r_reg[57]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_280
+control_unit_1/clk_gate_ldata_r_reg[57]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_279
+control_unit_1/clk_gate_ldata_r_reg[58]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_282
+control_unit_1/clk_gate_ldata_r_reg[58]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_281
+control_unit_1/clk_gate_ldata_r_reg[59]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_284
+control_unit_1/clk_gate_ldata_r_reg[59]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_283
+control_unit_1/clk_gate_ldata_r_reg[5]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_176
+control_unit_1/clk_gate_ldata_r_reg[5]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_175
+control_unit_1/clk_gate_ldata_r_reg[60]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_286
+control_unit_1/clk_gate_ldata_r_reg[60]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_285
+control_unit_1/clk_gate_ldata_r_reg[61]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_288
+control_unit_1/clk_gate_ldata_r_reg[61]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_287
+control_unit_1/clk_gate_ldata_r_reg[62]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_290
+control_unit_1/clk_gate_ldata_r_reg[62]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_289
+control_unit_1/clk_gate_ldata_r_reg[63]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_292
+control_unit_1/clk_gate_ldata_r_reg[63]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_291
+control_unit_1/clk_gate_ldata_r_reg[64]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_294
+control_unit_1/clk_gate_ldata_r_reg[64]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_293
+control_unit_1/clk_gate_ldata_r_reg[65]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_296
+control_unit_1/clk_gate_ldata_r_reg[65]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_295
+control_unit_1/clk_gate_ldata_r_reg[66]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_298
+control_unit_1/clk_gate_ldata_r_reg[66]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_297
+control_unit_1/clk_gate_ldata_r_reg[67]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_300
+control_unit_1/clk_gate_ldata_r_reg[67]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_299
+control_unit_1/clk_gate_ldata_r_reg[68]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_302
+control_unit_1/clk_gate_ldata_r_reg[68]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_301
+control_unit_1/clk_gate_ldata_r_reg[69]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_304
+control_unit_1/clk_gate_ldata_r_reg[69]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_303
+control_unit_1/clk_gate_ldata_r_reg[6]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_178
+control_unit_1/clk_gate_ldata_r_reg[6]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_177
+control_unit_1/clk_gate_ldata_r_reg[70]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_306
+control_unit_1/clk_gate_ldata_r_reg[70]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_305
+control_unit_1/clk_gate_ldata_r_reg[71]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_308
+control_unit_1/clk_gate_ldata_r_reg[71]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_307
+control_unit_1/clk_gate_ldata_r_reg[72]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_310
+control_unit_1/clk_gate_ldata_r_reg[72]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_309
+control_unit_1/clk_gate_ldata_r_reg[73]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_312
+control_unit_1/clk_gate_ldata_r_reg[73]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_311
+control_unit_1/clk_gate_ldata_r_reg[74]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_314
+control_unit_1/clk_gate_ldata_r_reg[74]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_313
+control_unit_1/clk_gate_ldata_r_reg[75]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_316
+control_unit_1/clk_gate_ldata_r_reg[75]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_315
+control_unit_1/clk_gate_ldata_r_reg[76]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_318
+control_unit_1/clk_gate_ldata_r_reg[76]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_317
+control_unit_1/clk_gate_ldata_r_reg[77]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_320
+control_unit_1/clk_gate_ldata_r_reg[77]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_319
+control_unit_1/clk_gate_ldata_r_reg[78]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_322
+control_unit_1/clk_gate_ldata_r_reg[78]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_321
+control_unit_1/clk_gate_ldata_r_reg[79]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_0
+control_unit_1/clk_gate_ldata_r_reg[79]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_323
+control_unit_1/clk_gate_ldata_r_reg[7]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_180
+control_unit_1/clk_gate_ldata_r_reg[7]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_179
+control_unit_1/clk_gate_ldata_r_reg[8]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_182
+control_unit_1/clk_gate_ldata_r_reg[8]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_181
+control_unit_1/clk_gate_ldata_r_reg[9]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_184
+control_unit_1/clk_gate_ldata_r_reg[9]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_183
+control_unit_1/clk_gate_lhead_r_reg     3.9900     0.0    0.0000      3.9900  0.0000  SNPS_CLOCK_GATE_HIGH_control_unit_164
+control_unit_1/clk_gate_ltail_r_reg     3.9900     0.0    0.0000      3.9900  0.0000  SNPS_CLOCK_GATE_HIGH_control_unit_163
+control_unit_1/clk_gate_rdata_r_reg[0]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_4
+control_unit_1/clk_gate_rdata_r_reg[0]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_3
+control_unit_1/clk_gate_rdata_r_reg[10]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_24
+control_unit_1/clk_gate_rdata_r_reg[10]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_23
+control_unit_1/clk_gate_rdata_r_reg[11]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_26
+control_unit_1/clk_gate_rdata_r_reg[11]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_25
+control_unit_1/clk_gate_rdata_r_reg[12]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_28
+control_unit_1/clk_gate_rdata_r_reg[12]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_27
+control_unit_1/clk_gate_rdata_r_reg[13]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_30
+control_unit_1/clk_gate_rdata_r_reg[13]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_29
+control_unit_1/clk_gate_rdata_r_reg[14]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_32
+control_unit_1/clk_gate_rdata_r_reg[14]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_31
+control_unit_1/clk_gate_rdata_r_reg[15]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_34
+control_unit_1/clk_gate_rdata_r_reg[15]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_33
+control_unit_1/clk_gate_rdata_r_reg[16]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_36
+control_unit_1/clk_gate_rdata_r_reg[16]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_35
+control_unit_1/clk_gate_rdata_r_reg[17]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_38
+control_unit_1/clk_gate_rdata_r_reg[17]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_37
+control_unit_1/clk_gate_rdata_r_reg[18]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_40
+control_unit_1/clk_gate_rdata_r_reg[18]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_39
+control_unit_1/clk_gate_rdata_r_reg[19]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_42
+control_unit_1/clk_gate_rdata_r_reg[19]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_41
+control_unit_1/clk_gate_rdata_r_reg[1]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_6
+control_unit_1/clk_gate_rdata_r_reg[1]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_5
+control_unit_1/clk_gate_rdata_r_reg[20]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_44
+control_unit_1/clk_gate_rdata_r_reg[20]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_43
+control_unit_1/clk_gate_rdata_r_reg[21]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_46
+control_unit_1/clk_gate_rdata_r_reg[21]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_45
+control_unit_1/clk_gate_rdata_r_reg[22]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_48
+control_unit_1/clk_gate_rdata_r_reg[22]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_47
+control_unit_1/clk_gate_rdata_r_reg[23]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_50
+control_unit_1/clk_gate_rdata_r_reg[23]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_49
+control_unit_1/clk_gate_rdata_r_reg[24]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_52
+control_unit_1/clk_gate_rdata_r_reg[24]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_51
+control_unit_1/clk_gate_rdata_r_reg[25]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_54
+control_unit_1/clk_gate_rdata_r_reg[25]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_53
+control_unit_1/clk_gate_rdata_r_reg[26]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_56
+control_unit_1/clk_gate_rdata_r_reg[26]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_55
+control_unit_1/clk_gate_rdata_r_reg[27]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_58
+control_unit_1/clk_gate_rdata_r_reg[27]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_57
+control_unit_1/clk_gate_rdata_r_reg[28]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_60
+control_unit_1/clk_gate_rdata_r_reg[28]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_59
+control_unit_1/clk_gate_rdata_r_reg[29]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_62
+control_unit_1/clk_gate_rdata_r_reg[29]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_61
+control_unit_1/clk_gate_rdata_r_reg[2]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_8
+control_unit_1/clk_gate_rdata_r_reg[2]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_7
+control_unit_1/clk_gate_rdata_r_reg[30]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_64
+control_unit_1/clk_gate_rdata_r_reg[30]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_63
+control_unit_1/clk_gate_rdata_r_reg[31]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_66
+control_unit_1/clk_gate_rdata_r_reg[31]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_65
+control_unit_1/clk_gate_rdata_r_reg[32]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_68
+control_unit_1/clk_gate_rdata_r_reg[32]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_67
+control_unit_1/clk_gate_rdata_r_reg[33]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_70
+control_unit_1/clk_gate_rdata_r_reg[33]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_69
+control_unit_1/clk_gate_rdata_r_reg[34]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_72
+control_unit_1/clk_gate_rdata_r_reg[34]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_71
+control_unit_1/clk_gate_rdata_r_reg[35]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_74
+control_unit_1/clk_gate_rdata_r_reg[35]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_73
+control_unit_1/clk_gate_rdata_r_reg[36]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_76
+control_unit_1/clk_gate_rdata_r_reg[36]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_75
+control_unit_1/clk_gate_rdata_r_reg[37]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_78
+control_unit_1/clk_gate_rdata_r_reg[37]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_77
+control_unit_1/clk_gate_rdata_r_reg[38]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_80
+control_unit_1/clk_gate_rdata_r_reg[38]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_79
+control_unit_1/clk_gate_rdata_r_reg[39]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_82
+control_unit_1/clk_gate_rdata_r_reg[39]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_81
+control_unit_1/clk_gate_rdata_r_reg[3]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_10
+control_unit_1/clk_gate_rdata_r_reg[3]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_9
+control_unit_1/clk_gate_rdata_r_reg[40]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_84
+control_unit_1/clk_gate_rdata_r_reg[40]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_83
+control_unit_1/clk_gate_rdata_r_reg[41]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_86
+control_unit_1/clk_gate_rdata_r_reg[41]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_85
+control_unit_1/clk_gate_rdata_r_reg[42]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_88
+control_unit_1/clk_gate_rdata_r_reg[42]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_87
+control_unit_1/clk_gate_rdata_r_reg[43]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_90
+control_unit_1/clk_gate_rdata_r_reg[43]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_89
+control_unit_1/clk_gate_rdata_r_reg[44]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_92
+control_unit_1/clk_gate_rdata_r_reg[44]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_91
+control_unit_1/clk_gate_rdata_r_reg[45]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_94
+control_unit_1/clk_gate_rdata_r_reg[45]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_93
+control_unit_1/clk_gate_rdata_r_reg[46]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_96
+control_unit_1/clk_gate_rdata_r_reg[46]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_95
+control_unit_1/clk_gate_rdata_r_reg[47]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_98
+control_unit_1/clk_gate_rdata_r_reg[47]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_97
+control_unit_1/clk_gate_rdata_r_reg[48]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_100
+control_unit_1/clk_gate_rdata_r_reg[48]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_99
+control_unit_1/clk_gate_rdata_r_reg[49]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_102
+control_unit_1/clk_gate_rdata_r_reg[49]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_101
+control_unit_1/clk_gate_rdata_r_reg[4]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_12
+control_unit_1/clk_gate_rdata_r_reg[4]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_11
+control_unit_1/clk_gate_rdata_r_reg[50]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_104
+control_unit_1/clk_gate_rdata_r_reg[50]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_103
+control_unit_1/clk_gate_rdata_r_reg[51]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_106
+control_unit_1/clk_gate_rdata_r_reg[51]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_105
+control_unit_1/clk_gate_rdata_r_reg[52]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_108
+control_unit_1/clk_gate_rdata_r_reg[52]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_107
+control_unit_1/clk_gate_rdata_r_reg[53]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_110
+control_unit_1/clk_gate_rdata_r_reg[53]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_109
+control_unit_1/clk_gate_rdata_r_reg[54]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_112
+control_unit_1/clk_gate_rdata_r_reg[54]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_111
+control_unit_1/clk_gate_rdata_r_reg[55]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_114
+control_unit_1/clk_gate_rdata_r_reg[55]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_113
+control_unit_1/clk_gate_rdata_r_reg[56]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_116
+control_unit_1/clk_gate_rdata_r_reg[56]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_115
+control_unit_1/clk_gate_rdata_r_reg[57]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_118
+control_unit_1/clk_gate_rdata_r_reg[57]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_117
+control_unit_1/clk_gate_rdata_r_reg[58]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_120
+control_unit_1/clk_gate_rdata_r_reg[58]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_119
+control_unit_1/clk_gate_rdata_r_reg[59]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_122
+control_unit_1/clk_gate_rdata_r_reg[59]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_121
+control_unit_1/clk_gate_rdata_r_reg[5]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_14
+control_unit_1/clk_gate_rdata_r_reg[5]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_13
+control_unit_1/clk_gate_rdata_r_reg[60]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_124
+control_unit_1/clk_gate_rdata_r_reg[60]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_123
+control_unit_1/clk_gate_rdata_r_reg[61]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_126
+control_unit_1/clk_gate_rdata_r_reg[61]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_125
+control_unit_1/clk_gate_rdata_r_reg[62]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_128
+control_unit_1/clk_gate_rdata_r_reg[62]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_127
+control_unit_1/clk_gate_rdata_r_reg[63]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_130
+control_unit_1/clk_gate_rdata_r_reg[63]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_129
+control_unit_1/clk_gate_rdata_r_reg[64]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_132
+control_unit_1/clk_gate_rdata_r_reg[64]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_131
+control_unit_1/clk_gate_rdata_r_reg[65]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_134
+control_unit_1/clk_gate_rdata_r_reg[65]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_133
+control_unit_1/clk_gate_rdata_r_reg[66]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_136
+control_unit_1/clk_gate_rdata_r_reg[66]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_135
+control_unit_1/clk_gate_rdata_r_reg[67]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_138
+control_unit_1/clk_gate_rdata_r_reg[67]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_137
+control_unit_1/clk_gate_rdata_r_reg[68]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_140
+control_unit_1/clk_gate_rdata_r_reg[68]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_139
+control_unit_1/clk_gate_rdata_r_reg[69]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_142
+control_unit_1/clk_gate_rdata_r_reg[69]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_141
+control_unit_1/clk_gate_rdata_r_reg[6]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_16
+control_unit_1/clk_gate_rdata_r_reg[6]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_15
+control_unit_1/clk_gate_rdata_r_reg[70]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_144
+control_unit_1/clk_gate_rdata_r_reg[70]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_143
+control_unit_1/clk_gate_rdata_r_reg[71]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_146
+control_unit_1/clk_gate_rdata_r_reg[71]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_145
+control_unit_1/clk_gate_rdata_r_reg[72]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_148
+control_unit_1/clk_gate_rdata_r_reg[72]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_147
+control_unit_1/clk_gate_rdata_r_reg[73]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_150
+control_unit_1/clk_gate_rdata_r_reg[73]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_149
+control_unit_1/clk_gate_rdata_r_reg[74]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_152
+control_unit_1/clk_gate_rdata_r_reg[74]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_151
+control_unit_1/clk_gate_rdata_r_reg[75]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_154
+control_unit_1/clk_gate_rdata_r_reg[75]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_153
+control_unit_1/clk_gate_rdata_r_reg[76]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_156
+control_unit_1/clk_gate_rdata_r_reg[76]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_155
+control_unit_1/clk_gate_rdata_r_reg[77]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_158
+control_unit_1/clk_gate_rdata_r_reg[77]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_157
+control_unit_1/clk_gate_rdata_r_reg[78]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_160
+control_unit_1/clk_gate_rdata_r_reg[78]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_159
+control_unit_1/clk_gate_rdata_r_reg[79]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_162
+control_unit_1/clk_gate_rdata_r_reg[79]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_161
+control_unit_1/clk_gate_rdata_r_reg[7]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_18
+control_unit_1/clk_gate_rdata_r_reg[7]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_17
+control_unit_1/clk_gate_rdata_r_reg[8]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_20
+control_unit_1/clk_gate_rdata_r_reg[8]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_19
+control_unit_1/clk_gate_rdata_r_reg[9]     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_22
+control_unit_1/clk_gate_rdata_r_reg[9]_0     3.9900     0.0    0.0000     3.9900 0.0000 SNPS_CLOCK_GATE_HIGH_control_unit_21
+control_unit_1/clk_gate_rhead_r_reg     3.9900     0.0    0.0000      3.9900  0.0000  SNPS_CLOCK_GATE_HIGH_control_unit_2
+control_unit_1/clk_gate_rtail_r_reg     3.9900     0.0    0.0000      3.9900  0.0000  SNPS_CLOCK_GATE_HIGH_control_unit_1
+i2s_unit_1                          937.9160      2.8   191.7860    718.2000  0.0000  i2s_unit_test_1
+i2s_unit_1/clk_gate_in_reg_reg        3.9900      0.0     0.0000      3.9900  0.0000  SNPS_CLOCK_GATE_HIGH_i2s_unit_3
+i2s_unit_1/clk_gate_in_reg_reg_0      3.9900      0.0     0.0000      3.9900  0.0000  SNPS_CLOCK_GATE_HIGH_i2s_unit_2
+i2s_unit_1/clk_gate_in_reg_reg_1      3.9900      0.0     0.0000      3.9900  0.0000  SNPS_CLOCK_GATE_HIGH_i2s_unit_1
+i2s_unit_1/clk_gate_sh_reg_reg        3.9900      0.0     0.0000      3.9900  0.0000  SNPS_CLOCK_GATE_HIGH_i2s_unit_0
+i2s_unit_1/clk_gate_sh_reg_reg_0      3.9900      0.0     0.0000      3.9900  0.0000  SNPS_CLOCK_GATE_HIGH_i2s_unit_6
+i2s_unit_1/clk_gate_sh_reg_reg_1      3.9900      0.0     0.0000      3.9900  0.0000  SNPS_CLOCK_GATE_HIGH_i2s_unit_5
+i2s_unit_1/clk_gate_sh_reg_reg_2      3.9900      0.0     0.0000      3.9900  0.0000  SNPS_CLOCK_GATE_HIGH_i2s_unit_4
+--------------------------------  ----------  -------  ---------  ----------  ------  -------------------------------------
+Total                                                  4558.4421  28553.7704  0.0000
+
+
+Area of detected synthetic parts
+--------------------------------
+  No DW parts to report!
+
+Estimated area of ungrouped synthetic parts
+-------------------------------------------
+                           Estimated  Perc. of
+  Module   Implem.  Count       Area cell area
+  -------- -------  ----- ---------- ---------
+  DW01_dec apparch      4    59.5840      0.2%
+  DW01_inc apparch      1    20.2160      0.1%
+  DW_cmp   apparch      4    10.9060      0.0%
+  -------- -------  ----- ---------- ---------
+  Total:                9    90.7060      0.3%
+
+Total synthetic cell area:              90.7060  0.3%  (estimated)
+
+1

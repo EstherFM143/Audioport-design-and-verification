@@ -1,0 +1,260 @@
+Start time:  Mon May 4 03:54:11 EEST 2026
+                         Chronologic VCS (TM)
+       Version T-2022.06-SP2_Full64 -- Mon May  4 03:54:12 2026
+
+                    Copyright (c) 1991 - 2022 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'input/apb_pkg.sv'
+Parsing included file 'input/audioport.svh'.
+Back to file 'input/apb_pkg.sv'.
+CPU time: .155 seconds to compile
+                         Chronologic VCS (TM)
+       Version T-2022.06-SP2_Full64 -- Mon May  4 03:54:12 2026
+
+                    Copyright (c) 1991 - 2022 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'input/audioport_pkg.sv'
+Parsing included file 'input/audioport.svh'.
+Back to file 'input/audioport_pkg.sv'.
+CPU time: .153 seconds to compile
+                         Chronologic VCS (TM)
+       Version T-2022.06-SP2_Full64 -- Mon May  4 03:54:12 2026
+
+                    Copyright (c) 1991 - 2022 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'input/audioport_util_pkg.sv'
+Parsing included file 'input/audioport.svh'.
+Back to file 'input/audioport_util_pkg.sv'.
+CPU time: .152 seconds to compile
+                         Chronologic VCS (TM)
+       Version T-2022.06-SP2_Full64 -- Mon May  4 03:54:13 2026
+
+                    Copyright (c) 1991 - 2022 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'input/control_unit.sv'
+Parsing included file 'input/audioport.svh'.
+Back to file 'input/control_unit.sv'.
+CPU time: .154 seconds to compile
+                         Chronologic VCS (TM)
+       Version T-2022.06-SP2_Full64 -- Mon May  4 03:54:13 2026
+
+                    Copyright (c) 1991 - 2022 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'input/control_unit_svamod.sv'
+Parsing included file 'input/audioport.svh'.
+Back to file 'input/control_unit_svamod.sv'.
+Parsing included file 'input/apb_assumes.svh'.
+Back to file 'input/control_unit_svamod.sv'.
+Parsing included file 'input/control_unit_wba.svh'.
+Back to file 'input/control_unit_svamod.sv'.
+CPU time: .176 seconds to compile
+                         Chronologic VCS (TM)
+       Version T-2022.06-SP2_Full64 -- Mon May  4 03:54:13 2026
+
+                    Copyright (c) 1991 - 2022 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'input/apb_if.sv'
+Parsing included file 'input/audioport.svh'.
+Back to file 'input/apb_if.sv'.
+CPU time: .154 seconds to compile
+                         Chronologic VCS (TM)
+       Version T-2022.06-SP2_Full64 -- Mon May  4 03:54:14 2026
+
+                    Copyright (c) 1991 - 2022 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'input/irq_out_if.sv'
+Parsing included file 'input/audioport.svh'.
+Back to file 'input/irq_out_if.sv'.
+CPU time: .151 seconds to compile
+                         Chronologic VCS (TM)
+       Version T-2022.06-SP2_Full64 -- Mon May  4 03:54:14 2026
+
+                    Copyright (c) 1991 - 2022 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'input/control_unit_test.sv'
+Parsing included file 'input/audioport.svh'.
+Back to file 'input/control_unit_test.sv'.
+Parsing included file 'input/control_unit_test_tasks.svh'.
+Back to file 'input/control_unit_test.sv'.
+CPU time: .158 seconds to compile
+                         Chronologic VCS (TM)
+       Version T-2022.06-SP2_Full64 -- Mon May  4 03:54:14 2026
+
+                    Copyright (c) 1991 - 2022 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'input/control_unit_tb.sv'
+Parsing included file 'input/audioport.svh'.
+Back to file 'input/control_unit_tb.sv'.
+Parsing included file 'input/sva_bindings.svh'.
+Back to file 'input/control_unit_tb.sv'.
+CPU time: .155 seconds to compile
+
+Warning-[LCA_FEATURES_ENABLED] Usage warning
+  LCA features enabled by '-lca' argument on the command line.  For more 
+  information regarding list of LCA features please refer to Chapter "LCA 
+  features" in the VCS Release Notes
+
+Doing common elaboration 
+                         Chronologic VCS (TM)
+       Version T-2022.06-SP2_Full64 -- Mon May  4 03:54:16 2026
+
+                    Copyright (c) 1991 - 2022 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Top Level Modules:
+       control_unit_tb
+TimeScale is 1 ns / 1 ps
+
+Error-[SVATHTLHS] Temporal LHS of 'throughout' operator.
+input/control_unit_svamod.sv, 328
+  A temporal LHS is not allowed with the 'throughout' operator.
+  Expression: ($rose(tick_out) ##1 (!(PWRITE && ((PADDR == 
+  audioport_pkg::LEFT_FIFO_ADDRESS) || (PADDR == 
+  audioport_pkg::RIGHT_FIFO_ADDRESS)))) throughout (tick_o ...
+  
+  Please correct and try again.
+
+1 error
+CPU time: .324 seconds to compile
+
+ common elaboration failed
+Verdi KDB elaboration done and the database successfully generated: 0 error(s), 0 warning(s)

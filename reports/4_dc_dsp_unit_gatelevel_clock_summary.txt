@@ -1,0 +1,11 @@
+ 
+****************************************
+Report : clock timing
+        -type summary
+Design : dsp_unit
+Version: T-2022.03-SP5-1
+Date   : Mon May  4 05:07:31 2026
+****************************************
+
+Error: No clock pins of 'launching' sequential devices found. (UITE-406)
+0

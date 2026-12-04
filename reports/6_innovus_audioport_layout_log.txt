@@ -1,0 +1,1252 @@
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v21.19-s058_1, built Thu Apr 4 09:59:17 PDT 2024
+Options:	-stylus -log innovus_log_0600040526 -replay scripts/innovus_layout.tcl 
+Date:		Mon May  4 06:00:29 2026
+Host:		lehmus-cn7.oulu.fi (x86_64 w/Linux 4.18.0-553.120.1.el8_10.x86_64) (12cores*96cpus*Intel(R) Xeon(R) Gold 6126 CPU @ 2.60GHz 19712KB)
+OS:		Red Hat Enterprise Linux 8.10 (Ootpa)
+
+License:
+		[06:00:29.122257] Configured Lic search path (21.01-s002): 1720@license-tstk.oulu.fi:1750@license-tstk.oulu.fi:1730@license-tstk.oulu.fi:1710@license-tstk.oulu.fi:1716@license-tstk.oulu.fi:1704@license-tstk.oulu.fi:1700@license-tstk.oulu.fi:1765@license-tstk.oulu.fi:1740@license-tstk.oulu.fi
+
+		invs	Innovus Implementation System	21.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+
+
+Create and set the environment variable TMPDIR to /tmp/innovus_temp_289504_lehmus-cn7.oulu.fi_emtitu23_J5ACWW.
+
+Change the soft stacksize limit to 0.2%RAM (769 mbytes). Set global soft_stack_size_limit to change the value.
+
+**INFO:  MMMC transition support version v31-84 
+
+#@ Processing -files option
+@innovus 1> source scripts/innovus_layout.tcl
+#@ Begin verbose source (pre): source scripts/innovus_layout.tcl
+@file 1: #########################################################################
+@file 2: #  Block Implementation Script for Cadence Innovus
+@file 3: #  (c) 2023, University of Oulu
+@file 4: #########################################################################
+@file 5:
+@file 6: set systemTime [clock seconds]
+@file 7: puts "Script start time: [clock format $systemTime -format %H:%M:%S]"
+Script start time: 06:00:52
+@file 8:
+@file 9:
+@file 10: #################################################################
+@file 11: # Utility procedures
+@file 12: #################################################################
+@file 13:
+@file 14: proc invs_create_path_groups { } {
+    set tmp [get_clocks * -filter "is_virtual == false"]
+    set real_clocks [get_db $tmp .base_name]
+
+    reset_path_group -all
+
+    foreach clock $real_clocks {
+	set icgs  [filter_collection [all_registers] "is_integrated_clock_gating_cell == true"]
+	set reglist  [remove_from_collection [all_registers -clock $clock -edge_triggered] $icgs]
+	set inlist [all_inputs]
+	set outlist [all_outputs]
+	group_path -from $inlist  -to $reglist -name ${clock}_in2reg
+	group_path -from $reglist -to $outlist -name ${clock}_reg2out
+	group_path -from $reglist -to $reglist -name ${clock}_reg2reg
+	
+	set_path_group_options ${clock}_in2reg -effort_level high
+	set_path_group_options ${clock}_reg2out -effort_level high
+	set_path_group_options ${clock}_reg2reg -effort_level high		
+    }
+    group_path -from [all_inputs]  -to [all_outputs] -name in2out
+    set_path_group_options "in2out" -effort_level high		    
+}
+@file 36:
+@file 37: proc invs_show_clock_tree {  } {
+    select_routes -use clock -nets *CTS*
+    gui_highlight
+    gui_set_visible_nets *CTS*
+    gui_deselect -all
+}
+@file 43:
+@file 44: #################################################################
+@file 45: # Customizable variables
+@file 46: #################################################################
+@file 47:
+@file 48: set INNOVUS_PROTOTYPING_MODE             0
+@file 49: set INNOVUS_DEMO_MODE                    0
+@file 50: set INNOVUS_STANDARD_CELL_DENSITY        0.7
+@file 51: set INNOVUS_BASIC_PATHGROUPS             0
+@file 52: set INNOVUS_OPTIMIZATION_EFFORT          "standard"
+@file 53:
+@file 54: set INNOVUS_FLOORPLAN_ASPECT_RATIO       1
+@file 55: set INNOVUS_FLOORPLAN_ROW_DENSITY        0.7
+@file 56: set INNOVUS_FLOORPLAN_CORE_TO_LEFT       5.0
+@file 57: set INNOVUS_FLOORPLAN_CORE_TO_BOTTOM     5.0
+@file 58: set INNOVUS_FLOORPLAN_CORE_TO_RIGHT      5.0
+@file 59: set INNOVUS_FLOORPLAN_CORE_TO_TOP        5.0
+@file 60: set INNOVUS_RING_SPACING                 1
+@file 61: set INNOVUS_RING_WIDTH                   1
+@file 62: set INNOVUS_RING_OFFSET                  1
+@file 63: set INNOVUS_RING_LAYER_BOTTOM            "metal1"
+@file 64: set INNOVUS_RING_LAYER_LEFT              "metal2"
+@file 65: set INNOVUS_RING_LAYER_TOP               "metal1"
+@file 66: set INNOVUS_RING_LAYER_RIGHT             "metal2"
+@file 67: set INNOVUS_STRIPE_WIDTH                 0.8
+@file 68: set INNOVUS_STRIPE_X_SET_TO_SET_DISTANCE 80;
+@file 68: # Site widths
+@file 69: set INNOVUS_STRIPE_Y_SET_TO_SET_DISTANCE 10;
+@file 69: # Site heights
+@file 70: set INNOVUS_STRIPE_X_OFFSET              80;
+@file 70: # Site widths
+@file 71: set INNOVUS_STRIPE_Y_OFFSET              10;
+@file 71: # Site heights
+@file 72: set INNOVUS_STRIPE_X_SPACING             80;
+@file 72: # Site widths
+@file 73: set INNOVUS_STRIPE_Y_SPACING             10;
+@file 73: # Site heights
+@file 74: set INNOVUS_STRIPE_VERTICAL_LAYER        "metal8"
+@file 75: set INNOVUS_STRIPE_HORIZONTAL_LAYER      "metal9"
+@file 76: set INNOVUS_CTS_TOP_ROUTING_LAYER        6
+@file 77: set INNOVUS_CTS_MAX_TRANSITION_TIME      100ps
+@file 78: set INNOVUS_TOP_ROUTING_LAYER            9
+@file 79:
+@file 80: set INSERT_SCAN_CHAINS                   0
+@file 81: set RTL_POWER_ESTIMATION                 0
+@file 82:
+@file 83: #################################################################
+@file 84: # Read technology and design settings
+@file 85: #################################################################
+@file 86:
+@file 87: set EDA_TOOL        "Innovus"
+@file 88: set EDA_TOOL_TARGET "ASIC"
+@file 89:
+@file 90: source scripts/0_setup.tcl
+#@ Begin verbose source scripts/0_setup.tcl (pre)
+@file 1: ##################################################################################################
+@file 2: # Flow settings
+@file 3: ##################################################################################################
+@file 4:
+@file 5: set script_debug_enabled 0
+@file 6:
+@file 7: set TEXT_EDITOR "gedit"
+@file 8: set SHOW_REPORTS 0
+@file 9:
+@file 10: set DUT_INSTANCE_NAME "DUT_INSTANCE"
+@file 11:
+@file 12: set LAUNCH_DIR        [pwd]
+@file 13: set ::env(LAUNCH_DIR) [pwd]
+@file 14: set DESIGN_DIR        [pwd]
+@file 15: set INPUT_DIR         "input"
+@file 16: set RESULTS_DIR       "results"
+@file 17: if { [file exists $RESULTS_DIR ] == 0 } {...}
+@file 20: set REPORTS_DIR       "reports"
+@file 21: if { [file exists $REPORTS_DIR ] == 0 } {...}
+@file 24: set OUTPUT_DIR        "output"
+@file 25: if { [file exists $OUTPUT_DIR ] == 0 } {...}
+@file 28:
+@file 29: if { [info exists INTERACTIVE ] == 0} {
+@file 30: set INTERACTIVE 1
+@file 31: }
+@file 32:
+@file 33: if {[catch {fconfigure stdin -mode}]} {...}
+@file 36:
+@file 37: # Override with environment variable so that shell scripts can run be use in batch mode
+@file 38:
+@file 39: if {0} {...}
+@file 46:
+@file 47: ##################################################################################################
+@file 48: # Design Settings
+@file 49: ##################################################################################################
+@file 50:
+@file 51: set DESIGN_FILES    {}
+@file 52: set RTL_FILES       {}
+@file 53: set SVA_FILES       {}
+@file 54: set TESTBENCH_FILES {}
+@file 55:
+@file 56: source ${INPUT_DIR}/0_setup_design.tcl
+#@ Begin verbose source input/0_setup_design.tcl (pre)
+@file 1: ###################################################################
+@file 2: # 1. Project Paraemeters
+@file 3: ###################################################################
+@file 4:
+@file 5: set STUDENT_NUMBER    "2315847"
+@file 6: set CLK_PERIOD        17
+@file 7: set MCLK_PERIOD       54.2
+@file 8: set FILTER_TAPS       57
+@file 9: set AUDIO_FIFO_SIZE   80
+@file 10:
+@file 11: ###################################################################
+@file 12: # 2. Top-module selection (uncomment only one!)
+@file 13: ###################################################################
+@file 14:
+@file 15: #set DESIGN_NAME "tlm_audioport"
+@file 16: set DESIGN_NAME "audioport"
+@file 17: #set DESIGN_NAME "control_unit"
+@file 18: #set DESIGN_NAME "i2s_unit"
+@file 19: #set DESIGN_NAME "cdc_unit"
+@file 20: #set DESIGN_NAME "dsp_unit"
+@file 21:
+@file 22: ###################################################################
+@file 23: # 3. Read module-specific setup
+@file 24: ###################################################################
+@file 25:
+@file 26: if {0} {...}
+@file 29:
+@file 30: source input/0_setup_${DESIGN_NAME}.tcl
+#@ Begin verbose source input/0_setup_audioport.tcl (pre)
+@file 1: ####################################################################################
+@file 2: #UVM test selection
+@file 3: ####################################################################################
+@file 4:
+@file 5: #set UVM_TESTNAME             "apb_test"
+@file 6: #set UVM_TESTNAME             "control_unit_uvm_test"
+@file 7: set UVM_TESTNAME             "audioport_uvm_test"
+@file 8: #set UVM_TESTNAME             "my_uvm_test"
+@file 9:
+@file 10: ####################################################################################
+@file 11: # audioport Design Files
+@file 12: ####################################################################################
+@file 13:
+@file 14: set DESIGN_NAME       "audioport"
+@file 15:
+@file 16: set DESIGN_SUBMODULES { "control_unit" "dsp_unit" "cdc_unit" "i2s_unit" }
+@file 17:
+@file 18: set DESIGN_FILES     {  "input/apb_pkg.sv" \
+		       "input/audioport_pkg.sv" \
+		       "input/audioport_util_pkg.sv" \
+		     }
+@file 22:
+@file 23: set RTL_FILES        { "input/control_unit.sv" \
+		       "results/dsp_unit_hls_rtl.v" \
+		       "input/dsp_unit.sv" \
+		       "input/cdc_unit.sv" \
+		       "input/i2s_unit.vhd" \
+		       "results/audioport_hls_rtl.v" \			   
+		       "input/audioport.sv" \
+		    }
+@file 31: set SVA_FILES       {  "input/control_unit_svamod.sv" \
+		       "input/dsp_unit_svamod.sv" \
+		       "input/cdc_unit_svamod.sv" \
+		       "input/i2s_unit_svamod.sv"  \
+		       "input/audioport_svamod.sv"  \
+		    }
+@file 37:
+@file 38: if { [info exists UVM_TESTNAME] } {
+@file 39: set TESTBENCH_FILES {  "input/apb_if.sv"  "input/irq_out_if.sv"  "input/i2s_if.sv"  "input/uvm/apb_env_pkg.sv"  "input/uvm/control_unit_env_pkg.sv"  "input/uvm/audioport_env_pkg.sv"  "input/uvm/audioport_uvm_tests_pkg.sv"  "input/audioport_tb.sv"  }
+@file 40: }
+@file 58:
+@file 59: set RTL_LANGUAGE "SystemVerilog"
+@file 60:
+@file 61: #####################################################################################
+@file 62: # SystemC code settings for reference model simulation
+@file 63: #####################################################################################
+@file 64:
+@file 65: set SYSTEMC_SOURCE_FILES  { \
+				"input/control_unit.cpp" \
+				"input/dsp_unit.cpp" \
+				"input/cdc_testmux.cpp" \
+				"input/cdc_reset_sync.cpp" \
+				"input/cdc_2ff_sync.cpp" \								
+				"input/cdc_pulse_sync.cpp" \				
+				"input/cdc_handshake.cpp" \				
+				"input/cdc_unit.cpp" \
+				"input/i2s_unit.cpp" \			
+				"input/audioport.cpp" \
+			    }
+@file 77:
+@file 78: set SYSTEMC_HEADER_FILES    { \
+				  "input/control_unit.h" \
+				  "input/dsp_unit.h" \
+				  "input/cdc_testmux.h" \
+				  "input/cdc_reset_sync.h" \
+				  "input/cdc_2ff_sync.h" \								
+                                  "input/cdc_pulse_sync.h" \				
+                                  "input/cdc_handshake.h" \				
+				  "input/cdc_unit.h" \
+				  "input/i2s_unit.h" \
+				  "input/audioport.h" \
+			      }
+@file 90:
+@file 91: set SYSTEMC_TESTBENCH_FILES { \
+				  "input/audioport_tb.cpp" \
+				  "input/audioport_top.cpp" \
+				  "input/audioport_sc_main.cpp" \
+			      }
+@file 96:
+@file 97: set SYSTEMC_MODULES         { control_unit dsp_unit cdc_testmux cdc_reset_sync cdc_2ff_sync cdc_pulse_sync cdc_handshake cdc_unit i2s_unit }
+@file 98:
+@file 99:
+@file 100: #####################################################################################
+@file 101: # Timing Constraints
+@file 102: #####################################################################################
+@file 103:
+@file 104: set SDC_FILE              input/${DESIGN_NAME}.sdc
+@file 105: set CLOCK_NAMES           {"clk" "mclk"}
+@file 106: set CLOCK_PERIODS         [list $CLK_PERIOD $MCLK_PERIOD]
+@file 107: set CLOCK_UNCERTAINTIES   { 0.0     0.0}
+@file 108: set CLOCK_LATENCIES       { 0.0     0.0}
+@file 109: set INPUT_DELAYS          {   0       0}
+@file 110: set OUTPUT_DELAYS         {   0       0}
+@file 111: set OUTPUT_LOAD           0.01
+@file 112: set RESET_NAMES           { "rst_n"  "muxrst_n" }
+@file 113: set RESET_LEVELS          {  0       0}
+@file 114: set RESET_STYLES          {  "async"  "async" }
+@file 115: set CLOCK_DOMAIN_PORTS    { { PSEL PENABLE PWRITE PADDR PWDATA PRDATA PREADY PSLVERR \
+			      irq_out scan_en_in test_mode_in rst_n } \
+			  {  ws_out sck_out sdo_out } }
+@file 118:
+@file 119: #####################################################################################
+@file 120: # Settings for mixed-language simulation (SystemC instantiated from SystemVerilog)
+@file 121: #####################################################################################
+@file 122:
+@file 123: set MIXEDLANG_SIMULATION_TIME   "-all"
+@file 124:
+@file 125: #####################################################################################
+@file 126: # Settings for SystemC simulation
+@file 127: #####################################################################################
+@file 128:
+@file 129: set SC_EXE_ARGS               "-run systemc -output results"
+@file 130: set SYSTEMC_SIMULATION_TIME   "-all"
+@file 131: set VSIM_SYSTEMC_OPTIONS      "-sc_arg \"-run\" -sc_arg \"vsim_systemc\" -sc_arg \"-output\" -sc_arg \"results\" "
+@file 132: set VSIM_SCRTL_OPTIONS        "-t 1ps -sc_arg \"-run\" -sc_arg \"vsim_rtl\" -sc_arg \"-output\" -sc_arg \"results\""
+@file 133:
+@file 134: #####################################################################################
+@file 135: # Settings for RTL simulation
+@file 136: #####################################################################################
+@file 137:
+@file 138: # Simulation run times (set to  "-all" to run all)
+@file 139: set RTL_SIMULATION_TIME         "-all"
+@file 140:
+@file 141: if { [info exists UVM_TESTNAME] } {
+@file 142: set VSIM_RTL_WAVES             "input/3_vsim_audioport_rtl_simulation_waves.tcl"
+@file 143: set VSIM_MIXEDLANG_WAVES       "input/3_vsim_audioport_rtl_simulation_waves.tcl"
+@file 144:
+@file 145: if { $UVM_TESTNAME == "apb_test" } {...}
+@file 150: if { $UVM_TESTNAME == "control_unit_uvm_test" } {...}
+@file 154: if { $UVM_TESTNAME == "audioport_uvm_test" } {
+@file 155: set VLOG_RTL_OPTIONS " +define+apb_test_classes +define+control_unit_uvm_test_classes +define+audioport_uvm_test_classes"
+@file 156: set VCS_VLOG_RTL_OPTIONS " +define+apb_test_classes"
+@file 157: }
+@file 158: if { $UVM_TESTNAME == "my_uvm_test" } {...}
+@file 162:
+@file 163: if { [info exists VLOG_RTL_OPTIONS] } {
+@file 164: set VLOG_MIXEDLANG_OPTIONS $VLOG_RTL_OPTIONS
+@file 165: set VLOG_GATELEVEL_OPTIONS $VLOG_RTL_OPTIONS
+@file 166: set VLOG_POSTLAYOUT_OPTIONS $VLOG_RTL_OPTIONS	
+@file 167: }
+@file 168:
+@file 169: }
+@file 173:
+@file 174:
+@file 175: # Coverage Testplan Generation Settings
+@file 176: set XML2UCDB_OPTIONS ""
+@file 177:
+@file 178: #####################################################################################
+@file 179: # Settings for static verification scripts
+@file 180: #####################################################################################
+@file 181:
+@file 182: # Initialization file for Questa Formal
+@file 183: set QUESTA_INIT_FILE "input/rst.questa_init"
+@file 184:
+@file 185: # Questa Formal coverage enable and max runtime
+@file 186: set QFORMAL_COVERAGE 1
+@file 187: set QFORMAL_TIMEOUT  48h
+@file 188:
+@file 189: # Directives file for Questa (CDC)
+@file 190: set QUESTA_DIRECTIVES "input/audioport.questa_dir.tcl"
+@file 191:
+@file 192: # Enable metastability injection in Questa CDC
+@file 193: set QCDC_RUN_CDCFX 1
+@file 194:
+@file 195: # Enable reconvergence analysis in Questa CDC
+@file 196: set QCDC_RECONVERGENCE 1
+@file 197:
+@file 198: # Questa Autocheck disabled modules
+@file 199: set QAUTOCHECK_DISABLE_MODULES { "dsp_unit_rtl" }
+@file 200:
+@file 201: # Questa Lint disabled modules
+@file 202: set QLINT_IP_MODULES { "dsp_unit_rtl" }
+@file 203:
+@file 204: # Jasper Connectivity Check (clocks cannot be inferred on Week 1)
+@file 205: set JASPER_INFER_CLOCKS 0
+@file 206:
+@file 207: #####################################################################################
+@file 208: # Logic Synthesis Settings
+@file 209: #####################################################################################
+@file 210:
+@file 211: # General constraints
+@file 212: set SYNTHESIS_CONSTRAINTS_FILE    "input/audioport.syn_constraints.tcl"
+@file 213:
+@file 214: # Enable clock gating
+@file 215: set GATE_CLOCK             1
+@file 216: set CLOCK_GATE_MAX_FANOUT  16 
+@file 217:
+@file 218: # Scan chain settings
+@file 219: set INSERT_SCAN_CHAINS     1
+@file 220: set DFT_SETUP_FILE         "input/audioport.dft_setup.tcl"
+@file 221: set DFT_AUTOFIX_SCRIPT     "input/audioport.dft_autofix.tcl"
+@file 222:
+@file 223: #####################################################################################
+@file 224: # Formality RTL-vs-gates Logic Equivalence Check Settings
+@file 225: #####################################################################################
+@file 226:
+@file 227: set FORMALITY_GLEC_SETUP_FILE "input/audioport.glec_setup.tcl"
+@file 228: set FORMALITY_TIMEOUT_LIMIT "02:00:00"
+@file 229:
+@file 230: #####################################################################################
+@file 231: # Settings for Gate-Level simulation
+@file 232: #####################################################################################
+@file 233:
+@file 234: # Run a short simulation
+@file 235: set GATELEVEL_SIMULATION_TIME   "1us"
+@file 236:
+@file 237: # Disable all timing checks
+@file 238: set VSIM_GATELEVEL_OPTIONS      "+notimingchecks"
+@file 239:
+@file 240: # Disable checks for synchronizers
+@file 241: # set VSIM_DISABLE_TIMINGCHECKS {  "*sff1*" }
+@file 242:
+@file 243: #####################################################################################
+@file 244: # Design-fo-Test and ATPG Configuration
+@file 245: #####################################################################################
+@file 246:
+@file 247: # Use post-layout netlist
+@file 248: set POSTLAYOUT_ATPG        0
+@file 249:
+@file 250: # Tetramax run-time limit
+@file 251: set TMAX_ABORT_LIMIT       100000
+@file 252:
+@file 253: # Continue with previous patters?
+@file 254: set TMAX_CONTINUE_ATPG     0
+@file 255:
+@file 256: # Set ignored rules list
+@file 257: set TMAX_IGNORE_RULES { N21 N33 }
+@file 258:
+@file 259: # Simulation in TestMax testbench
+@file 260: set VSIM_TMAXSIM_LOAD_SDF   1
+@file 261: #set VSIM_TMAXSIM_OPTIONS   "+notimingchecks -suppress 16107"
+@file 262: set TMAXSIM_SIMULATION_TIME  "-all"
+@file 263:
+@file 264: #####################################################################################
+@file 265: # Layout Design Settings
+@file 266: #####################################################################################
+@file 267:
+@file 268: # Suspend after every major phase
+@file 269: set INNOVUS_DEMO_MODE      1
+@file 270:
+@file 271: # Run faster with bad results
+@file 272: set INNOVUS_PROTOTYPING_MODE      0
+@file 273:
+@file 274: # Cell density: make it smaller to improve routability
+@file 275: set INNOVUS_STANDARD_CELL_DENSITY 0.7
+@file 276:
+@file 277: # Innovus effort setting: express, standard or extreme
+@file 278: set INNOVUS_OPTIMIZATION_EFFORT "standard"
+@file 279:
+@file 280: set INNOVUS_CPUS 4
+@file 281:
+@file 282: #####################################################################################
+@file 283: # Formality Post-Layout Logic Equivalence Check Settings
+@file 284: #####################################################################################
+@file 285:
+@file 286: set FORMALITY_PLEC_SETUP_FILE "input/audioport.glec_setup.tcl"
+@file 287:
+@file 288: #####################################################################################
+@file 289: # Static Timing Analysis Settings
+@file 290: #####################################################################################
+@file 291:
+@file 292: # set STA_SDC_FILE $SDC_FILE
+@file 293:
+@file 294: #####################################################################################
+@file 295: # Postlayout Simulation Settings
+@file 296: #####################################################################################
+@file 297:
+@file 298: # Disable all timing checks
+@file 299: #set VSIM_POSTLAYOUT_OPTIONS      "+notimingchecks"
+@file 300:
+@file 301: set VCD_SNAPSHOT_START_TIME     0us  ;
+@file 301: # VCD dump start time
+@file 302: set VCD_SNAPSHOT_LENGTH         10us ;
+@file 302: # VCD dump length
+@file 303: set POSTLAYOUT_SIMULATION_TIME  10us ;
+@file 303: # PL simulation time (should be at least START+LENGTH)
+@file 304:
+@file 305: #####################################################################################
+@file 306: # Power Estimation Settings
+@file 307: #####################################################################################
+@file 308:
+@file 309: # Select power waveforms to display
+@file 310: set WV_WAVEFORMS { "audioport" "dsp_unit_1" "control_unit_1" "i2s_unit_1" "cdc_unit_1" }
+@file 311:
+@file 312:
+#@ End verbose source input/0_setup_audioport.tcl
+@file 31:
+@file 32: ###################################################################
+@file 33: # 4. UVM test name override with env variable (e.g. from Makefile)
+@file 34: ###################################################################
+@file 35:
+@file 36: if {0} {...}
+@file 39:
+@file 40: # Set UVM_TESTBENCH flag of a test name hae been specified
+@file 41: if {1} {
+@file 42: set UVM_TESTBENCH 1
+@file 43: }
+@file 46:
+@file 47: ###################################################################
+@file 48: # 5. Common settings for compilation scripts
+@file 49: ###################################################################
+@file 50:
+@file 51: # QuestaSim Verilog compiler settings
+@file 52: if {1} {
+@file 53: set VLOG_RTL_OPTIONS [concat $VLOG_RTL_OPTIONS " -suppress 13314 -suppress 13233 +define+RTL_SIM" ]
+@file 54: }
+@file 57:
+@file 58: # QuestaSim VHDL compiler settings
+@file 59: set VCOM_RTL_OPTIONS "-2008"
+@file 60:
+@file 61: # QuestaSim Verilog compiler settings Verilog DUT in SystemC TB
+@file 62: if {0} {...
+@file 64: } else {
+@file 65: set VLOG_SYSTEMC_OPTIONS " -suppress 13314 -suppress 13233 +define+RTL_SIM "
+@file 66: }
+@file 67:
+@file 68: # QuestaSim Verilog compiler settings SystemC DUT in Verilog TB simulation 
+@file 69: if {1} {
+@file 70: set VLOG_MIXEDLANG_OPTIONS [concat $VLOG_MIXEDLANG_OPTIONS " -suppress 13314 -suppress 13233 +define+RTL_SIM +define+SYSTEMC_DUT" ]
+@file 71: }
+@file 74:
+@file 75: # QuestaSim Verilog compiler settings for gate-level simulation
+@file 76: if {1} {
+@file 77: set VLOG_GATELEVEL_OPTIONS [concat $VLOG_GATELEVEL_OPTIONS " +nowarn3448 -suppress 13314 -suppress 13233 +define+GATELEVEL_SIM " ]
+@file 78: }
+@file 81:
+@file 82: # QuestaSim Verilog compiler settings for postlayout-level simulation
+@file 83: if {1} {
+@file 84: set VLOG_POSTLAYOUT_OPTIONS [concat $VLOG_POSTLAYOUT_OPTIONS " +nowarn3448 +nowarn3438 +nowarnTSCALE -suppress 13314 -suppress 13233 +define+POSTLAYOUT_SIM " ]
+@file 85: }
+@file 88:
+@file 89: # QuestaSim settings for gate-level simulation
+@file 90: if {1} {
+@file 91: set VSIM_GATELEVEL_OPTIONS [concat $VSIM_GATELEVEL_OPTIONS " +nowarn3448 +nowarn8756 " ]
+@file 92: }
+@file 95:
+@file 96: # QuestaSim settings for postlayout-level simulation
+@file 97: if {0} {...
+@file 99: } else {
+@file 100: set VSIM_POSTLAYOUT_OPTIONS " +nowarn3448 +nowarn3438 +nowarn8756 +nowarnTSCALE "
+@file 101: }
+@file 102:
+@file 103: # VCS Verilog compiler settings for RTL simulation
+@file 104: if {1} {
+@file 105: set VCS_VLOG_RTL_OPTIONS [concat $VCS_VLOG_RTL_OPTIONS " +incdir+input +incdir+input/uvm +define+RTL_SIM " ]
+@file 106: }
+@file 109:
+@file 110: # VCS simulator settings for RTL simulation
+@file 111: if {0} {...
+@file 113: } else {
+@file 114: set VCS_RTL_OPTIONS " -timescale=1ns/1ps"
+@file 115: }
+@file 116:
+@file 117: set XCELIUM_VLOG_RTL_OPTIONS       " -incdir input -incdir input/uvm -DEFINE RTL_SIM "
+@file 118: set XCELIUM_VLOG_MIXEDLANG_OPTIONS " -incdir input -incdir input/uvm -DEFINE RTL_SIM -DEFINE SYSTEMC_DUT " 
+@file 119:
+@file 120: ###################################################################
+@file 121: # 6. Assertion module bindings for the whole project
+@file 122: ###################################################################
+@file 123:
+@file 124: set SVA_BIND_FILE "input/sva_bindings.svh"
+@file 125:
+@file 126:
+@file 127: ###################################################################
+@file 128: # 7. Enable SAIF activity data recording
+@file 129: ###################################################################
+@file 130:
+@file 131: set RTL_POWER_ESTIMATION      1
+@file 132:
+@file 133: ###################################################################
+@file 134: # 8. Misc. QuestaSim settings
+@file 135: ###################################################################
+@file 136:
+@file 137: # Enable/disable schematic generator
+@file 138: set VSIM_SCHEMATIC 0
+@file 139:
+@file 140: # XML testplan file location
+@file 141: if { [file exists input/${DESIGN_NAME}_testplan.xml ] == 1} {
+@file 142: set VSIM_TESTPLAN input/${DESIGN_NAME}_testplan.xml
+@file 143: }
+@file 144:
+@file 145: # Testplan generation parameters
+@file 146: if { [info exists XML2UCDB_OPTIONS] == 0 || $XML2UCDB_OPTIONS == "" } {
+@file 147: set XML2UCDB_OPTIONS "-GDESIGN_NAME=${DESIGN_NAME} -GSIM_PREFIX=/${DESIGN_NAME}_tb/DUT_INSTANCE -GFORMAL_PREFIX=/${DESIGN_NAME}"
+@file 148: }
+@file 149:
+@file 150: ###################################################################
+@file 151: # 9. Misc. synthesis settings
+@file 152: ###################################################################
+@file 153:
+@file 154: # Disable SDC file if it does not exits
+@file 155: if { [info exists SDC_FILE ] } {
+@file 156: if { [file exists $SDC_FILE ] == 0} {...}
+@file 159: }
+@file 160:
+@file 161: # Some Design Compiler settings
+@file 162: set DC_SUPPRESS_MESSAGES { "UID-401" "UID-348" "TEST-130" "TIM-104" "TIM-134" "TIM-179" "VER-26" "VO-4" "VHD-4"}
+@file 163:
+@file 164: ###################################################################
+@file 165: # 10. Misc. formal verification settings
+@file 166: ###################################################################
+@file 167:
+@file 168: # Filters for selecting assertions to report in Questa Formal
+@file 169: if { [info exists QFORMAL_BB_PROPERTIES] == 0 || $QFORMAL_BB_PROPERTIES == "" } {
+@file 170: set QFORMAL_BB_PROPERTIES "CHECKER_MODULE.af_*"
+@file 171: }
+@file 172: if { [info exists QFORMAL_WB_PROPERTIES] == 0 || $QFORMAL_WB_PROPERTIES == "" } {
+@file 173: set QFORMAL_WB_PROPERTIES "CHECKER_MODULE.ar_*"
+@file 174: }
+@file 175:
+@file 176: set QAUTOCHECK_DISABLE_CHECKS { CASE_DEFAULT }
+@file 177:
+@file 178: # Make Jasper FV to run longer
+@file 179: set JASPER_TRACE_LENGTH 3000
+@file 180:
+@file 181:
+@file 182: ###################################################################
+@file 183: # 11. Select SDF backannotation delay types (MIN, TYP, MAX)
+@file 184: ###################################################################
+@file 185:
+@file 186: set GATELEVEL_SDF  MAX
+@file 187: set POSTLAYOUT_SDF MAX
+@file 188:
+@file 189: #############################################################
+@file 190: # 12. Select technology setup file			     
+@file 191: #     scripts/0_setup_${TARGET_TECHNOLOGY}.tcl		     
+@file 192: #     to be loaded					     
+@file 193: #############################################################
+@file 194: 							     
+@file 195: set TARGET_TECHNOLOGY "DT3"
+#@ End verbose source input/0_setup_design.tcl
+@file 57:
+@file 58: if { [info exists TESTBENCH_NAME] == 0 } {
+@file 59: set TESTBENCH_NAME ${DESIGN_NAME}_tb
+@file 60: }
+@file 61:
+@file 62: ##################################################################################################
+@file 63: # Technology specific settings
+@file 64: ##################################################################################################
+@file 65:
+@file 66: if { [info exists TARGET_TECHNOLOGY ] == 0} {...}
+@file 78:
+@file 79:
+@file 80: if {0} {...}
+@file 83:
+@file 84: set setup_file scripts/0_setup_${TARGET_TECHNOLOGY}.tcl
+@file 85: if {1} {
+@file 86: source $setup_file
+#@ Begin verbose source scripts/0_setup_DT3.tcl (pre)
+@file 1: set REF_LIB_PATH       "$env(DT3_HOME)/lib"
+@file 2:
+@file 3: ##################################################################################################
+@file 4: # General technology settings
+@file 5: ##################################################################################################
+@file 6:
+@file 7: set LIBRARY_DRIVING_CELL_NAME "INV_X1"
+@file 8: set LIBRARY_DRIVING_PIN_NAME  "ZN"
+@file 9: set LIBRARY_POWER_NET_NAMES   "VDD VSS"
+@file 10: set LIBRARY_POWER_PIN_NAMES   "VDD VSS"
+@file 11: set LIBRARY_POWER_NET_NAME    "VDD"
+@file 12: set LIBRARY_GROUND_NET_NAME   "VSS"
+@file 13: set LIBRARY_POWER_PIN_NAME    "VDD"
+@file 14: set LIBRARY_GROUND_PIN_NAME   "VSS"
+@file 15: set LIBRARY_SITE_WIDTH        0.19
+@file 16: set LIBRARY_SITE_HEIGHT       1.4
+@file 17: set LIBRARY_ROUTE_GRID        0.0050
+@file 18:
+@file 19: set VERILOG_LIBRARY_SRC      "${REF_LIB_PATH}/verilog/NangateOpenCellLibrary.v"
+@file 20:
+@file 21: ##################################################################################################
+@file 22: # EDA Tool Settings
+@file 23: ##################################################################################################
+@file 24:
+@file 25: # Settings for Design Compiler, Formality, Primetime and Tetramax
+@file 26: set DC_ALIB_PATH            "${REF_LIB_PATH}/logic_lib/alib"
+@file 27: set DC_LIBRARY_PATH         "${REF_LIB_PATH}/logic_lib"
+@file 28: set DC_TARGET_LIBRARY_FILE  "NangateOpenCellLibrary_typical.db"
+@file 29: set DC_SYMBOL_LIBRARY_FILE  ""
+@file 30: set DC_TARGET_LIBRARY       "NangateOpenCellLibrary"
+@file 31: set DC_OPERATING_CONDITIONS "typical"
+@file 32: set TETRAMAX_LIBRARIES      "${REF_LIB_PATH}/verilog/NangateOpenCellLibrary_tmax.v"
+@file 33:
+@file 34: # Settings for RTL Compiler
+@file 35:
+@file 36: set RC_LIBRARY_PATH         "${REF_LIB_PATH}/logic_lib"
+@file 37: set RC_TARGET_LIBRARY_FILE "NangateOpenCellLibrary_typical.lib"
+@file 38:
+@file 39: # Settings for Genus
+@file 40:
+@file 41: set GENUS_LIBRARY_PATH        "${REF_LIB_PATH}/logic_lib"
+@file 42: set GENUS_TARGET_LIBRARY_FILE "NangateOpenCellLibrary_typical.lib"
+@file 43:
+@file 44: # Settings for Stratus
+@file 45:
+@file 46: set STRATUS_TECHLIB        "${RC_LIBRARY_PATH}/${RC_TARGET_LIBRARY_FILE}"
+@file 47: set STRATUS_LS_TECHLIB_RC "${RC_LIBRARY_PATH}/${RC_TARGET_LIBRARY_FILE}"
+@file 48: set STRATUS_LS_TECHLIB_DC "${REF_LIB_PATH}/logic_lib/NangateOpenCellLibrary_typical.db"
+@file 49:
+@file 50: # Settings for CATAPULT
+@file 51:
+@file 52: set CATAPULT_LIBPATHS "${REF_LIB_PATH}/catapult"
+@file 53: #set CATAPULT_LIBPATHS "/research/cas/public/nangate_pdk/NANGate_45nm/Catapult"
+@file 54: set CATAPULT_TECHLIBS "NangateOpenCellLibrary_dc"
+@file 55:
+@file 56: # Settings for Innovus
+@file 57:
+@file 58: set INNOVUS_MMMC_MAX_LIBRARY_SET         "${REF_LIB_PATH}/logic_lib/NangateOpenCellLibrary_typical.lib"
+@file 59: set INNOVUS_MMMC_MIN_LIBRARY_SET         "${REF_LIB_PATH}/logic_lib/NangateOpenCellLibrary_typical.lib"
+@file 60: set INNOVUS_MMMC_MAX_LIBRARY_SET_NAME    "MAX_LIBS"
+@file 61: set INNOVUS_MMMC_MIN_LIBRARY_SET_NAME    "MIN_LIBS"
+@file 62: set INNOVUS_MMMC_BEST_CAPTABLE           "${REF_LIB_PATH}/tech/NCSU_FreePDK_45nm.capTbl"
+@file 63: set INNOVUS_MMMC_WORST_CAPTABLE          "${REF_LIB_PATH}/tech/NCSU_FreePDK_45nm.capTbl"
+@file 64: set INNOVUS_MMMC_BEST_RC_CORNER_NAME     "BEST_RC_CORNER"
+@file 65: set INNOVUS_MMMC_WORST_RC_CORNER_NAME    "WORST_RC_CORNER"
+@file 66: set INNOVUS_MMMC_BEST_DELAY_CORNER_NAME  "BEST_DELAY_CORNER"
+@file 67: set INNOVUS_MMMC_WORST_DELAY_CORNER_NAME "WORST_DELAY_CORNER"
+@file 68: set INNOVUS_MMMC_CONSTRAINT_MODE_NAME    "CONSTRAINTS_FROM_SYNTHESIS"
+@file 69: set INNOVUS_MMMC_SLOW_ANALYSIS_VIEW_NAME "SLOW_VIEW"
+@file 70: set INNOVUS_MMMC_FAST_ANALYSIS_VIEW_NAME "FAST_VIEW"
+@file 71: set INNOVUS_LEF_FILES                    "${REF_LIB_PATH}/stdcell_lib/NangateOpenCellLibrary.lef"
+@file 72: set INNOVUS_DESIGN_PROCESS_NODE          45
+@file 73: set INNOVUS_PRECAP_NAME FILLCELL_X1
+@file 74: set INNOVUS_POSTCAP_NAME FILLCELL_X1
+@file 75: set INNOVUS_FILLER_LIST                  { FILLCELL_X1 FILLCELL_X2 FILLCELL_X4 FILLCELL_X8 FILLCELL_X16 FILLCELL_X32 }
+@file 76: set INNOVUS_CLOCK_BUFFER_LIST            "CLKBUF_X1 CLKBUF_X2 CLKBUF_X3"
+@file 77: set INNOVUS_CLOCK_GATE_LIST              "CLKGATETST_X1 CLKGATETST_X2 CLKGATETST_X4 CLKGATETST_X8 CLKGATE_X1 CLKGATE_X2 CLKGATE_X4 CLKGATE_X8"
+@file 78:
+@file 79:
+@file 80:
+@file 81:
+@file 82:
+@file 83:
+#@ End verbose source scripts/0_setup_DT3.tcl
+@file 87: }
+@file 91:
+@file 92:
+@file 93:
+@file 94:
+@file 95: set tmp_list { }
+@file 96: if { [info exists DESIGN_FILES ] } {
+@file 97: foreach filename ${DESIGN_FILES} {
+	if { [file exists $filename ] == 1 } {
+	    lappend tmp_list ${filename}
+	} else {
+	    if { $script_debug_enabled } {
+		puts "File ${filename} not found"
+		return
+	    }
+	}
+    }
+@file 107: }
+@file 108:
+@file 109: set DESIGN_FILES $tmp_list
+@file 110:
+@file 111:
+@file 112: set tmp_list { }
+@file 113: if { [info exists RTL_FILES ] } {
+@file 114: foreach filename ${RTL_FILES} {
+	if { [file exists $filename ] == 1 } {
+	    lappend tmp_list ${filename}
+	} else {
+	    if { $script_debug_enabled } {
+		puts "File ${filename} not found"
+		return
+	    }
+	}
+    }
+@file 124: }
+@file 125:
+@file 126: set RTL_FILES $tmp_list
+@file 127:
+@file 128:
+@file 129: set tmp_list { }
+@file 130: if { [info exists SVA_FILES ] } {
+@file 131: foreach filename ${SVA_FILES} {
+	if { [file exists $filename ] == 1 } {
+	    lappend tmp_list ${filename}
+	} else {
+	    if { $script_debug_enabled } {
+		puts "File ${filename} not found"
+		return
+	    }
+	}
+    }
+@file 141: }
+@file 142:
+@file 143: set SVA_FILES $tmp_list
+@file 144:
+@file 145:
+@file 146: set tmp_list { }
+@file 147: if { [info exists TESTBENCH_FILES ] } {
+@file 148: foreach filename ${TESTBENCH_FILES} {
+	if { [file exists $filename ] == 1 } {
+	    lappend tmp_list ${filename}
+	} else {
+	}
+    }
+@file 154: }
+@file 155: set TESTBENCH_FILES $tmp_list
+@file 156:
+@file 157: set tmp_list { }
+@file 158: if { [info exists SYSTEMC_SOURCE_FILES ] } {
+@file 159: foreach filename ${SYSTEMC_SOURCE_FILES} {
+	if { [file exists $filename ] == 1 } {
+	    lappend tmp_list ${filename}
+	}
+    }
+@file 164: }
+@file 165: set SYSTEMC_SOURCE_FILES $tmp_list
+@file 166:
+@file 167: set tmp_list { }
+@file 168: if { [info exists SYSTEMC_HEADER_FILES ] } {
+@file 169: foreach filename ${SYSTEMC_HEADER_FILES} {
+	if { [file exists $filename ] == 1 } {
+	    lappend tmp_list ${filename}
+	}
+    }
+@file 174: }
+@file 175: set SYSTEMC_HEADER_FILES $tmp_list
+@file 176:
+@file 177: set tmp_list { }
+@file 178: if { [info exists SYSTEMC_TESTBENCH_FILES ] } {
+@file 179: foreach filename ${SYSTEMC_TESTBENCH_FILES} {
+	if { [file exists $filename ] == 1 } {
+	    lappend tmp_list ${filename}
+	}
+    }
+@file 184: }
+@file 185: set SYSTEMC_TESTBENCH_FILES $tmp_list
+@file 186:
+@file 187:
+@file 188: set chan [open ${OUTPUT_DIR}/last_design_name w]
+@file 189: puts $chan $DESIGN_NAME
+@file 190: close $chan
+@file 191:
+#@ End verbose source scripts/0_setup.tcl
+@file 91:
+@file 92: #################################################################
+@file 93: # Read standard cell libraries
+@file 94: #################################################################
+@file 95:
+@@file 96: read_physical -lef $INNOVUS_LEF_FILES
+
+Loading LEF file /research/cas/public/DT3_2026/lib/stdcell_lib/NangateOpenCellLibrary.lef ...
+Set DBUPerIGU to M2 pitch 380.
+
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+@file 97:
+@file 98: #################################################################
+@file 99: # Read timing libraries, constraints and setup analysis views
+@file 100: #################################################################
+@file 101:
+@@file 102: read_mmmc ${INPUT_DIR}/${DESIGN_NAME}.mmmc.tcl
+#@ Begin verbose source input/audioport.mmmc.tcl (pre)
+@file 1:
+@@file 2: create_library_set -name MaxLibSet -timing [list $INNOVUS_MMMC_MAX_LIBRARY_SET ]
+@@file 3: create_library_set -name MinLibSet -timing [list $INNOVUS_MMMC_MIN_LIBRARY_SET ] 
+@file 4:
+@@file 5: create_opcond -name MaxOpCond -process 1 -voltage 1.08 -temperature 125
+@@file 6: create_opcond -name MinOpCond -process 1 -voltage 1.08 -temperature -40
+@file 7:
+@@file 8: create_rc_corner -name BestRCCorner -cap_table $INNOVUS_MMMC_BEST_CAPTABLE
+@@file 9: create_rc_corner -name WorstRCCorner -cap_table $INNOVUS_MMMC_WORST_CAPTABLE
+@file 10:
+@@file 11: create_timing_condition -name MaxTC -library_sets MaxLibSet -opcond MaxOpCond
+@@file 12: create_timing_condition -name MinTC -library_sets MaxLibSet -opcond MinOpCond
+@file 13:
+@@file 14: create_delay_corner -name WorstDelayCorner -timing_condition { MaxTC PD_TOP@MaxTC} -rc_corner WorstRCCorner
+@@file 15: create_delay_corner -name BestDelayCorner  -timing_condition { MinTC PD_TOP@MaxTC} -rc_corner BestRCCorner
+@file 16:
+@@file 17: create_constraint_mode -name Func -sdc_files [list ${RESULTS_DIR}/${DESIGN_NAME}_gatelevel.sdc ]
+@file 18:
+@@file 19: create_analysis_view -name FuncMax -constraint_mode Func -delay_corner WorstDelayCorner
+@@file 20: create_analysis_view -name FuncMin -constraint_mode Func -delay_corner BestDelayCorner
+@file 21:
+@@file 22: set_analysis_view -setup [list FuncMax] -hold [list FuncMin]
+#@ End verbose source input/audioport.mmmc.tcl
+Reading MaxLibSet timing library '/research/cas/public/DT3_2026/lib/logic_lib/NangateOpenCellLibrary_typical.lib' ...
+Read 134 cells in library 'NangateOpenCellLibrary' 
+@file 103:
+@file 104: #################################################################
+@file 105: # Read in design
+@file 106: #################################################################
+@file 107:
+@@file 108: read_netlist ${RESULTS_DIR}/${DESIGN_NAME}_gatelevel.v
+#% Begin Load netlist data ... (date=05/04 06:00:53, mem=993.6M)
+*** Begin netlist parsing (mem=1084.9M) ***
+Created 134 new cells from 1 timing libraries.
+Reading netlist ...
+Backslashed names will retain backslash and a trailing blank character.
+Reading verilog netlist 'results/audioport_gatelevel.v'
+
+*** Memory Usage v#1 (Current mem = 1090.922M, initial mem = 495.004M) ***
+*** End netlist parsing (cpu=0:00:00.1, real=0:00:00.0, mem=1090.9M) ***
+#% End Load netlist data ... (date=05/04 06:00:53, total cpu=0:00:00.1, real=0:00:00.0, peak res=1005.5M, current mem=1005.5M)
+Top level cell is audioport.
+Hooked 134 DB cells to tlib cells.
+1 empty module found.
+Starting recursive module instantiation check.
+No recursion found.
+Building hierarchical netlist for Cell audioport ...
+*** Netlist is unique.
+** info: there are 476 modules.
+** info: there are 8280 stdCell insts.
+
+*** Memory Usage v#1 (Current mem = 1150.836M, initial mem = 495.004M) ***
+@@file 109: read_power_intent -1801 ${INPUT_DIR}/${DESIGN_NAME}.upf
+Reading power intent file input/audioport.upf ...
+Checking power intent
+Checking scoped supply_net connected to top-level supply_net
+IEEE1801_RUNTIME: checking scoped supply_net: cpu=0:00:00.00 real=0:00:01.00
+Checking supply_set/supply_net
+IEEE1801_RUNTIME: checking pst supplies: cpu=0:00:00.00 real=0:00:00.00
+Setting boundaryports(3) from port_attr
+IEEE1801_RUNTIME: checking port_attribute: cpu=0:00:00.00 real=0:00:00.00
+IEEE1801_RUNTIME: checking related_supply_net: cpu=0:00:00.00 real=0:00:00.00
+INFO: The power intent file has only one domain defined.
+Domain-based supply connection will be applied to top cell. Other domain-related power intent commands will be ignored.
+@@file 110: init_design
+Start create_tracks
+Generated pitch 1.68 in metal10 is different from 1.6 defined in technology file in preferred direction.
+Generated pitch 0.84 in metal8 is different from 0.8 defined in technology file in preferred direction.
+Generated pitch 0.84 in metal7 is different from 0.8 defined in technology file in preferred direction.
+Extraction setup Started 
+Initializing multi-corner RC extraction with 2 active RC Corners ...
+Reading Capacitance Table File /research/cas/public/DT3_2026/lib/tech/NCSU_FreePDK_45nm.capTbl ...
+Cap table was created using Encounter 08.10-p004_1.
+Process name: master_techFreePDK45.
+Reading Capacitance Table File /research/cas/public/DT3_2026/lib/tech/NCSU_FreePDK_45nm.capTbl ...
+Cap table was created using Encounter 08.10-p004_1.
+Process name: master_techFreePDK45.
+Importing multi-corner RC tables ... 
+Summary of Active RC-Corners : 
+ 
+ Analysis View: FuncMax
+    RC-Corner Name        : WorstRCCorner
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : '/research/cas/public/DT3_2026/lib/tech/NCSU_FreePDK_45nm.capTbl'
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+ 
+ Analysis View: FuncMin
+    RC-Corner Name        : BestRCCorner
+    RC-Corner Index       : 1
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : '/research/cas/public/DT3_2026/lib/tech/NCSU_FreePDK_45nm.capTbl'
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+Updating RC grid for preRoute extraction ...
+Initializing multi-corner capacitance tables ... 
+Initializing multi-corner resistance tables ...
+*Info: initialize multi-corner CTS.
+Reading timing constraints file 'results/audioport_gatelevel.sdc' ...
+Current (total cpu=0:00:22.7, real=0:00:25.0, peak res=1323.7M, current mem=1323.7M)
+**WARN: (TCLCMD-1461):	Skipped unsupported command: set_units (File results/audioport_gatelevel.sdc, Line 8).
+
+INFO (CTE): Reading of timing constraints file results/audioport_gatelevel.sdc completed, with 1 WARNING
+WARNING (CTE-25): Line: 9 of File results/audioport_gatelevel.sdc : Skipped unsupported command: set_operating_conditions
+
+
+Ending "Constraint file reading stats" (total cpu=0:00:00.1, real=0:00:00.0, peak res=1345.4M, current mem=1344.6M)
+Current (total cpu=0:00:22.8, real=0:00:25.0, peak res=1345.4M, current mem=1344.6M)
+**WARN: (TA-976):	Path groups asserted by the group_path constraint are considered by the software to be global in nature - they cannot be restricted to specific constraint modes. Due to this restriction, the group_path constraint is not supported directly in the constraint files which are configured in mode-specific commands such as create_constraint_mode. The current group_path entry will be ignored. You can enter the group_path constraint interactively or as part of a general command script -  where it will be interpreted as global and will be in effect for all modes.
+Total number of combinational cells: 93
+Total number of sequential cells: 29
+Total number of tristate cells: 6
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 6
+List of usable buffers: BUF_X1 BUF_X2 BUF_X4 BUF_X8 BUF_X16 BUF_X32 CLKBUF_X1 CLKBUF_X2 CLKBUF_X3
+Total number of usable buffers: 9
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: INV_X1 INV_X2 INV_X4 INV_X8 INV_X16 INV_X32
+Total number of usable inverters: 6
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells:
+Total number of identified usable delay cells: 0
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+No delay cells were detected in the set of buffers. Buffers will be used to fix hold violations.
+IEEE1801_RUNTIME: freeTimingGraph: cpu=0:00:00.09 real=0:00:00.00
+IEEE1801_RUNTIME: commit_logic_port/net: cpu=0:00:00.00 real=0:00:00.00
+IEEE1801_RUNTIME: commit_supply_net: cpu=0:00:00.01 real=0:00:00.00
+Total 0 new pin(s) connected to net 'VDD'
+Total 0 new pin(s) connected to net 'VSS'
+IEEE1801_RUNTIME: commit_power_domain: cpu=0:00:00.04 real=0:00:00.00
+IEEE1801_RUNTIME: commit_global_connect: cpu=0:00:00.00 real=0:00:00.00
+IEEE1801_RUNTIME: commit_power_mode: cpu=0:00:00.00 real=0:00:00.00
+WorstDelayCorner BestDelayCorner
+WorstDelayCorner BestDelayCorner
+IEEE1801_RUNTIME: define_low_power_cells: cpu=0:00:00.02 real=0:00:00.00
+WorstDelayCorner BestDelayCorner
+IEEE1801_RUNTIME: GNC_connect_existing_iso_shifter: cpu=0:00:00.00 real=0:00:00.00
+IEEE1801_RUNTIME: connectAlwaysOnBuf: cpu=0:00:00.00 real=0:00:00.00
+IEEE1801_RUNTIME: replaceAlwaysOnAssignBuffer: cpu=0:00:00.00 real=0:00:00.00
+IEEE1801_RUNTIME: commit_isolation: cpu=0:00:00.00 real=0:00:00.00
+IEEE1801_RUNTIME: commit_level_shifter: cpu=0:00:00.00 real=0:00:00.00
+Current (total cpu=0:00:23.1, real=0:00:26.0, peak res=1374.2M, current mem=1368.0M)
+Ending "Constraint file reading stats" (total cpu=0:00:00.1, real=0:00:00.0, peak res=1379.9M, current mem=1379.1M)
+Current (total cpu=0:00:23.2, real=0:00:26.0, peak res=1379.9M, current mem=1379.1M)
+IEEE1801_RUNTIME: buildTimingGraph: cpu=0:00:00.19 real=0:00:01.00
+IEEE1801_RUNTIME: connectAlwaysOnBuf: cpu=0:00:00.00 real=0:00:00.00
+Total number of combinational cells: 93
+Total number of sequential cells: 29
+Total number of tristate cells: 6
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 6
+List of usable buffers: BUF_X1 BUF_X2 BUF_X4 BUF_X8 BUF_X16 BUF_X32 CLKBUF_X1 CLKBUF_X2 CLKBUF_X3
+Total number of usable buffers: 9
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: INV_X1 INV_X2 INV_X4 INV_X8 INV_X16 INV_X32
+Total number of usable inverters: 6
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells:
+Total number of identified usable delay cells: 0
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+No delay cells were detected in the set of buffers. Buffers will be used to fix hold violations.
+@@file 111: commit_power_intent -verbose
+Power intent power_domain is already committed
+COMMIT_1801: commit_logic_port_net 
+IEEE1801_RUNTIME: commit_logic_port/net: cpu=0:00:00.00 real=0:00:00.00
+COMMIT_1801: commit_supply_net 
+::MSV::createSupplyPort VSS -dir input -type ground
+::MSV::createSupplyPort VDD -dir input -type power
+::MSV::createSupplyNet VDD -type power
+::MSV::createSupplyNet VSS -type ground
+IEEE1801_RUNTIME: commit_supply_net: cpu=0:00:00.00 real=0:00:00.00
+COMMIT_1801: commit_global_connect -no_related_pg -check_macro_pg
+COMMIT_1801: commit_supplynet_connect -check_macro_pg
+IEEE1801_RUNTIME: commit_global_connect: cpu=0:00:00.01 real=0:00:00.00
+::MSV::createSupplySet PD_TOP.primary -power VDD -ground VSS
+::MSV::setPowerDomainPGNets PD_TOP -power VDD -ground VSS
+::MSV::addUpfPortState VDD -state {PD_TOP.primary.VDD_ON 1.1} -state {PD_TOP.primary.VDD_ON 1.1} -net VDD
+::MSV::addUpfPortState VSS -state {PD_TOP.primary.VDD_ON 0.0} -state {PD_TOP.primary.VDD_ON 0.0} -net VSS
+IEEE1801_RUNTIME: commit_power_mode: cpu=0:00:00.00 real=0:00:00.00
+WorstDelayCorner BestDelayCorner
+WorstDelayCorner BestDelayCorner
+::MSV::createSupplySet PD_TOP.primary -power VDD -ground VSS
+::MSV::setPowerDomainPGNets PD_TOP -power VDD -ground VSS
+IEEE1801_RUNTIME: define_low_power_cells: cpu=0:00:00.02 real=0:00:00.00
+WorstDelayCorner BestDelayCorner
+IEEE1801_RUNTIME: GNC_connect_existing_iso_shifter: cpu=0:00:00.00 real=0:00:00.00
+IEEE1801_RUNTIME: connectAlwaysOnBuf: cpu=0:00:00.00 real=0:00:00.00
+IEEE1801_RUNTIME: replaceAlwaysOnAssignBuffer: cpu=0:00:00.00 real=0:00:00.00
+IEEE1801_RUNTIME: commit_power_switch: cpu=0:00:00.00 real=0:00:00.00
+IEEE1801_RUNTIME: commit_retention: cpu=0:00:00.00 real=0:00:00.00
+IEEE1801_RUNTIME: commit_isolation: cpu=0:00:00.00 real=0:00:00.00
+IEEE1801_RUNTIME: commit_level_shifter: cpu=0:00:00.00 real=0:00:00.00
+IEEE1801_RUNTIME: connectAlwaysOnBuf: cpu=0:00:00.00 real=0:00:00.00
+Total number of combinational cells: 93
+Total number of sequential cells: 29
+Total number of tristate cells: 6
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 6
+List of usable buffers: BUF_X1 BUF_X2 BUF_X4 BUF_X8 BUF_X16 BUF_X32 CLKBUF_X1 CLKBUF_X2 CLKBUF_X3
+Total number of usable buffers: 9
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: INV_X1 INV_X2 INV_X4 INV_X8 INV_X16 INV_X32
+Total number of usable inverters: 6
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells:
+Total number of identified usable delay cells: 0
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+No delay cells were detected in the set of buffers. Buffers will be used to fix hold violations.
+check Iso/LS needed between power domains
+finished checking Iso/LS needed between power domains
+finished commitUpf -verbose
+@@file 112: check_power_domains
+Verifying P/G connection of power domain - 'PD_TOP'.
+@file 113: if {1} {
+@@file 114: read_def ${RESULTS_DIR}/${DESIGN_NAME}_gatelevel.scandef
+Reading DEF file 'results/audioport_gatelevel.scandef', current time is Mon May  4 06:00:55 2026 ...
+--- CASESENSITIVE ON
+--- DIVIDERCHAR '/'
+DEF file 'results/audioport_gatelevel.scandef' is parsed, current time is Mon May  4 06:00:55 2026.
+@@file 115: trace_scan
+*** Scan Trace Summary (runtime: cpu: 0:00:00.0 , real: 0:00:00.0): 
+Successfully traced 2 scan chains (total 4091 scan bits).
+Start applying DEF ordered sections ...
+Successfully applied all DEF ordered sections.
+*** Scan Sanity Check Summary:
+*** 2 scan chains passed sanity check.
+@file 116: }
+@file 117:
+@file 118: #################################################################
+@file 119: # Design flow settings
+@file 120: #################################################################
+@file 121:
+@file 122: file delete -force [glob -nocomplain ${OUTPUT_DIR}/${DESIGN_NAME}_innovus_*.db ]
+@file 123: file delete -force [glob -nocomplain ${REPORTS_DIR}/6_innovus_${DESIGN_NAME}_* ]
+@file 124: file delete -force [glob -nocomplain ${RESULTS_DIR}/${DESIGN_NAME}_postlayout_* ]
+@file 125:
+@@file 126: set_preference InstanceText InstanceMaster
+@file 127:
+@@file 128: set_db design_flow_effort  $INNOVUS_OPTIMIZATION_EFFORT
+@file 129: if { $INNOVUS_OPTIMIZATION_EFFORT == "express" } {...}
+@file 132:
+@@file 133: set_db design_process_node $INNOVUS_DESIGN_PROCESS_NODE
+##  Process: 45            (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Applying the recommended capacitance filtering threshold values for 45nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.1.
+	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+	Capacitance filtering mode(extract_rc_cap_filter_mode option of the set_db) is 'relative_and_coupling' for all engines.
+	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'high'.
+	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode will be 'medium' if Quantus QRC technology file is specified else 'low'.
+@file 134:
+@file 135: if { $INNOVUS_PROTOTYPING_MODE } {...}
+@file 142:
+@file 143: if { [info exists INNOVUS_CPUS ] } {
+@@file 144: set_multi_cpu_usage -local_cpu $INNOVUS_CPUS
+@file 145: }
+@file 146:
+@file 147:
+@file 148: #################################################################
+@file 149: # Path Groups
+@file 150: #################################################################
+@file 151:
+@file 152: if { $INNOVUS_BASIC_PATHGROUPS } {...
+@file 154: } else {
+@file 155: invs_create_path_groups
+Multithreaded Timing Analysis is initialized with 4 threads
+
+Effort level <high> specified for clk_in2reg path_group
+Effort level <high> specified for clk_reg2out path_group
+Effort level <high> specified for clk_reg2reg path_group
+Effort level <high> specified for mclk_in2reg path_group
+Effort level <high> specified for mclk_reg2out path_group
+Effort level <high> specified for mclk_reg2reg path_group
+Effort level <high> specified for clk_in2reg path_group
+Effort level <high> specified for clk_reg2out path_group
+Effort level <high> specified for clk_reg2reg path_group
+Effort level <high> specified for mclk_in2reg path_group
+Effort level <high> specified for mclk_reg2out path_group
+Effort level <high> specified for mclk_reg2reg path_group
+Effort level <high> specified for in2out path_group
+@file 156: }
+@file 157:
+@file 158: ################################################################
+@file 159: # Create floorplan
+@file 160: ################################################################
+@file 161:
+@@file 162: create_floorplan -core_density_size $INNOVUS_FLOORPLAN_ASPECT_RATIO \
+                                    $INNOVUS_STANDARD_CELL_DENSITY \
+                                    $INNOVUS_FLOORPLAN_CORE_TO_LEFT \
+                                    $INNOVUS_FLOORPLAN_CORE_TO_BOTTOM \
+                                    $INNOVUS_FLOORPLAN_CORE_TO_RIGHT \
+                                    $INNOVUS_FLOORPLAN_CORE_TO_TOP
+Adjusting coreMargin left    to finFet grid (PlacementGrid) : after adjusting :5.13
+Adjusting coreMargin bottom  to finFet grid (PlacementGrid) : after adjusting :5.04
+Adjusting coreMargin right   to finFet grid (PlacementGrid) : after adjusting :5.13
+Adjusting coreMargin top     to finFet grid (PlacementGrid) : after adjusting :5.04
+Adjusting core size to PlacementGrid : width :218.12 height : 217
+Start create_tracks
+Generated pitch 1.68 in metal10 is different from 1.6 defined in technology file in preferred direction.
+Generated pitch 0.84 in metal8 is different from 0.8 defined in technology file in preferred direction.
+Generated pitch 0.84 in metal7 is different from 0.8 defined in technology file in preferred direction.
+@file 168:
+@file 169: if { $INNOVUS_DEMO_MODE == 1 } {
+@file 170: puts "FLOORPLAN done. POWER PLAN is next. Type \"resume\" to continue."
+FLOORPLAN done. POWER PLAN is next. Type "resume" to continue.
+@@file 171: gui_show
+@@file 172: gui_set_draw_view fplan
+@@file 173: gui_fit
+@@file 174: gui_redraw
+@@file 175: suspend
+**INFO(SUSPEND): The current script is stopped at 'suspend' command. Type 'resume' to continue.
+[SUSPEND]innovus 2> invs_show_clock_tree
+[SUSPEND]innovus 3> create_clock_tree_spec 
+Creating clock tree spec for modes (timing configs): Func
+cts_spec_config_create_generator_skew_groups=true: create_clock_tree_spec will generate skew groups with a name prefix of "_clock_gen" to balance clock generator connected flops with the clock generator they drive.
+Reset timing graph...
+Ignoring AAE DB Resetting ...
+Reset timing graph done.
+Ignoring AAE DB Resetting ...
+Analyzing clock structure...
+Analyzing clock structure done.
+Reset timing graph...
+Ignoring AAE DB Resetting ...
+Reset timing graph done.
+Extracting original clock gating for mclk...
+  clock_tree mclk contains 165 sinks and 10 clock gates.
+Extracting original clock gating for mclk done.
+Extracting original clock gating for clk...
+  clock_tree clk contains 4093 sinks and 337 clock gates.
+Extracting original clock gating for clk done.
+The skew group clk/Func was created. It contains 4093 sinks and 1 sources.
+The skew group mclk/Func was created. It contains 165 sinks and 1 sources.
+Checking clock tree convergence...
+Checking clock tree convergence done.
+[SUSPEND]innovus 4> Clock tree timing engine global stage delay update for WorstDelayCorner:setup.late...
+Updating RC grid for preRoute extraction ...
+Initializing multi-corner capacitance tables ... 
+Initializing multi-corner resistance tables ...
+AAE DB initialization (MEM=1786.3 CPU=0:00:00.0 REAL=0:00:00.0) 
+siFlow : Timing analysis mode is single, using late cdB files
+Clock tree timing engine global stage delay update for WorstDelayCorner:setup.late done. (took cpu=0:00:01.9 real=0:00:01.7)
+
+--------------------------------------------------------------------------------
+Exiting Innovus on Mon May  4 06:04:35 2026
+  Total CPU time:     0:01:06
+  Total real time:    0:04:08
+  Peak memory (main): 1746.12MB
+
+
+*** Memory Usage v#1 (Current mem = 2842.961M, initial mem = 495.004M) ***
+*** Message Summary: 2 warning(s), 0 error(s)
+
+--- Ending "Innovus" (totcpu=0:01:06, real=0:04:06, mem=2843.0M) ---

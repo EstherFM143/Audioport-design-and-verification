@@ -1,0 +1,38 @@
+Coverage Report Summary Data by instance
+
+=================================================================================
+=== Instance: /control_unit_tb/DUT_INSTANCE/CHECKER_MODULE
+=== Design Unit: work.control_unit_svamod
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Assertions                     143       126        17    88.11%
+    Covergroups                      2        na        na    97.22%
+        Coverpoints/Crosses          4        na        na        na
+            Covergroup Bins         22        20         2    90.90%
+    Directives                      87        81         6    93.10%
+    Expressions                      4         3         1    75.00%
+    Statements                       3         3         0   100.00%
+    Toggles                       1314       306      1008    23.28%
+
+=================================================================================
+=== Instance: /control_unit_tb/DUT_INSTANCE
+=== Design Unit: work.control_unit
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                       101       101         0   100.00%
+    Conditions                      95        90         5    94.73%
+    Expressions                      8         6         2    75.00%
+    Statements                     119       119         0   100.00%
+    Toggles                       1318       310      1008    23.52%
+
+
+TOTAL COVERGROUP COVERAGE: 97.22%  COVERGROUP TYPES: 2
+
+TOTAL DIRECTIVE COVERAGE: 93.10%  COVERS: 87
+
+TOTAL ASSERTION COVERAGE: 88.11%  ASSERTIONS: 143
+
+Total Coverage By Instance (filtered view): 83.68%
+

@@ -1,0 +1,160 @@
+# 
+# OneSpin 360 Message Log
+#  version      = 2022.4
+#  build_date   = Oct 23 2022 08:52:49
+#  license_mode = mgls
+#  mgls         = 1.5.1
+#  tool         = onespin
+#  platform     = Linux_x86_64
+#  os           = Linux
+#  os_version   = 4.18.0-553.120.1.el8_10.x86_64
+# 
+-I- Logging messages into '/homedir01/emtitu23/DT3_2026/project/reports/3_onespin_control_unit_rtl_verification_log.txt'.
+-I- FileParse - Analyzing source file "/homedir01/emtitu23/DT3_2026/project/workdir/input/apb_pkg.sv" .... [1]
+-I- Analyzing included file "input/audioport.svh" .... [20]
+-I- Continuing with analysis of file "/homedir01/emtitu23/DT3_2026/project/workdir/input/apb_pkg.sv" .... [21]
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport.svh:15: top-level timeunit declaration not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport.svh:16: top-level timeprecision declaration not supported (ignored).
+-I- FileParse - Analyzing source file "/homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv" .... [1]
+-I- Analyzing included file "input/audioport.svh" .... [20]
+-I- Continuing with analysis of file "/homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv" .... [21]
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport.svh:15: top-level timeunit declaration not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport.svh:16: top-level timeprecision declaration not supported (ignored).
+-I- FileParse - Analyzing source file "/homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_util_pkg.sv" .... [1]
+-I- Analyzing included file "input/audioport.svh" .... [20]
+-I- Continuing with analysis of file "/homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_util_pkg.sv" .... [21]
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport.svh:15: top-level timeunit declaration not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport.svh:16: top-level timeprecision declaration not supported (ignored).
+-I- FileParse - Analyzing source file "/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv" .... [1]
+-I- Analyzing included file "input/audioport.svh" .... [20]
+-I- Continuing with analysis of file "/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv" .... [21]
+-I- AnalyzeModule - /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:5: Analyzing module ( control_unit ). [4]
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport.svh:15: top-level timeunit declaration not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport.svh:16: top-level timeprecision declaration not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/apb_pkg.sv:25: Time literals not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv:11: package data declaration not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv:12: Time literals not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv:13: Time literals not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_util_pkg.sv:17: package data declaration not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_util_pkg.sv:18: package data declaration not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_util_pkg.sv:19: package data declaration not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_util_pkg.sv:21: package data declaration not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_util_pkg.sv:25: Time literals not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_util_pkg.sv:58: dynamic array and queue declaration not supported.
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_util_pkg.sv:60: Time literals not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_util_pkg.sv:126: string declaration not supported (ignored).
+-I- Elaborating verilog portion...
+-W- NeverUsed - Macro `DESIGN_NAME_MACRO' has a value defined via option `-define' but that value is never used.
+-W- NeverUsed - Macro `DESIGN_NAME_MACRO' has a value defined via option `-define' but that value is never used.
+-W- NeverUsed - Macro `DESIGN_NAME_MACRO' has a value defined via option `-define' but that value is never used.
+-W- NeverUsed - Macro `DESIGN_NAME_MACRO' has a value defined via option `-define' but that value is never used.
+-W- Div0 - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv:98: division by 0.
+-W- IllFloat - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv:98: illegal arguments in floating function: $ceil(((0.10000000000000000e10 / 0.48000000000000000e5) / audioport_pkg::CLK_PERIOD)) - must be floating constant expressions (replaced by X).
+-W- Div0 - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv:112: division by 0.
+-W- IllFloat - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv:112: illegal arguments in floating function: $ceil((audioport_pkg::MCLK_PERIOD / audioport_pkg::CLK_PERIOD)) - must be floating constant expressions (replaced by X).
+-W- Div0 - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv:113: division by 0.
+-W- IllFloat - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv:113: illegal arguments in floating function: $ceil((audioport_pkg::MCLK_PERIOD / audioport_pkg::CLK_PERIOD)) - must be floating constant expressions (replaced by X).
+-W- Div0 - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv:114: division by 0.
+-W- IllFloat - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv:114: illegal arguments in floating function: $ceil((audioport_pkg::MCLK_PERIOD / audioport_pkg::CLK_PERIOD)) - must be floating constant expressions (replaced by X).
+-W- Div0 - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv:117: division by 0.
+-W- IllFloat - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv:117: illegal arguments in floating function: $ceil((audioport_pkg::MCLK_PERIOD / audioport_pkg::CLK_PERIOD)) - must be floating constant expressions (replaced by X).
+-W- IllFloat - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv:125: illegal arguments in floating function: $ceil((real/* explicit */'(audioport_pkg::CLK_DIV_48000) / 0.16000000000000000e2)) - must be floating constant expressions (replaced by X).
+-W- ExprTrunc - /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit.sv:313: expression size 34 is truncated to fit in target size 7.
+
+Warning Statistics:
+-------------------
+    1   ExprTrunc            truncating expression
+    4   NeverUsed            specified item never used
+    5   Div0                 division by 0
+    6   IllFloat             illegal operands in floating function
+   12   UnsuppVerilog        unsupported Verilog feature
+-I- Elaboration of design golden succeeded.
+-I- Traversing modules of design 'control_unit' ...
+-I- Traversing modules of design 'control_unit' took 0.759 seconds.
+-I- Analyzing signal dependency in design 'control_unit' ...
+-I- Analyzing signal dependency in design 'control_unit' took 0.07 seconds.
+-I- Analyzing loops ...
+-I- Analyzing loops took 0.02 seconds.
+-I- Analyzing primary and generated clocks ...
+-I- Computing next states ...
+-I- Computing next states took 0.00 seconds.
+-I- Analyzing primary and generated clocks took 0.01 seconds.
+-I- Checking clock dependency assumption ...
+-I- Checking clock dependency assumption took 0.00 seconds.
+-I- Clock input 'clk (posedge)' found.
+-I- Reset input 'rst_n (neg_reset)' found.
+-I- Computing CSA result ...
+-I- Computing CSA result took 0.00 seconds.
+-I- Finishing CSA analysis ...
+-I- Compilation for design golden succeeded.
+-I- Formal model generated.
+-I- Model trimmed.
+-I- Generated default reset sequence consists of the activation of 'rst_n' (active low).
+-I- Current mode is 'mv'.
+-I- FileParse - Analyzing source file "/homedir01/emtitu23/DT3_2026/project/workdir/input/apb_pkg.sv" .... [1]
+-I- Analyzing included file "input/audioport.svh" .... [20]
+-I- Continuing with analysis of file "/homedir01/emtitu23/DT3_2026/project/workdir/input/apb_pkg.sv" .... [21]
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport.svh:15: top-level timeunit declaration not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport.svh:16: top-level timeprecision declaration not supported (ignored).
+-I- FileParse - Analyzing source file "/homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv" .... [1]
+-I- Analyzing included file "input/audioport.svh" .... [20]
+-I- Continuing with analysis of file "/homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv" .... [21]
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport.svh:15: top-level timeunit declaration not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport.svh:16: top-level timeprecision declaration not supported (ignored).
+-I- FileParse - Analyzing source file "/homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_util_pkg.sv" .... [1]
+-I- Analyzing included file "input/audioport.svh" .... [20]
+-I- Continuing with analysis of file "/homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_util_pkg.sv" .... [21]
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport.svh:15: top-level timeunit declaration not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport.svh:16: top-level timeprecision declaration not supported (ignored).
+-I- FileParse - Analyzing source file "/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit_svamod.sv" .... [1]
+-I- Analyzing included file "input/audioport.svh" .... [20]
+-I- Continuing with analysis of file "/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit_svamod.sv" .... [21]
+-I- AnalyzeModule - /homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit_svamod.sv:18: Analyzing module ( control_unit_svamod ). [4]
+-I- Analyzing included file "input/apb_assumes.svh" .... [20]
+-I- Continuing with analysis of file "/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit_svamod.sv" .... [21]
+-I- Analyzing included file "input/control_unit_wba.svh" .... [20]
+-I- Continuing with analysis of file "/homedir01/emtitu23/DT3_2026/project/workdir/input/control_unit_svamod.sv" .... [21]
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport.svh:15: top-level timeunit declaration not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport.svh:16: top-level timeprecision declaration not supported (ignored).
+-I- FileParse - Analyzing source file "/homedir01/emtitu23/DT3_2026/project/workdir/input/sva_bindings.svh" .... [1]
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/apb_pkg.sv:25: Time literals not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv:11: package data declaration not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv:12: Time literals not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv:13: Time literals not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_util_pkg.sv:17: package data declaration not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_util_pkg.sv:18: package data declaration not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_util_pkg.sv:19: package data declaration not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_util_pkg.sv:21: package data declaration not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_util_pkg.sv:25: Time literals not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_util_pkg.sv:58: dynamic array and queue declaration not supported.
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_util_pkg.sv:60: Time literals not supported (ignored).
+-W- UnsuppVerilog - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_util_pkg.sv:126: string declaration not supported (ignored).
+-W- NeverUsed - Macro `DESIGN_NAME_MACRO' has a value defined via option `-define' but that value is never used.
+-W- NeverUsed - Macro `DESIGN_NAME_MACRO' has a value defined via option `-define' but that value is never used.
+-W- NeverUsed - Macro `DESIGN_NAME_MACRO' has a value defined via option `-define' but that value is never used.
+-W- NeverUsed - Macro `DESIGN_NAME_MACRO' has a value defined via option `-define' but that value is never used.
+-W- NeverUsed - Macro `DESIGN_NAME_MACRO' has a value defined via option `-define' but that value is never used.
+-W- Div0 - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv:98: division by 0.
+-W- IllFloat - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv:98: illegal arguments in floating function: $ceil(((0.10000000000000000e10 / 0.48000000000000000e5) / audioport_pkg::CLK_PERIOD)) - must be floating constant expressions (replaced by X).
+-W- Div0 - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv:112: division by 0.
+-W- IllFloat - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv:112: illegal arguments in floating function: $ceil((audioport_pkg::MCLK_PERIOD / audioport_pkg::CLK_PERIOD)) - must be floating constant expressions (replaced by X).
+-W- Div0 - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv:113: division by 0.
+-W- IllFloat - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv:113: illegal arguments in floating function: $ceil((audioport_pkg::MCLK_PERIOD / audioport_pkg::CLK_PERIOD)) - must be floating constant expressions (replaced by X).
+-W- Div0 - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv:114: division by 0.
+-W- IllFloat - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv:114: illegal arguments in floating function: $ceil((audioport_pkg::MCLK_PERIOD / audioport_pkg::CLK_PERIOD)) - must be floating constant expressions (replaced by X).
+-W- Div0 - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv:117: division by 0.
+-W- IllFloat - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv:117: illegal arguments in floating function: $ceil((audioport_pkg::MCLK_PERIOD / audioport_pkg::CLK_PERIOD)) - must be floating constant expressions (replaced by X).
+-W- IllFloat - /homedir01/emtitu23/DT3_2026/project/workdir/input/audioport_pkg.sv:125: illegal arguments in floating function: $ceil((real/* explicit */'(audioport_pkg::CLK_DIV_48000) / 0.16000000000000000e2)) - must be floating constant expressions (replaced by X).
+-E- NoBind - no module was bound to the design under verification.
+-E- 'read_sva' failed.
+-E- read_sva failed.
+-E- Can not source script '/homedir01/emtitu23/DT3_2026/project/workdir/scripts/onespin_fv.tcl'.
+    while executing
+"read_sva -define {design_top_is_control_unit RTL_VERIF MULTICLOCK_PROPERTIES_UNSUPPORTED OS360 DESIGN_NAME_MACRO=control_unit} -version sv2012 input/a..."
+    ("eval" body line 1)
+    invoked from within
+"eval read_sva $OS360_VERILOG_OPTIONS -version sv2012 ${file_list}"
+    (file "/homedir01/emtitu23/DT3_2026/project/workdir/scripts/onespin_fv.tcl" line 53)
+-E- Error during execution of user commands.
+exit
+-I- Database 'default' saved to '/homedir01/emtitu23/DT3_2026/project/workdir/default.onespin'.

@@ -1,0 +1,39 @@
+ 
+****************************************
+Report : clock timing
+        -type summary
+Design : control_unit
+Version: T-2022.03-SP5-1
+Date   : Mon May  4 04:08:34 2026
+****************************************
+
+  Clock: clk
+----------------------------------------------------------------------------
+  Maximum setup launch latency:
+      rtail_r_reg[0]/CK                                      0.00      wr-+
+
+  Minimum setup capture latency:
+      rtail_r_reg[0]/CK                                      0.00      wr-+
+
+  Minimum hold launch latency:
+      rtail_r_reg[0]/CK                                      0.00      br-+
+
+  Maximum hold capture latency:
+      rtail_r_reg[0]/CK                                      0.00      br-+
+
+  Maximum active transition:
+      rtail_r_reg[0]/CK                                      0.00      wr-+
+
+  Minimum active transition:
+      rtail_r_reg[0]/CK                                      0.00      wr-+
+
+  Maximum setup skew:
+      irq_r_reg/CK                                                     wr-+
+      irq_r_reg/CK                                           0.00      wr-+
+
+  Maximum hold skew:
+      irq_r_reg/CK                                                     br-+
+      irq_r_reg/CK                                           0.00      br-+
+----------------------------------------------------------------------------
+
+1

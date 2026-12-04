@@ -1,0 +1,469 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /control_unit_tb/apb
+=== Design Unit: work.apb_if
+=================================================================================
+
+Assertion Coverage:
+    Assertions                      10        10         0   100.00%
+--------------------------------------------------------------------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass     Vacuous    Disable    Attempt     Active Peak Active ATV
+                                                  Count        Count    Count      Count      Count       Count  Count          
+--------------------------------------------------------------------------------------------------------------------------------
+/control_unit_tb/apb/psel_valid
+                     input/apb_if.sv(203)               0     299663          0          0     299663          0           1 off
+/control_unit_tb/apb/penable_valid
+                     input/apb_if.sv(204)               0     299663          0          0     299663          0           1 off
+/control_unit_tb/apb/pwrite_valid
+                     input/apb_if.sv(205)               0     299663          0          0     299663          0           1 off
+/control_unit_tb/apb/paddr_valid
+                     input/apb_if.sv(206)               0     299663          0          0     299663          0           1 off
+/control_unit_tb/apb/pwdata_valid
+                     input/apb_if.sv(207)               0     299663          0          0     299663          0           1 off
+/control_unit_tb/apb/pready_valid
+                     input/apb_if.sv(208)               0     299663          0          0     299663          0           1 off
+/control_unit_tb/apb/pslverr_valid
+                     input/apb_if.sv(209)               0     299663          0          0     299663          0           1 off
+/control_unit_tb/apb/psel_to_penable_ok
+                     input/apb_if.sv(216)               0       1770     297870         23     299663          0           1 off
+/control_unit_tb/apb/max_wait_states_ok
+                     input/apb_if.sv(224)               0       1770     297870         23     299663          0           1 off
+/control_unit_tb/apb/penable_deassert_ok
+                     input/apb_if.sv(231)               0       1771     297868         23     299662          0           1 off
+
+=================================================================================
+=== Instance: /control_unit_tb/TEST
+=== Design Unit: work.control_unit_test
+=================================================================================
+
+Assertion Coverage:
+    Assertions                      11        11         0   100.00%
+--------------------------------------------------------------------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass     Vacuous    Disable    Attempt     Active Peak Active ATV
+                                                  Count        Count    Count      Count      Count       Count  Count          
+--------------------------------------------------------------------------------------------------------------------------------
+/control_unit_tb/TEST/apb_test/ia_apb_test_1
+                     input/control_unit_test_tasks.svh(31)
+                                                        0          1          0          0          1          0           0 off
+/control_unit_tb/TEST/register_test/#anonblk#166378660#74#4#/ia_register_test_ok
+                     input/control_unit_test_tasks.svh(81)
+                                                        0        104          0          0        104          0           0 off
+/control_unit_tb/TEST/cmd_clr_test/#anonblk#166378660#141#4#/ia_cmd_clr_test_1
+                     input/control_unit_test_tasks.svh(144)
+                                                        0         80          0          0         80          0           0 off
+/control_unit_tb/TEST/cmd_clr_test/#anonblk#166378660#141#4#/ia_cmd_clr_test_2
+                     input/control_unit_test_tasks.svh(149)
+                                                        0         80          0          0         80          0           0 off
+/control_unit_tb/TEST/clr_error_test/#anonblk#166378660#204#4#/ia_clr_error_test_1
+                     input/control_unit_test_tasks.svh(207)
+                                                        0         80          0          0         80          0           0 off
+/control_unit_tb/TEST/clr_error_test/#anonblk#166378660#204#4#/ia_clr_error_test_2
+                     input/control_unit_test_tasks.svh(212)
+                                                        0         80          0          0         80          0           0 off
+/control_unit_tb/TEST/req_tick_test/req_writer/iq_req_tick_test_1
+                     input/control_unit_test_tasks.svh(247)
+                                                        0          9          0          0          9          0           0 off
+/control_unit_tb/TEST/fifo_test/fifo_test_fork/apb_control/#anonblk#166378660#280#4#/ia_fifo_test_1
+                     input/control_unit_test_tasks.svh(283)
+                                                        0         80          0          0         80          0           0 off
+/control_unit_tb/TEST/fifo_test/fifo_test_fork/apb_control/#anonblk#166378660#289#4#/ia_fifo_test_2
+                     input/control_unit_test_tasks.svh(292)
+                                                        0          4          0          0          4          0           0 off
+/control_unit_tb/TEST/performance_test/host_process/ia_performance_test_1
+                     input/control_unit_test_tasks.svh(369)
+                                                        0     293274          0          0     293274          0           0 off
+/control_unit_tb/TEST/performance_test/audio_out_reader/ia_performance_test_2
+                     input/control_unit_test_tasks.svh(409)
+                                                        0        240          0          0        240          0           0 off
+
+=================================================================================
+=== Instance: /control_unit_tb/DUT_INSTANCE/CHECKER_MODULE
+=== Design Unit: work.control_unit_svamod
+=================================================================================
+
+Assertion Coverage:
+    Assertions                      55        54         1    98.18%
+--------------------------------------------------------------------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass     Vacuous    Disable    Attempt     Active Peak Active ATV
+                                                  Count        Count    Count      Count      Count       Count  Count          
+--------------------------------------------------------------------------------------------------------------------------------
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_PSEL
+                     input/control_unit_svamod.sv(78)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_PENABLE
+                     input/control_unit_svamod.sv(79)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_PWRITE
+                     input/control_unit_svamod.sv(80)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_PADDR
+                     input/control_unit_svamod.sv(81)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_PWDATA
+                     input/control_unit_svamod.sv(82)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_req_in
+                     input/control_unit_svamod.sv(83)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_PRDATA
+                     input/control_unit_svamod.sv(84)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_PSLVERR
+                     input/control_unit_svamod.sv(85)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_PREADY
+                     input/control_unit_svamod.sv(86)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_irq_out
+                     input/control_unit_svamod.sv(87)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_cfg_reg_out
+                     input/control_unit_svamod.sv(88)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_level_reg_out
+                     input/control_unit_svamod.sv(89)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_dsp_regs_out
+                     input/control_unit_svamod.sv(90)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_cfg_out
+                     input/control_unit_svamod.sv(91)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_clr_out
+                     input/control_unit_svamod.sv(92)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_level_out
+                     input/control_unit_svamod.sv(93)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_tick_out
+                     input/control_unit_svamod.sv(94)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_audio0_out
+                     input/control_unit_svamod.sv(95)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_audio1_out
+                     input/control_unit_svamod.sv(96)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_play_out
+                     input/control_unit_svamod.sv(97)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/mf_reset
+                     input/apb_assumes.svh(10)          0         46     599280          0     599326          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/mf_psel_1
+                     input/apb_assumes.svh(22)          0       3540     296100         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/mf_psel_0
+                     input/apb_assumes.svh(35)          0     296100       3540         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/mf_psel_before_penable
+                     input/apb_assumes.svh(47)          0       1770     297870         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/mf_penable_fall
+                     input/apb_assumes.svh(58)          0       1771     297868         23     299662          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/mf_penable_hold
+                     input/apb_assumes.svh(69)          0          0     299640         23     299663          0           0 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/mf_bus_hold
+                     input/apb_assumes.svh(80)          0       1770     297870         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/mf_apb_access
+                     input/apb_assumes.svh(101)
+                                                        0       1769     297870         23     299662          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/mf_paddr_align
+                     input/apb_assumes.svh(112)
+                                                        0       3540     296100         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/mf_req_in_pulse
+                     input/control_unit_svamod.sv(147)
+                                                        0        333     299307         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/mf_req_in_first
+                     input/control_unit_svamod.sv(161)
+                                                        0          4     299636         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_pready_on
+                     input/control_unit_svamod.sv(171)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_pslverr_off
+                     input/control_unit_svamod.sv(181)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_prdata_off
+                     input/control_unit_svamod.sv(191)
+                                                        0     296100       3540         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_clr_out_pulse
+                     input/control_unit_svamod.sv(202)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_clr_out_valid_high
+                     input/control_unit_svamod.sv(212)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_cfg_out_pulse
+                     input/control_unit_svamod.sv(222)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_cfg_out_valid_high
+                     input/control_unit_svamod.sv(232)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_start_play
+                     input/control_unit_svamod.sv(242)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_valid_start_play
+                     input/control_unit_svamod.sv(252)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_stop_play
+                     input/control_unit_svamod.sv(262)
+                                                        0          3     299636         23     299662          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_valid_stop_play
+                     input/control_unit_svamod.sv(272)
+                                                        0          3     299637         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_level_out_pulse
+                     input/control_unit_svamod.sv(282)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_level_out_valid_high
+                     input/control_unit_svamod.sv(292)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_tick_standby
+                     input/control_unit_svamod.sv(302)
+                                                        0       3925     295715         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_tick_out_high
+                     input/control_unit_svamod.sv(312)
+                                                        0        329     299311         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_tick_out_low
+                     input/control_unit_svamod.sv(322)
+                                                        0     299311        329         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_fifo_drain
+                     input/control_unit_svamod.sv(335)
+                                                        0          8     299548        107     299663          0          80 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_irq_out_rise_first
+                     input/control_unit_svamod.sv(345)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_irq_out_high
+                     input/control_unit_svamod.sv(357)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_irq_out_standby
+                     input/control_unit_svamod.sv(367)
+                                                        0       3925     295715         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_irq_out_down
+                     input/control_unit_svamod.sv(378)
+                                                        0          6     299633         23     299662          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_cfg_reg_drv
+                     input/control_unit_svamod.sv(388)
+                                                        0          1     299639         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_level_reg_drv
+                     input/control_unit_svamod.sv(398)
+                                                        0          1     299639         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_dsp_regs_drv
+                     input/control_unit_svamod.sv(413)
+                                                        0        100     299540         23     299663          0           1 off
+
+
+ASSERTION RESULTS:
+--------------------------------------------------------------------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass     Vacuous    Disable    Attempt     Active Peak Active ATV
+                                                  Count        Count    Count      Count      Count       Count  Count          
+--------------------------------------------------------------------------------------------------------------------------------
+/control_unit_tb/apb/psel_valid
+                     input/apb_if.sv(203)               0     299663          0          0     299663          0           1 off
+/control_unit_tb/apb/penable_valid
+                     input/apb_if.sv(204)               0     299663          0          0     299663          0           1 off
+/control_unit_tb/apb/pwrite_valid
+                     input/apb_if.sv(205)               0     299663          0          0     299663          0           1 off
+/control_unit_tb/apb/paddr_valid
+                     input/apb_if.sv(206)               0     299663          0          0     299663          0           1 off
+/control_unit_tb/apb/pwdata_valid
+                     input/apb_if.sv(207)               0     299663          0          0     299663          0           1 off
+/control_unit_tb/apb/pready_valid
+                     input/apb_if.sv(208)               0     299663          0          0     299663          0           1 off
+/control_unit_tb/apb/pslverr_valid
+                     input/apb_if.sv(209)               0     299663          0          0     299663          0           1 off
+/control_unit_tb/apb/psel_to_penable_ok
+                     input/apb_if.sv(216)               0       1770     297870         23     299663          0           1 off
+/control_unit_tb/apb/max_wait_states_ok
+                     input/apb_if.sv(224)               0       1770     297870         23     299663          0           1 off
+/control_unit_tb/apb/penable_deassert_ok
+                     input/apb_if.sv(231)               0       1771     297868         23     299662          0           1 off
+/control_unit_tb/TEST/apb_test/ia_apb_test_1
+                     input/control_unit_test_tasks.svh(31)
+                                                        0          1          0          0          1          0           0 off
+/control_unit_tb/TEST/register_test/#anonblk#166378660#74#4#/ia_register_test_ok
+                     input/control_unit_test_tasks.svh(81)
+                                                        0        104          0          0        104          0           0 off
+/control_unit_tb/TEST/cmd_clr_test/#anonblk#166378660#141#4#/ia_cmd_clr_test_1
+                     input/control_unit_test_tasks.svh(144)
+                                                        0         80          0          0         80          0           0 off
+/control_unit_tb/TEST/cmd_clr_test/#anonblk#166378660#141#4#/ia_cmd_clr_test_2
+                     input/control_unit_test_tasks.svh(149)
+                                                        0         80          0          0         80          0           0 off
+/control_unit_tb/TEST/clr_error_test/#anonblk#166378660#204#4#/ia_clr_error_test_1
+                     input/control_unit_test_tasks.svh(207)
+                                                        0         80          0          0         80          0           0 off
+/control_unit_tb/TEST/clr_error_test/#anonblk#166378660#204#4#/ia_clr_error_test_2
+                     input/control_unit_test_tasks.svh(212)
+                                                        0         80          0          0         80          0           0 off
+/control_unit_tb/TEST/req_tick_test/req_writer/iq_req_tick_test_1
+                     input/control_unit_test_tasks.svh(247)
+                                                        0          9          0          0          9          0           0 off
+/control_unit_tb/TEST/fifo_test/fifo_test_fork/apb_control/#anonblk#166378660#280#4#/ia_fifo_test_1
+                     input/control_unit_test_tasks.svh(283)
+                                                        0         80          0          0         80          0           0 off
+/control_unit_tb/TEST/fifo_test/fifo_test_fork/apb_control/#anonblk#166378660#289#4#/ia_fifo_test_2
+                     input/control_unit_test_tasks.svh(292)
+                                                        0          4          0          0          4          0           0 off
+/control_unit_tb/TEST/performance_test/host_process/ia_performance_test_1
+                     input/control_unit_test_tasks.svh(369)
+                                                        0     293274          0          0     293274          0           0 off
+/control_unit_tb/TEST/performance_test/audio_out_reader/ia_performance_test_2
+                     input/control_unit_test_tasks.svh(409)
+                                                        0        240          0          0        240          0           0 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_PSEL
+                     input/control_unit_svamod.sv(78)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_PENABLE
+                     input/control_unit_svamod.sv(79)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_PWRITE
+                     input/control_unit_svamod.sv(80)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_PADDR
+                     input/control_unit_svamod.sv(81)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_PWDATA
+                     input/control_unit_svamod.sv(82)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_req_in
+                     input/control_unit_svamod.sv(83)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_PRDATA
+                     input/control_unit_svamod.sv(84)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_PSLVERR
+                     input/control_unit_svamod.sv(85)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_PREADY
+                     input/control_unit_svamod.sv(86)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_irq_out
+                     input/control_unit_svamod.sv(87)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_cfg_reg_out
+                     input/control_unit_svamod.sv(88)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_level_reg_out
+                     input/control_unit_svamod.sv(89)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_dsp_regs_out
+                     input/control_unit_svamod.sv(90)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_cfg_out
+                     input/control_unit_svamod.sv(91)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_clr_out
+                     input/control_unit_svamod.sv(92)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_level_out
+                     input/control_unit_svamod.sv(93)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_tick_out
+                     input/control_unit_svamod.sv(94)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_audio0_out
+                     input/control_unit_svamod.sv(95)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_audio1_out
+                     input/control_unit_svamod.sv(96)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/X_play_out
+                     input/control_unit_svamod.sv(97)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/mf_reset
+                     input/apb_assumes.svh(10)          0         46     599280          0     599326          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/mf_psel_1
+                     input/apb_assumes.svh(22)          0       3540     296100         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/mf_psel_0
+                     input/apb_assumes.svh(35)          0     296100       3540         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/mf_psel_before_penable
+                     input/apb_assumes.svh(47)          0       1770     297870         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/mf_penable_fall
+                     input/apb_assumes.svh(58)          0       1771     297868         23     299662          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/mf_penable_hold
+                     input/apb_assumes.svh(69)          0          0     299640         23     299663          0           0 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/mf_bus_hold
+                     input/apb_assumes.svh(80)          0       1770     297870         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/mf_apb_access
+                     input/apb_assumes.svh(101)
+                                                        0       1769     297870         23     299662          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/mf_paddr_align
+                     input/apb_assumes.svh(112)
+                                                        0       3540     296100         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/mf_req_in_pulse
+                     input/control_unit_svamod.sv(147)
+                                                        0        333     299307         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/mf_req_in_first
+                     input/control_unit_svamod.sv(161)
+                                                        0          4     299636         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_pready_on
+                     input/control_unit_svamod.sv(171)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_pslverr_off
+                     input/control_unit_svamod.sv(181)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_prdata_off
+                     input/control_unit_svamod.sv(191)
+                                                        0     296100       3540         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_clr_out_pulse
+                     input/control_unit_svamod.sv(202)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_clr_out_valid_high
+                     input/control_unit_svamod.sv(212)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_cfg_out_pulse
+                     input/control_unit_svamod.sv(222)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_cfg_out_valid_high
+                     input/control_unit_svamod.sv(232)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_start_play
+                     input/control_unit_svamod.sv(242)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_valid_start_play
+                     input/control_unit_svamod.sv(252)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_stop_play
+                     input/control_unit_svamod.sv(262)
+                                                        0          3     299636         23     299662          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_valid_stop_play
+                     input/control_unit_svamod.sv(272)
+                                                        0          3     299637         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_level_out_pulse
+                     input/control_unit_svamod.sv(282)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_level_out_valid_high
+                     input/control_unit_svamod.sv(292)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_tick_standby
+                     input/control_unit_svamod.sv(302)
+                                                        0       3925     295715         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_tick_out_high
+                     input/control_unit_svamod.sv(312)
+                                                        0        329     299311         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_tick_out_low
+                     input/control_unit_svamod.sv(322)
+                                                        0     299311        329         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_fifo_drain
+                     input/control_unit_svamod.sv(335)
+                                                        0          8     299548        107     299663          0          80 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_irq_out_rise_first
+                     input/control_unit_svamod.sv(345)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_irq_out_high
+                     input/control_unit_svamod.sv(357)
+                                                        0     299640          0         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_irq_out_standby
+                     input/control_unit_svamod.sv(367)
+                                                        0       3925     295715         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_irq_out_down
+                     input/control_unit_svamod.sv(378)
+                                                        0          6     299633         23     299662          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_cfg_reg_drv
+                     input/control_unit_svamod.sv(388)
+                                                        0          1     299639         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_level_reg_drv
+                     input/control_unit_svamod.sv(398)
+                                                        0          1     299639         23     299663          0           1 off
+/control_unit_tb/DUT_INSTANCE/CHECKER_MODULE/af_dsp_regs_drv
+                     input/control_unit_svamod.sv(413)
+                                                        0        100     299540         23     299663          0           1 off
+
+Total Coverage By Instance (filtered view): 98.68%
+

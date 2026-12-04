@@ -1,0 +1,51 @@
+# //  Questa Sim-64
+# //  Version 2024.3_2 linux_x86_64 Nov 25 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# do scripts/vsim_plsim.tcl
+# 1777864110
+# Script start time: 06:08:30
+# 0
+# MAX
+# MAX
+# -all
+# QuestaSim
+# 0
+# 1
+# output/audioport_questasim_work
+# output/audioport_questasim_postlayout_lib
+# audioport_postlayout_vopt
+# output/audioport_postlayout.bin
+#  +define+design_top_is_audioport +define+DESIGN_NAME_MACRO=audioport  +incdir+input
+#  -suppress 10587 +acc -debugdb
+#  -msgmode both -t 1ps -noglitch +bitblast -uvmcontrol=all -debugdb
+# +UVM_TESTNAME=audioport_uvm_test
+# +define+apb_test_classes +define+control_unit_uvm_test_classes +define+audioport_uvm_test_classes +nowarn3448 +nowarn3438 +nowarnTSCALE -suppress 13314 -suppress 13233 +define+POSTLAYOUT_SIM +define+UVM_TESTBENCH +define+design_top_is_audioport +define+DESIGN_NAME_MACRO=audioport  +incdir+input
+# -suppress 10587 +acc -debugdb
+# +nowarn3448 +nowarn3438 +nowarn8756 +nowarnTSCALE -msgmode both -t 1ps -noglitch +bitblast -uvmcontrol=all -debugdb +UVM_TESTNAME=audioport_uvm_test
+# results/audioport_postlayout.v
+# results/audioport_postlayout.sdf
+# output/audioport_postlayout.sdf.sdfcom
+# -maxdelays
+# SDF-64 2024.3_2 Compiler 2024.11 Nov 25 2024
+# ** Error: (sdfcom-7) Failed to open SDF file "results/audioport_postlayout.sdf" in read mode.
+# No such file or directory. (errno = ENOENT)
+# ** Error: /sw/rhel8/siemens/questa_sim-2024.3_2/questasim/linux_x86_64/sdfcom failed.
+# Error in macro ./scripts/vsim_plsim.tcl line 102
+# /sw/rhel8/siemens/questa_sim-2024.3_2/questasim/linux_x86_64/sdfcom failed.
+#     while executing
+# "sdfcom $SDFCOM_SETTINGS $RAW_SDF $COMPILED_SDF"
+#     invoked from within
+# "if { [file exists $COMPILED_SDF] == 0 || [file mtime $COMPILED_SDF] < [file mtime $RAW_SDF] } {
+#     sdfcom $SDFCOM_SETTINGS $RAW_SDF $COMPILED_SDF
+# } e..."
