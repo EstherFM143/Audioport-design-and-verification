@@ -4,7 +4,7 @@
 
 ## Project Overview
 
-Design, verification and ASIC prototype implementation of a stereo audio processing IP for System-on-Chip (SoC) integration. The project covers SystemVerilog RTL development, functional and formal verification, high-level synthesis (HLS), and physical implementation.
+Design, verification and ASIC prototype implementation of an audio processing IP for System-on-Chip (SoC) integration. The project covers SystemVerilog RTL development, functional and formal verification, high-level synthesis (HLS), and physical implementation.
 
 ## Technical Implementation
 
