@@ -1,6 +1,6 @@
 # SoC Audioport - RTL Design, Verification and ASIC Implementation
 
-**Digital Techniques 3 | University of Oulu | 2026**
+**Digital Techniques 3 | University of Oulu | Spring 2026**
 
 ## Project Overview
 
